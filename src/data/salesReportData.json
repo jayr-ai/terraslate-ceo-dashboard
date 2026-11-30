@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T11:03:41.174803Z",
+  "generatedAt": "2026-11-30T16:55:38.917795Z",
   "years": [
     2026,
     2025,
@@ -4852,6 +4852,25 @@
       "actualWeb": 90668.0,
       "forecastWmt": 1512.0,
       "actualWmt": 339.0
+    },
+    {
+      "year": 2026,
+      "week": "W48",
+      "weekNum": 48,
+      "quarter": "Q4",
+      "weekStart": "11/23/2026",
+      "forecast": 250888.0,
+      "actual": null,
+      "forecastDraft": 117767.0,
+      "actualDraft": null,
+      "fcstAmzn": 30236.0,
+      "actualAmzn": null,
+      "fcstGd": 5018.0,
+      "paidGdWork": null,
+      "fcstWeb": 96355.0,
+      "actualWeb": null,
+      "forecastWmt": 1512.0,
+      "actualWmt": null
     }
   ]
 }

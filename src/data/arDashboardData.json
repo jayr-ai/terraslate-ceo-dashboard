@@ -1,22 +1,87 @@
 {
-  "generatedAt": "2026-11-23T11:03:31.701587Z",
-  "anchor": "2026-11-23",
-  "latestDataDate": "2026-11-19",
+  "generatedAt": "2026-11-30T16:55:25.915016Z",
+  "anchor": "2026-11-30",
+  "latestDataDate": "2026-11-25",
   "buckets": {
     "last30": {
       "label": "Last 30 Days Rec.",
       "unpaidLabel": "Unpaid",
-      "total": 237457.52,
-      "count": 54,
+      "total": 199211.98,
+      "count": 41,
       "trend": {
-        "changePct": 2880.8,
+        "changePct": 429.4,
         "direction": "up"
       },
       "countTrend": {
-        "changePct": 184.2,
+        "changePct": 95.2,
         "direction": "up"
       },
       "rows": [
+        {
+          "date": "Nov 25, 2026",
+          "order": "#13132008",
+          "total": 568.8
+        },
+        {
+          "date": "Nov 25, 2026",
+          "order": "#13132016",
+          "total": 70.2
+        },
+        {
+          "date": "Nov 25, 2026",
+          "order": "#13132017",
+          "total": 70.2
+        },
+        {
+          "date": "Nov 25, 2026",
+          "order": "#13132020",
+          "total": 70.2
+        },
+        {
+          "date": "Nov 25, 2026",
+          "order": "#13132041",
+          "total": 202.46
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131901",
+          "total": 439.77
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131902",
+          "total": 446.97
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131903",
+          "total": 439.78
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131904",
+          "total": 435.66
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131905",
+          "total": 103.2
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131910",
+          "total": 206.4
+        },
+        {
+          "date": "Nov 24, 2026",
+          "order": "#13131915",
+          "total": 206.4
+        },
+        {
+          "date": "Nov 23, 2026",
+          "order": "#13131789",
+          "total": 206.4
+        },
         {
           "date": "Nov 19, 2026",
           "order": "#13131598",
@@ -89,11 +154,6 @@
         },
         {
           "date": "Nov 10, 2026",
-          "order": "#13130750",
-          "total": 1061.76
-        },
-        {
-          "date": "Nov 10, 2026",
           "order": "#13130811",
           "total": 516.0
         },
@@ -121,11 +181,6 @@
           "date": "Nov 9, 2026",
           "order": "#13130662",
           "total": 108294.38
-        },
-        {
-          "date": "Nov 6, 2026",
-          "order": "#13130503",
-          "total": 1112.52
         },
         {
           "date": "Nov 5, 2026",
@@ -164,59 +219,25 @@
         },
         {
           "date": "Nov 2, 2026",
-          "order": "#13129984",
-          "total": 39.61
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129985",
-          "total": 38.25
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129986",
-          "total": 49.09
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129987",
-          "total": 38.15
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129988",
-          "total": 56.31
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129989",
-          "total": 570.17
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129990",
-          "total": 654.58
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129991",
-          "total": 654.58
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129992",
-          "total": 870.14
-        },
-        {
-          "date": "Nov 2, 2026",
-          "order": "#13129993",
-          "total": 38.97
-        },
-        {
-          "date": "Nov 2, 2026",
           "order": "#13130027",
           "total": 618.63
-        },
+        }
+      ]
+    },
+    "d31to60": {
+      "label": "31-60 Days Rec.",
+      "unpaidLabel": "Unpaid",
+      "total": 37628.64,
+      "count": 21,
+      "trend": {
+        "changePct": 972.3,
+        "direction": "up"
+      },
+      "countTrend": {
+        "changePct": 5.0,
+        "direction": "up"
+      },
+      "rows": [
         {
           "date": "Oct 30, 2026",
           "order": "#13129850",
@@ -286,47 +307,11 @@
           "date": "Oct 26, 2026",
           "order": "#13129318",
           "total": 28451.69
-        }
-      ]
-    },
-    "d31to60": {
-      "label": "31-60 Days Rec.",
-      "unpaidLabel": "Unpaid",
-      "total": 7966.36,
-      "count": 19,
-      "trend": {
-        "changePct": 91.0,
-        "direction": "up"
-      },
-      "countTrend": {
-        "changePct": 26.7,
-        "direction": "up"
-      },
-      "rows": [
-        {
-          "date": "Oct 23, 2026",
-          "order": "#13129228",
-          "total": 1053.63
-        },
-        {
-          "date": "Oct 22, 2026",
-          "order": "#13129012",
-          "total": 791.02
-        },
-        {
-          "date": "Oct 22, 2026",
-          "order": "#13129021",
-          "total": 1747.94
         },
         {
           "date": "Oct 21, 2026",
           "order": "#13128910",
           "total": 103.2
-        },
-        {
-          "date": "Oct 21, 2026",
-          "order": "#13128943",
-          "total": 524.7
         },
         {
           "date": "Oct 13, 2026",
@@ -337,11 +322,6 @@
           "date": "Oct 12, 2026",
           "order": "#13128158",
           "total": 154.8
-        },
-        {
-          "date": "Oct 8, 2026",
-          "order": "#13127823",
-          "total": 2650.0
         },
         {
           "date": "Oct 5, 2026",
@@ -362,7 +342,23 @@
           "date": "Oct 2, 2026",
           "order": "#13127289",
           "total": 142.64
-        },
+        }
+      ]
+    },
+    "d61to90": {
+      "label": "61-90 Days Rec.",
+      "unpaidLabel": "Unpaid",
+      "total": 3509.18,
+      "count": 20,
+      "trend": {
+        "changePct": 1401.3,
+        "direction": "up"
+      },
+      "countTrend": {
+        "changePct": 1900.0,
+        "direction": "up"
+      },
+      "rows": [
         {
           "date": "Sep 30, 2026",
           "order": "#13127128",
@@ -397,23 +393,7 @@
           "date": "Sep 30, 2026",
           "order": "#13127144",
           "total": 14.04
-        }
-      ]
-    },
-    "d61to90": {
-      "label": "61-90 Days Rec.",
-      "unpaidLabel": "Unpaid",
-      "total": 4171.92,
-      "count": 15,
-      "trend": {
-        "changePct": 1684.8,
-        "direction": "up"
-      },
-      "countTrend": {
-        "changePct": 1400.0,
-        "direction": "up"
-      },
-      "rows": [
+        },
         {
           "date": "Sep 23, 2026",
           "order": "#13126383",
@@ -465,19 +445,9 @@
           "total": 111.96
         },
         {
-          "date": "Sep 22, 2026",
-          "order": "#13126329",
-          "total": 526.0
-        },
-        {
           "date": "Sep 21, 2026",
           "order": "#13126196",
           "total": 103.2
-        },
-        {
-          "date": "Sep 18, 2026",
-          "order": "#13126007",
-          "total": 235.02
         },
         {
           "date": "Sep 18, 2026",
@@ -507,7 +477,7 @@
       ]
     }
   },
-  "allTimeReceivable": 249829.55,
+  "allTimeReceivable": 240583.55,
   "monthly": [
     {
       "month": "2026-08",
@@ -517,28 +487,28 @@
     {
       "month": "2026-09",
       "label": "Sep",
-      "total": 4270.2
+      "total": 3509.18
     },
     {
       "month": "2026-10",
       "label": "Oct",
-      "total": 44395.93
+      "total": 37628.64
     },
     {
       "month": "2026-11",
       "label": "Nov",
-      "total": 200929.67
+      "total": 199211.98
     }
   ],
   "totalOutstanding": {
-    "total": 249829.55,
-    "count": 89,
+    "total": 240583.55,
+    "count": 83,
     "trend": {
-      "changePct": 1919.3,
+      "changePct": 481.5,
       "direction": "up"
     },
     "countTrend": {
-      "changePct": 154.3,
+      "changePct": 97.6,
       "direction": "up"
     }
   },
@@ -546,17 +516,17 @@
     {
       "key": "last30",
       "label": "Last 30 Days",
-      "pct": 95.0
+      "pct": 82.8
     },
     {
       "key": "d31to60",
       "label": "31-60 Days",
-      "pct": 3.2
+      "pct": 15.6
     },
     {
       "key": "d61to90",
       "label": "61-90 Days",
-      "pct": 1.7
+      "pct": 1.5
     },
     {
       "key": "d90plus",
@@ -565,69 +535,69 @@
     }
   ],
   "dso": {
-    "value": 6.9,
+    "value": 7.2,
     "trend": {
-      "changePct": 1625.0,
+      "changePct": 453.8,
       "direction": "up"
     },
     "salesWindowLabel": "(all sales)"
   },
-  "narrative": "AR grew 1919.3% vs. the prior 30 days, driven mainly by a 1684.8% jump in 61-90 Days receivables \u2014 prioritize collection on the 15 unpaid orders in that bucket before they roll into the next aging tier.",
+  "narrative": "AR grew 481.5% vs. the prior 30 days, driven mainly by a 1401.3% jump in 61-90 Days receivables \u2014 prioritize collection on the 20 unpaid orders in that bucket before they roll into the next aging tier.",
   "topCustomers": {
     "rows": [
       {
         "name": "Bobby Arthur",
-        "total": 108294.38,
-        "pct": 43.3,
-        "orderCount": 1,
+        "total": 108863.18,
+        "pct": 45.2,
+        "orderCount": 2,
         "flagged": true
       },
       {
         "name": "Edmond Rassi",
         "total": 29392.02,
-        "pct": 11.8,
+        "pct": 12.2,
         "orderCount": 2,
         "flagged": false
       },
       {
-        "name": "Luke Polles",
-        "total": 24575.24,
-        "pct": 9.8,
-        "orderCount": 7,
+        "name": "Bobby Zaph",
+        "total": 20660.41,
+        "pct": 8.6,
+        "orderCount": 4,
         "flagged": false
       },
       {
         "name": "Janet Richardson",
         "total": 20629.0,
-        "pct": 8.3,
+        "pct": 8.6,
         "orderCount": 2,
         "flagged": false
       },
       {
         "name": "ATTN: Ray Duncan",
         "total": 17398.2,
-        "pct": 7.0,
+        "pct": 7.2,
         "orderCount": 1,
         "flagged": false
       },
       {
         "name": "Yesenia Rubio",
         "total": 13921.5,
-        "pct": 5.6,
+        "pct": 5.8,
         "orderCount": 1,
         "flagged": false
       },
       {
         "name": "DCL Development Company",
-        "total": 7167.9,
-        "pct": 2.9,
-        "orderCount": 35,
+        "total": 7574.9,
+        "pct": 3.1,
+        "orderCount": 41,
         "flagged": false
       },
       {
         "name": "ATTN: Shaun Sargent",
         "total": 5671.87,
-        "pct": 2.3,
+        "pct": 2.4,
         "orderCount": 3,
         "flagged": false
       },
@@ -639,13 +609,13 @@
         "flagged": false
       },
       {
-        "name": "ally.reaume@earls.ca",
-        "total": 3152.49,
-        "pct": 1.3,
-        "orderCount": 11,
+        "name": "Kyle Hanner",
+        "total": 2111.58,
+        "pct": 0.9,
+        "orderCount": 1,
         "flagged": false
       }
     ],
-    "concentrationPct": 93.5
+    "concentrationPct": 95.5
   }
 }

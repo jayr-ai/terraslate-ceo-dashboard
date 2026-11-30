@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-23T11:02:57.935764Z",
+  "generatedAt": "2026-11-30T16:54:42.884457Z",
   "anchors": {
-    "sales": "2026-11-22",
-    "marketing": "2026-11-22",
-    "staffSales": "2026-11-22",
-    "graphicDesign": "2026-11-21",
+    "sales": "2026-11-29",
+    "marketing": "2026-11-30",
+    "staffSales": "2026-11-29",
+    "graphicDesign": "2026-11-27",
     "graphicsHours": "2026-10-02",
-    "terraSlateTracker": "2026-11-25"
+    "terraSlateTracker": "2026-12-08"
   },
   "salesAcrossChannels": {
     "windows": {
@@ -15,219 +15,58 @@
           {
             "id": "overall-sales",
             "label": "Overall Sales",
-            "value": "$9,587",
+            "value": "$10,475",
             "hero": true,
             "trend": {
-              "changePct": -41.3,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "shopify-sales",
-            "label": "Shopify Sales",
-            "value": "$6,954",
-            "hero": false,
-            "trend": {
-              "changePct": -47.9,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "amazon-sales",
-            "label": "Amazon Sales",
-            "value": "$2,633",
-            "hero": false,
-            "trend": {
-              "changePct": -6.9,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "walmart-sales",
-            "label": "Walmart Sales",
-            "value": "No data",
-            "empty": true
-          }
-        ],
-        "channelMix": [
-          {
-            "id": "shopify",
-            "label": "Shopify",
-            "pct": 72.5
-          },
-          {
-            "id": "amazon",
-            "label": "Amazon",
-            "pct": 27.5
-          },
-          {
-            "id": "walmart",
-            "label": "Walmart",
-            "pct": 0.0
-          }
-        ],
-        "windowStart": "2026-11-22",
-        "windowEnd": "2026-11-22"
-      },
-      "yesterday": {
-        "kpis": [
-          {
-            "id": "overall-sales",
-            "label": "Overall Sales",
-            "value": "$16,324",
-            "hero": true,
-            "trend": {
-              "changePct": -60.5,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "shopify-sales",
-            "label": "Shopify Sales",
-            "value": "$13,349",
-            "hero": false,
-            "trend": {
-              "changePct": -62.9,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "amazon-sales",
-            "label": "Amazon Sales",
-            "value": "$2,828",
-            "hero": false,
-            "trend": {
-              "changePct": -46.6,
-              "direction": "down"
-            },
-            "sparkline": null
-          },
-          {
-            "id": "walmart-sales",
-            "label": "Walmart Sales",
-            "value": "$148",
-            "hero": false,
-            "trend": {
-              "changePct": 351.5,
+              "changePct": 53.1,
               "direction": "up"
             },
             "sparkline": null
-          }
-        ],
-        "channelMix": [
-          {
-            "id": "shopify",
-            "label": "Shopify",
-            "pct": 81.8
-          },
-          {
-            "id": "amazon",
-            "label": "Amazon",
-            "pct": 17.3
-          },
-          {
-            "id": "walmart",
-            "label": "Walmart",
-            "pct": 0.9
-          }
-        ],
-        "windowStart": "2026-11-21",
-        "windowEnd": "2026-11-21"
-      },
-      "last7": {
-        "kpis": [
-          {
-            "id": "overall-sales",
-            "label": "Overall Sales",
-            "value": "$275,884",
-            "hero": true,
-            "trend": {
-              "changePct": -18.6,
-              "direction": "down"
-            },
-            "sparkline": [
-              54252.74,
-              51381.07,
-              66523.9,
-              36483.86,
-              41332.2,
-              16324.15,
-              9586.58
-            ]
           },
           {
             "id": "shopify-sales",
             "label": "Shopify Sales",
-            "value": "$247,511",
+            "value": "$7,726",
             "hero": false,
             "trend": {
-              "changePct": -19.9,
-              "direction": "down"
+              "changePct": 66.3,
+              "direction": "up"
             },
-            "sparkline": [
-              50115.43,
-              47016.67,
-              61871.86,
-              32202.4,
-              36001.81,
-              13348.51,
-              6953.9
-            ]
+            "sparkline": null
           },
           {
             "id": "amazon-sales",
             "label": "Amazon Sales",
-            "value": "$28,035",
+            "value": "$2,739",
             "hero": false,
             "trend": {
-              "changePct": -4.8,
-              "direction": "down"
+              "changePct": 26.1,
+              "direction": "up"
             },
-            "sparkline": [
-              4112.41,
-              4292.46,
-              4604.07,
-              4267.9,
-              5297.66,
-              2827.85,
-              2632.68
-            ]
+            "sparkline": null
           },
           {
             "id": "walmart-sales",
             "label": "Walmart Sales",
-            "value": "$339",
+            "value": "$11",
             "hero": false,
             "trend": {
-              "changePct": 167.5,
-              "direction": "up"
+              "changePct": -54.2,
+              "direction": "down"
             },
-            "sparkline": [
-              24.9,
-              71.94,
-              47.97,
-              13.56,
-              32.73,
-              147.79,
-              0.0
-            ]
+            "sparkline": null
           }
         ],
         "channelMix": [
           {
             "id": "shopify",
             "label": "Shopify",
-            "pct": 89.7
+            "pct": 73.8
           },
           {
             "id": "amazon",
             "label": "Amazon",
-            "pct": 10.2
+            "pct": 26.1
           },
           {
             "id": "walmart",
@@ -235,28 +74,187 @@
             "pct": 0.1
           }
         ],
-        "windowStart": "2026-11-16",
-        "windowEnd": "2026-11-22"
+        "windowStart": "2026-11-29",
+        "windowEnd": "2026-11-29"
+      },
+      "yesterday": {
+        "kpis": [
+          {
+            "id": "overall-sales",
+            "label": "Overall Sales",
+            "value": "$6,843",
+            "hero": true,
+            "trend": {
+              "changePct": -71.0,
+              "direction": "down"
+            },
+            "sparkline": null
+          },
+          {
+            "id": "shopify-sales",
+            "label": "Shopify Sales",
+            "value": "$4,647",
+            "hero": false,
+            "trend": {
+              "changePct": -77.2,
+              "direction": "down"
+            },
+            "sparkline": null
+          },
+          {
+            "id": "amazon-sales",
+            "label": "Amazon Sales",
+            "value": "$2,172",
+            "hero": false,
+            "trend": {
+              "changePct": -28.2,
+              "direction": "down"
+            },
+            "sparkline": null
+          },
+          {
+            "id": "walmart-sales",
+            "label": "Walmart Sales",
+            "value": "$24",
+            "hero": false,
+            "trend": {
+              "changePct": -88.6,
+              "direction": "down"
+            },
+            "sparkline": null
+          }
+        ],
+        "channelMix": [
+          {
+            "id": "shopify",
+            "label": "Shopify",
+            "pct": 67.9
+          },
+          {
+            "id": "amazon",
+            "label": "Amazon",
+            "pct": 31.7
+          },
+          {
+            "id": "walmart",
+            "label": "Walmart",
+            "pct": 0.3
+          }
+        ],
+        "windowStart": "2026-11-28",
+        "windowEnd": "2026-11-28"
+      },
+      "last7": {
+        "kpis": [
+          {
+            "id": "overall-sales",
+            "label": "Overall Sales",
+            "value": "$204,749",
+            "hero": true,
+            "trend": {
+              "changePct": -25.8,
+              "direction": "down"
+            },
+            "sparkline": [
+              76302.55,
+              50514.68,
+              31804.44,
+              5193.43,
+              23615.8,
+              6843.13,
+              10475.32
+            ]
+          },
+          {
+            "id": "shopify-sales",
+            "label": "Shopify Sales",
+            "value": "$175,218",
+            "hero": false,
+            "trend": {
+              "changePct": -29.2,
+              "direction": "down"
+            },
+            "sparkline": [
+              69652.25,
+              43321.65,
+              26684.14,
+              2806.58,
+              20381.23,
+              4646.94,
+              7725.68
+            ]
+          },
+          {
+            "id": "amazon-sales",
+            "label": "Amazon Sales",
+            "value": "$29,057",
+            "hero": false,
+            "trend": {
+              "changePct": 3.6,
+              "direction": "up"
+            },
+            "sparkline": [
+              6623.38,
+              7146.1,
+              5106.4,
+              2245.15,
+              3024.65,
+              2172.29,
+              2738.69
+            ]
+          },
+          {
+            "id": "walmart-sales",
+            "label": "Walmart Sales",
+            "value": "$474",
+            "hero": false,
+            "trend": {
+              "changePct": 39.9,
+              "direction": "up"
+            },
+            "sparkline": [
+              26.92,
+              46.93,
+              13.9,
+              141.7,
+              209.92,
+              23.9,
+              10.95
+            ]
+          }
+        ],
+        "channelMix": [
+          {
+            "id": "shopify",
+            "label": "Shopify",
+            "pct": 85.6
+          },
+          {
+            "id": "amazon",
+            "label": "Amazon",
+            "pct": 14.2
+          },
+          {
+            "id": "walmart",
+            "label": "Walmart",
+            "pct": 0.2
+          }
+        ],
+        "windowStart": "2026-11-23",
+        "windowEnd": "2026-11-29"
       },
       "last30": {
         "kpis": [
           {
             "id": "overall-sales",
             "label": "Overall Sales",
-            "value": "$1,213,580",
+            "value": "$1,126,314",
             "hero": true,
             "trend": {
-              "changePct": 13.4,
+              "changePct": 2.4,
               "direction": "up"
             },
             "sparkline": [
-              8007.94,
-              7596.33,
-              82117.54,
-              61402.04,
-              56069.08,
-              39195.32,
-              37626.74,
               8939.72,
               8257.69,
               50414.78,
@@ -279,26 +277,26 @@
               36483.86,
               41332.2,
               16324.15,
-              9586.58
+              9586.58,
+              76302.55,
+              50514.68,
+              31804.44,
+              5193.43,
+              23615.8,
+              6843.13,
+              10475.32
             ]
           },
           {
             "id": "shopify-sales",
             "label": "Shopify Sales",
-            "value": "$1,092,786",
+            "value": "$1,006,858",
             "hero": false,
             "trend": {
-              "changePct": 15.4,
+              "changePct": 2.7,
               "direction": "up"
             },
             "sparkline": [
-              5368.36,
-              6197.08,
-              74311.13,
-              54563.99,
-              51164.26,
-              36505.88,
-              33035.69,
               6792.31,
               6029.06,
               44535.44,
@@ -321,26 +319,26 @@
               32202.4,
               36001.81,
               13348.51,
-              6953.9
+              6953.9,
+              69652.25,
+              43321.65,
+              26684.14,
+              2806.58,
+              20381.23,
+              4646.94,
+              7725.68
             ]
           },
           {
             "id": "amazon-sales",
             "label": "Amazon Sales",
-            "value": "$120,402",
+            "value": "$119,107",
             "hero": false,
             "trend": {
-              "changePct": 1.1,
+              "changePct": 1.9,
               "direction": "up"
             },
             "sparkline": [
-              2630.63,
-              1399.25,
-              7555.17,
-              6829.1,
-              4864.92,
-              2497.14,
-              4575.1,
               2147.41,
               2228.63,
               6445.18,
@@ -363,26 +361,26 @@
               4267.9,
               5297.66,
               2827.85,
-              2632.68
+              2632.68,
+              6623.38,
+              7146.1,
+              5106.4,
+              2245.15,
+              3024.65,
+              2172.29,
+              2738.69
             ]
           },
           {
             "id": "walmart-sales",
             "label": "Walmart Sales",
-            "value": "$392",
+            "value": "$349",
             "hero": false,
             "trend": {
-              "changePct": -88.6,
+              "changePct": -87.1,
               "direction": "down"
             },
             "sparkline": [
-              8.95,
-              0.0,
-              251.24,
-              8.95,
-              39.9,
-              192.3,
-              15.95,
               0.0,
               0.0,
               -565.84,
@@ -405,7 +403,14 @@
               13.56,
               32.73,
               147.79,
-              0.0
+              0.0,
+              26.92,
+              46.93,
+              13.9,
+              141.7,
+              209.92,
+              23.9,
+              10.95
             ]
           }
         ],
@@ -413,12 +418,12 @@
           {
             "id": "shopify",
             "label": "Shopify",
-            "pct": 90.0
+            "pct": 89.4
           },
           {
             "id": "amazon",
             "label": "Amazon",
-            "pct": 9.9
+            "pct": 10.6
           },
           {
             "id": "walmart",
@@ -426,18 +431,18 @@
             "pct": 0.0
           }
         ],
-        "windowStart": "2026-10-24",
-        "windowEnd": "2026-11-22"
+        "windowStart": "2026-10-31",
+        "windowEnd": "2026-11-29"
       },
       "thisMonth": {
         "kpis": [
           {
             "id": "overall-sales",
             "label": "Overall Sales",
-            "value": "$912,625",
+            "value": "$1,117,374",
             "hero": true,
             "trend": {
-              "changePct": 18.2,
+              "changePct": 12.4,
               "direction": "up"
             },
             "sparkline": [
@@ -462,16 +467,23 @@
               36483.86,
               41332.2,
               16324.15,
-              9586.58
+              9586.58,
+              76302.55,
+              50514.68,
+              31804.44,
+              5193.43,
+              23615.8,
+              6843.13,
+              10475.32
             ]
           },
           {
             "id": "shopify-sales",
             "label": "Shopify Sales",
-            "value": "$824,848",
+            "value": "$1,000,066",
             "hero": false,
             "trend": {
-              "changePct": 19.9,
+              "changePct": 13.3,
               "direction": "up"
             },
             "sparkline": [
@@ -496,16 +508,23 @@
               32202.4,
               36001.81,
               13348.51,
-              6953.9
+              6953.9,
+              69652.25,
+              43321.65,
+              26684.14,
+              2806.58,
+              20381.23,
+              4646.94,
+              7725.68
             ]
           },
           {
             "id": "amazon-sales",
             "label": "Amazon Sales",
-            "value": "$87,903",
+            "value": "$116,960",
             "hero": false,
             "trend": {
-              "changePct": 7.4,
+              "changePct": 7.0,
               "direction": "up"
             },
             "sparkline": [
@@ -530,16 +549,23 @@
               4267.9,
               5297.66,
               2827.85,
-              2632.68
+              2632.68,
+              6623.38,
+              7146.1,
+              5106.4,
+              2245.15,
+              3024.65,
+              2172.29,
+              2738.69
             ]
           },
           {
             "id": "walmart-sales",
             "label": "Walmart Sales",
-            "value": "$-126",
+            "value": "$349",
             "hero": false,
             "trend": {
-              "changePct": -106.4,
+              "changePct": -83.5,
               "direction": "down"
             },
             "sparkline": [
@@ -564,7 +590,14 @@
               13.56,
               32.73,
               147.79,
-              0.0
+              0.0,
+              26.92,
+              46.93,
+              13.9,
+              141.7,
+              209.92,
+              23.9,
+              10.95
             ]
           }
         ],
@@ -572,21 +605,21 @@
           {
             "id": "shopify",
             "label": "Shopify",
-            "pct": 90.4
+            "pct": 89.5
           },
           {
             "id": "amazon",
             "label": "Amazon",
-            "pct": 9.6
+            "pct": 10.5
           },
           {
             "id": "walmart",
             "label": "Walmart",
-            "pct": -0.0
+            "pct": 0.0
           }
         ],
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-22"
+        "windowEnd": "2026-11-29"
       },
       "lastMonth": {
         "kpis": [
@@ -792,219 +825,219 @@
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "0.10",
+            "value": "0.90",
             "trend": {
-              "changePct": -97.1,
-              "direction": "down"
+              "changePct": 20.2,
+              "direction": "up"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$0.81K",
+            "value": "$1.71K",
             "trend": {
-              "changePct": -52.3,
-              "direction": "down"
+              "changePct": 7.1,
+              "direction": "up"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$404",
+            "value": "$244",
             "trend": {
-              "changePct": 138.3,
+              "changePct": 7.1,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$0.08K",
+            "value": "$1.54K",
             "trend": {
-              "changePct": -98.6,
-              "direction": "down"
+              "changePct": 28.8,
+              "direction": "up"
             }
           }
         ],
-        "windowStart": "2026-11-22",
-        "windowEnd": "2026-11-22"
+        "windowStart": "2026-11-29",
+        "windowEnd": "2026-11-29"
       },
       "yesterday": {
         "tiles": [
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "3.64",
+            "value": "0.75",
             "trend": {
-              "changePct": 1.6,
-              "direction": "up"
+              "changePct": -61.6,
+              "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$1.70K",
+            "value": "$1.59K",
             "trend": {
-              "changePct": -44.2,
+              "changePct": -48.7,
               "direction": "down"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$170",
+            "value": "$227",
             "trend": {
-              "changePct": 41.1,
+              "changePct": 23.1,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$6.17K",
+            "value": "$1.19K",
             "trend": {
-              "changePct": -43.3,
+              "changePct": -80.3,
               "direction": "down"
             }
           }
         ],
-        "windowStart": "2026-11-21",
-        "windowEnd": "2026-11-21"
+        "windowStart": "2026-11-28",
+        "windowEnd": "2026-11-28"
       },
       "last7": {
         "tiles": [
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "3.11",
+            "value": "2.52",
             "trend": {
-              "changePct": -7.5,
+              "changePct": -26.1,
               "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$18.67K",
+            "value": "$19.34K",
             "trend": {
-              "changePct": 2.5,
-              "direction": "up"
+              "changePct": -1.0,
+              "direction": "down"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$109",
+            "value": "$132",
             "trend": {
-              "changePct": 19.9,
+              "changePct": 36.5,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$58.02K",
+            "value": "$48.71K",
             "trend": {
-              "changePct": -5.2,
+              "changePct": -26.8,
               "direction": "down"
             }
           }
         ],
-        "windowStart": "2026-11-16",
-        "windowEnd": "2026-11-22"
+        "windowStart": "2026-11-23",
+        "windowEnd": "2026-11-29"
       },
       "last30": {
         "tiles": [
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "4.13",
+            "value": "3.73",
             "trend": {
-              "changePct": -0.5,
+              "changePct": -13.3,
               "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$74.55K",
+            "value": "$77.90K",
             "trend": {
-              "changePct": 2.5,
+              "changePct": 8.5,
               "direction": "up"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$87",
+            "value": "$93",
             "trend": {
-              "changePct": 13.2,
+              "changePct": 17.9,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$308.20K",
+            "value": "$290.68K",
             "trend": {
-              "changePct": 2.1,
-              "direction": "up"
+              "changePct": -5.9,
+              "direction": "down"
             }
           }
         ],
-        "windowStart": "2026-10-24",
-        "windowEnd": "2026-11-22"
+        "windowStart": "2026-10-31",
+        "windowEnd": "2026-11-29"
       },
       "thisMonth": {
         "tiles": [
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "3.95",
+            "value": "3.76",
             "trend": {
-              "changePct": -10.7,
+              "changePct": -7.6,
               "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$56.06K",
+            "value": "$76.25K",
             "trend": {
-              "changePct": 10.3,
+              "changePct": 11.1,
               "direction": "up"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$88",
+            "value": "$92",
             "trend": {
-              "changePct": 8.4,
+              "changePct": 10.7,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$221.31K",
+            "value": "$286.89K",
             "trend": {
-              "changePct": -1.5,
-              "direction": "down"
+              "changePct": 2.6,
+              "direction": "up"
             }
           }
         ],
         "windowStart": "2026-11-01",
-        "windowEnd": "2026-11-22"
+        "windowEnd": "2026-11-29"
       },
       "lastMonth": {
         "tiles": [
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "4.24",
+            "value": "4.26",
             "trend": {
-              "changePct": -14.4,
+              "changePct": -14.0,
               "direction": "down"
             }
           },
@@ -1022,16 +1055,16 @@
             "label": "CPA Combined",
             "value": "$80",
             "trend": {
-              "changePct": 13.7,
+              "changePct": 13.3,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$311.22K",
+            "value": "$312.72K",
             "trend": {
-              "changePct": -8.5,
+              "changePct": -8.0,
               "direction": "down"
             }
           }
@@ -1044,24 +1077,25 @@
   "breadwinnaz": {
     "windows": {
       "today": {
-        "rows": []
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Sean Detschermitsch",
+            "sales": 2374.11
+          },
+          {
+            "rank": 2,
+            "name": "Mark Ruiz",
+            "sales": 679.21
+          }
+        ]
       },
       "yesterday": {
         "rows": [
           {
             "rank": 1,
-            "name": "Ian Gindhart",
-            "sales": 1415.9
-          },
-          {
-            "rank": 2,
-            "name": "Julian Meisner",
-            "sales": 544.77
-          },
-          {
-            "rank": 3,
-            "name": "Sean Detschermitsch",
-            "sales": 464.7
+            "name": "Mark Ruiz",
+            "sales": 136.85
           }
         ]
       },
@@ -1069,28 +1103,28 @@
         "rows": [
           {
             "rank": 1,
-            "name": "Ian Gindhart",
-            "sales": 42523.01
+            "name": "Julian Meisner",
+            "sales": 38330.02
           },
           {
             "rank": 2,
-            "name": "Mark Ruiz",
-            "sales": 38273.77
+            "name": "Sean Detschermitsch",
+            "sales": 20887.75
           },
           {
             "rank": 3,
-            "name": "Julian Meisner",
-            "sales": 29448.65
+            "name": "Ian Gindhart",
+            "sales": 15771.63
           },
           {
             "rank": 4,
-            "name": "Sean Detschermitsch",
-            "sales": 8768.45
+            "name": "Mark Ruiz",
+            "sales": 14529.52
           },
           {
             "rank": 5,
             "name": "Maralisa Dictor",
-            "sales": 7635.74
+            "sales": 2531.14
           },
           {
             "rank": 6,
@@ -1104,32 +1138,32 @@
           {
             "rank": 1,
             "name": "Ian Gindhart",
-            "sales": 210474.83
+            "sales": 196455.91
           },
           {
             "rank": 2,
             "name": "Julian Meisner",
-            "sales": 150739.96
+            "sales": 129230.72
           },
           {
             "rank": 3,
             "name": "Mark Ruiz",
-            "sales": 129232.03
+            "sales": 124494.31
           },
           {
             "rank": 4,
             "name": "Sean Detschermitsch",
-            "sales": 47339.86
+            "sales": 59167.77
           },
           {
             "rank": 5,
             "name": "Maralisa Dictor",
-            "sales": 38282.85
+            "sales": 22232.95
           },
           {
             "rank": 6,
             "name": "Bikus Rodriguez",
-            "sales": -100.0
+            "sales": 0.0
           }
         ]
       },
@@ -1138,27 +1172,27 @@
           {
             "rank": 1,
             "name": "Ian Gindhart",
-            "sales": 180684.28
+            "sales": 196455.91
           },
           {
             "rank": 2,
-            "name": "Mark Ruiz",
-            "sales": 109964.79
+            "name": "Julian Meisner",
+            "sales": 129230.72
           },
           {
             "rank": 3,
-            "name": "Julian Meisner",
-            "sales": 90900.7
+            "name": "Mark Ruiz",
+            "sales": 124494.31
           },
           {
             "rank": 4,
             "name": "Sean Detschermitsch",
-            "sales": 38269.32
+            "sales": 59157.07
           },
           {
             "rank": 5,
             "name": "Maralisa Dictor",
-            "sales": 19701.81
+            "sales": 22232.95
           },
           {
             "rank": 6,
@@ -1206,30 +1240,20 @@
   "proofTeamSales": {
     "windows": {
       "today": {
-        "rows": [
-          {
-            "name": "Jose Soto",
-            "sales": 720.11
-          }
-        ]
+        "rows": []
       },
       "yesterday": {
-        "rows": [
-          {
-            "name": "Jose Soto",
-            "sales": 354.93
-          }
-        ]
+        "rows": []
       },
       "last7": {
         "rows": [
           {
             "name": "Jose Soto",
-            "sales": 5094.46
+            "sales": 1873.2
           },
           {
             "name": "Dakota George",
-            "sales": 0.0
+            "sales": 131.63
           }
         ]
       },
@@ -1237,11 +1261,11 @@
         "rows": [
           {
             "name": "Dakota George",
-            "sales": 16692.94
+            "sales": 15916.96
           },
           {
             "name": "Jose Soto",
-            "sales": 10680.25
+            "sales": 10543.75
           }
         ]
       },
@@ -1249,11 +1273,11 @@
         "rows": [
           {
             "name": "Dakota George",
-            "sales": 15785.33
+            "sales": 15916.96
           },
           {
             "name": "Jose Soto",
-            "sales": 8670.55
+            "sales": 10543.75
           }
         ]
       },
@@ -1277,42 +1301,37 @@
         "rows": []
       },
       "yesterday": {
-        "rows": [
-          {
-            "name": "Steven Peralta Cornejo",
-            "sales": 1279.52
-          }
-        ]
+        "rows": []
       },
       "last7": {
         "rows": [
           {
-            "name": "Luke Bosick",
-            "sales": 8262.27
-          },
-          {
             "name": "Bailey Pixton",
-            "sales": 6567.0
+            "sales": 9643.35
           },
           {
             "name": "Steven Peralta Cornejo",
-            "sales": 5501.98
+            "sales": 2008.32
+          },
+          {
+            "name": "Luke Bosick",
+            "sales": 1467.84
           }
         ]
       },
       "last30": {
         "rows": [
           {
-            "name": "Steven Peralta Cornejo",
-            "sales": 26250.87
+            "name": "Bailey Pixton",
+            "sales": 29375.44
           },
           {
-            "name": "Bailey Pixton",
-            "sales": 22077.02
+            "name": "Steven Peralta Cornejo",
+            "sales": 21344.92
           },
           {
             "name": "Luke Bosick",
-            "sales": 20615.74
+            "sales": 15532.04
           }
         ]
       },
@@ -1320,15 +1339,15 @@
         "rows": [
           {
             "name": "Bailey Pixton",
-            "sales": 19732.09
+            "sales": 29375.44
           },
           {
             "name": "Steven Peralta Cornejo",
-            "sales": 19336.6
+            "sales": 21344.92
           },
           {
             "name": "Luke Bosick",
-            "sales": 14064.2
+            "sales": 15532.04
           }
         ]
       },
@@ -1353,37 +1372,34 @@
   "graphicDesignValue": {
     "windows": {
       "today": {
+        "value": 0,
+        "trend": null
+      },
+      "yesterday": {
         "value": 0.0,
         "trend": {
           "changePct": -100.0,
           "direction": "down"
         }
       },
-      "yesterday": {
-        "value": 1279.52,
-        "trend": {
-          "changePct": 76.0,
-          "direction": "up"
-        }
-      },
       "last7": {
-        "value": 8382.12,
+        "value": 3815.21,
         "trend": {
-          "changePct": 38.6,
-          "direction": "up"
+          "changePct": -54.5,
+          "direction": "down"
         }
       },
       "last30": {
-        "value": 26164.83,
+        "value": 26504.86,
         "trend": {
-          "changePct": 98.6,
+          "changePct": 89.1,
           "direction": "up"
         }
       },
       "thisMonth": {
-        "value": 22689.65,
+        "value": 26504.86,
         "trend": {
-          "changePct": 149.7,
+          "changePct": 110.7,
           "direction": "up"
         }
       },
@@ -1496,37 +1512,37 @@
           {
             "id": "production-order-value",
             "label": "Production Order Value",
-            "value": "$248,368",
+            "value": "$171,932",
             "trend": {
-              "changePct": 22.7,
-              "direction": "up"
+              "changePct": -10.6,
+              "direction": "down"
             }
           },
           {
             "id": "printed-orders",
             "label": "Printed Orders",
-            "value": "377",
+            "value": "273",
             "trend": {
-              "changePct": 5.6,
-              "direction": "up"
+              "changePct": -5.5,
+              "direction": "down"
             }
           },
           {
             "id": "blank-order-value",
             "label": "Blank Order Value",
-            "value": "$54,570",
+            "value": "$28,957",
             "trend": {
-              "changePct": 12.3,
-              "direction": "up"
+              "changePct": -36.2,
+              "direction": "down"
             }
           },
           {
             "id": "blank-orders",
             "label": "Blank Orders",
-            "value": "174",
+            "value": "134",
             "trend": {
-              "changePct": -30.7,
-              "direction": "down"
+              "changePct": 2.3,
+              "direction": "up"
             }
           }
         ]
@@ -1536,38 +1552,26 @@
           {
             "id": "production-order-value",
             "label": "Production Order Value",
-            "value": "$450,800",
-            "trend": {
-              "changePct": -15.4,
-              "direction": "down"
-            }
+            "value": "$364,147",
+            "trend": null
           },
           {
             "id": "printed-orders",
             "label": "Printed Orders",
-            "value": "734",
-            "trend": {
-              "changePct": -21.1,
-              "direction": "down"
-            }
+            "value": "563",
+            "trend": null
           },
           {
             "id": "blank-order-value",
             "label": "Blank Order Value",
-            "value": "$209,029",
-            "trend": {
-              "changePct": 47.7,
-              "direction": "up"
-            }
+            "value": "$74,378",
+            "trend": null
           },
           {
             "id": "blank-orders",
             "label": "Blank Orders",
-            "value": "880",
-            "trend": {
-              "changePct": 3.5,
-              "direction": "up"
-            }
+            "value": "265",
+            "trend": null
           }
         ]
       },
@@ -1576,38 +1580,26 @@
           {
             "id": "production-order-value",
             "label": "Production Order Value",
-            "value": "$450,800",
-            "trend": {
-              "changePct": 83.2,
-              "direction": "up"
-            }
+            "value": "$364,147",
+            "trend": null
           },
           {
             "id": "printed-orders",
             "label": "Printed Orders",
-            "value": "734",
-            "trend": {
-              "changePct": 66.1,
-              "direction": "up"
-            }
+            "value": "563",
+            "trend": null
           },
           {
             "id": "blank-order-value",
             "label": "Blank Order Value",
-            "value": "$146,760",
-            "trend": {
-              "changePct": 6.2,
-              "direction": "up"
-            }
+            "value": "$74,378",
+            "trend": null
           },
           {
             "id": "blank-orders",
             "label": "Blank Orders",
-            "value": "642",
-            "trend": {
-              "changePct": -20.8,
-              "direction": "down"
-            }
+            "value": "265",
+            "trend": null
           }
         ]
       },
@@ -1616,31 +1608,25 @@
           {
             "id": "production-order-value",
             "label": "Production Order Value",
-            "value": "$530,672",
-            "trend": {
-              "changePct": 23813.8,
-              "direction": "up"
-            }
+            "value": "No data",
+            "empty": true
           },
           {
             "id": "printed-orders",
             "label": "Printed Orders",
-            "value": "928",
-            "trend": {
-              "changePct": 46300.0,
-              "direction": "up"
-            }
+            "value": "0",
+            "trend": null
           },
           {
             "id": "blank-order-value",
             "label": "Blank Order Value",
-            "value": "$203,777",
-            "trend": null
+            "value": "No data",
+            "empty": true
           },
           {
             "id": "blank-orders",
             "label": "Blank Orders",
-            "value": "1088",
+            "value": "0",
             "trend": null
           }
         ]
@@ -1649,48 +1635,6 @@
   },
   "dailyRaw": {
     "sales": [
-      {
-        "date": "2026-05-27",
-        "shopify": 76820.12,
-        "amazon": 5042.54,
-        "walmart": 62.0
-      },
-      {
-        "date": "2026-05-28",
-        "shopify": 37920.53,
-        "amazon": 5055.31,
-        "walmart": 33.94
-      },
-      {
-        "date": "2026-05-29",
-        "shopify": 52680.63,
-        "amazon": 4732.68,
-        "walmart": 17.9
-      },
-      {
-        "date": "2026-05-30",
-        "shopify": 4935.21,
-        "amazon": 2626.62,
-        "walmart": 25.0
-      },
-      {
-        "date": "2026-05-31",
-        "shopify": 7654.95,
-        "amazon": 1153.2,
-        "walmart": 80.89
-      },
-      {
-        "date": "2026-06-01",
-        "shopify": 39153.09,
-        "amazon": 5490.14,
-        "walmart": 380.65
-      },
-      {
-        "date": "2026-06-02",
-        "shopify": 53523.02,
-        "amazon": 4319.27,
-        "walmart": 53.94
-      },
       {
         "date": "2026-06-03",
         "shopify": 65648.03,
@@ -2728,51 +2672,51 @@
         "shopify": 6953.9,
         "amazon": 2632.68,
         "walmart": 0.0
+      },
+      {
+        "date": "2026-11-23",
+        "shopify": 69652.25,
+        "amazon": 6623.38,
+        "walmart": 26.92
+      },
+      {
+        "date": "2026-11-24",
+        "shopify": 43321.65,
+        "amazon": 7146.1,
+        "walmart": 46.93
+      },
+      {
+        "date": "2026-11-25",
+        "shopify": 26684.14,
+        "amazon": 5106.4,
+        "walmart": 13.9
+      },
+      {
+        "date": "2026-11-26",
+        "shopify": 2806.58,
+        "amazon": 2245.15,
+        "walmart": 141.7
+      },
+      {
+        "date": "2026-11-27",
+        "shopify": 20381.23,
+        "amazon": 3024.65,
+        "walmart": 209.92
+      },
+      {
+        "date": "2026-11-28",
+        "shopify": 4646.94,
+        "amazon": 2172.29,
+        "walmart": 23.9
+      },
+      {
+        "date": "2026-11-29",
+        "shopify": 7725.68,
+        "amazon": 2738.69,
+        "walmart": 10.95
       }
     ],
     "marketing": [
-      {
-        "date": "2026-05-27",
-        "spend": 1617.13,
-        "purchaseValue": 17039.46,
-        "conversions": 42.3
-      },
-      {
-        "date": "2026-05-28",
-        "spend": 1315.79,
-        "purchaseValue": 15391.52,
-        "conversions": 41.7
-      },
-      {
-        "date": "2026-05-29",
-        "spend": 1143.07,
-        "purchaseValue": 6279.87,
-        "conversions": 24.3
-      },
-      {
-        "date": "2026-05-30",
-        "spend": 506.21,
-        "purchaseValue": 3764.58,
-        "conversions": 8.8
-      },
-      {
-        "date": "2026-05-31",
-        "spend": 732.69,
-        "purchaseValue": 3297.75,
-        "conversions": 5.6
-      },
-      {
-        "date": "2026-06-01",
-        "spend": 1553.22,
-        "purchaseValue": 10425.88,
-        "conversions": 33.0
-      },
-      {
-        "date": "2026-06-02",
-        "spend": 1762.05,
-        "purchaseValue": 18228.84,
-        "conversions": 33.5
-      },
       {
         "date": "2026-06-03",
         "spend": 1589.36,
@@ -3646,8 +3590,8 @@
       {
         "date": "2026-10-26",
         "spend": 3287.93,
-        "purchaseValue": 11127.54,
-        "conversions": 29.0
+        "purchaseValue": 12331.29,
+        "conversions": 30.0
       },
       {
         "date": "2026-10-27",
@@ -3664,14 +3608,14 @@
       {
         "date": "2026-10-29",
         "spend": 2907.63,
-        "purchaseValue": 26593.85,
-        "conversions": 45.3
+        "purchaseValue": 26601.55,
+        "conversions": 46.3
       },
       {
         "date": "2026-10-30",
         "spend": 2418.12,
-        "purchaseValue": 9242.27,
-        "conversions": 27.0
+        "purchaseValue": 9524.27,
+        "conversions": 28.0
       },
       {
         "date": "2026-10-31",
@@ -3688,32 +3632,32 @@
       {
         "date": "2026-11-02",
         "spend": 2983.94,
-        "purchaseValue": 20728.28,
-        "conversions": 47.6
+        "purchaseValue": 23168.16,
+        "conversions": 51.8
       },
       {
         "date": "2026-11-03",
         "spend": 2790.54,
-        "purchaseValue": 11372.89,
-        "conversions": 43.2
+        "purchaseValue": 11852.15,
+        "conversions": 45.7
       },
       {
         "date": "2026-11-04",
         "spend": 3415.19,
-        "purchaseValue": 11912.1,
-        "conversions": 41.6
+        "purchaseValue": 12004.1,
+        "conversions": 42.6
       },
       {
         "date": "2026-11-05",
         "spend": 2963.26,
-        "purchaseValue": 24886.54,
-        "conversions": 50.8
+        "purchaseValue": 25103.76,
+        "conversions": 51.9
       },
       {
         "date": "2026-11-06",
         "spend": 2417.56,
-        "purchaseValue": 19088.3,
-        "conversions": 44.5
+        "purchaseValue": 21137.36,
+        "conversions": 48.5
       },
       {
         "date": "2026-11-07",
@@ -3730,8 +3674,8 @@
       {
         "date": "2026-11-09",
         "spend": 3049.88,
-        "purchaseValue": 7010.84,
-        "conversions": 28.7
+        "purchaseValue": 7088.77,
+        "conversions": 29.4
       },
       {
         "date": "2026-11-10",
@@ -3742,8 +3686,8 @@
       {
         "date": "2026-11-11",
         "spend": 2890.93,
-        "purchaseValue": 14113.13,
-        "conversions": 29.2
+        "purchaseValue": 15491.14,
+        "conversions": 30.7
       },
       {
         "date": "2026-11-12",
@@ -3753,9 +3697,9 @@
       },
       {
         "date": "2026-11-13",
-        "spend": 3166.71,
-        "purchaseValue": 5644.42,
-        "conversions": 30.0
+        "spend": 3166.63,
+        "purchaseValue": 7282.1,
+        "conversions": 32.1
       },
       {
         "date": "2026-11-14",
@@ -3771,15 +3715,15 @@
       },
       {
         "date": "2026-11-16",
-        "spend": 3455.17,
-        "purchaseValue": 16142.64,
-        "conversions": 48.0
+        "spend": 3455.04,
+        "purchaseValue": 17798.79,
+        "conversions": 51.3
       },
       {
         "date": "2026-11-17",
         "spend": 2841.14,
-        "purchaseValue": 11092.76,
-        "conversions": 37.5
+        "purchaseValue": 11123.62,
+        "conversions": 38.6
       },
       {
         "date": "2026-11-18",
@@ -3790,259 +3734,71 @@
       {
         "date": "2026-11-19",
         "spend": 3404.48,
-        "purchaseValue": 4981.66,
-        "conversions": 20.4
+        "purchaseValue": 5807.1,
+        "conversions": 24.5
       },
       {
         "date": "2026-11-20",
-        "spend": 3039.24,
-        "purchaseValue": 10888.16,
-        "conversions": 25.3
+        "spend": 3039.51,
+        "purchaseValue": 14219.94,
+        "conversions": 36.8
       },
       {
         "date": "2026-11-21",
-        "spend": 1695.24,
-        "purchaseValue": 6169.29,
-        "conversions": 10.0
+        "spend": 1695.32,
+        "purchaseValue": 7264.33,
+        "conversions": 11.8
       },
       {
         "date": "2026-11-22",
-        "spend": 807.86,
-        "purchaseValue": 83.99,
-        "conversions": 2.0
+        "spend": 1663.8,
+        "purchaseValue": 1645.82,
+        "conversions": 11.5
+      },
+      {
+        "date": "2026-11-23",
+        "spend": 3535.5,
+        "purchaseValue": 20965.89,
+        "conversions": 48.4
+      },
+      {
+        "date": "2026-11-24",
+        "spend": 3419.12,
+        "purchaseValue": 12644.67,
+        "conversions": 33.4
+      },
+      {
+        "date": "2026-11-25",
+        "spend": 3364.98,
+        "purchaseValue": 5224.13,
+        "conversions": 25.0
+      },
+      {
+        "date": "2026-11-26",
+        "spend": 2615.86,
+        "purchaseValue": 1072.55,
+        "conversions": 9.0
+      },
+      {
+        "date": "2026-11-27",
+        "spend": 3103.32,
+        "purchaseValue": 6069.77,
+        "conversions": 16.8
+      },
+      {
+        "date": "2026-11-28",
+        "spend": 1591.9,
+        "purchaseValue": 1194.72,
+        "conversions": 7.0
+      },
+      {
+        "date": "2026-11-29",
+        "spend": 1705.0,
+        "purchaseValue": 1538.53,
+        "conversions": 7.0
       }
     ],
     "staffSales": [
-      {
-        "date": "2026-05-27",
-        "name": "Ian Gindhart",
-        "sales": 9598.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Peralta Cornejo",
-        "sales": 2489.56
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Angelique Cervera",
-        "sales": 106.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "sales": 860.96
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Maralisa Dictor",
-        "sales": 1912.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Julian Meisner",
-        "sales": 7024.47
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Jose Soto",
-        "sales": 1376.61
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bikus Rodriguez",
-        "sales": 4470.14
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Mark Ruiz",
-        "sales": 26857.61
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Luke Bosick",
-        "sales": 655.95
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Mark Ruiz",
-        "sales": 2260.67
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "sales": 2183.22
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Dakota George",
-        "sales": 886.07
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Luke Bosick",
-        "sales": 840.04
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Peralta Cornejo",
-        "sales": 505.77
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Jose Soto",
-        "sales": 1118.26
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bikus Rodriguez",
-        "sales": 2585.51
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Julian Meisner",
-        "sales": 2985.48
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Ian Gindhart",
-        "sales": 2532.57
-      },
-      {
-        "date": "2026-05-29",
-        "name": "James Hayden",
-        "sales": 6010.9
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Jose Soto",
-        "sales": 159.0
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Luke Bosick",
-        "sales": 855.3
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bikus Rodriguez",
-        "sales": 6087.44
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Mark Ruiz",
-        "sales": 9845.69
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Julian Meisner",
-        "sales": 3748.62
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "sales": 999.0
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Peralta Cornejo",
-        "sales": 297.8
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Ian Gindhart",
-        "sales": 9177.49
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Mark Ruiz",
-        "sales": 95.68
-      },
-      {
-        "date": "2026-05-31",
-        "name": "Julian Meisner",
-        "sales": 202.4
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Luke Bosick",
-        "sales": 1526.69
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Dakota George",
-        "sales": 385.18
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Maralisa Dictor",
-        "sales": 114.48
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bikus Rodriguez",
-        "sales": 2966.05
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Julian Meisner",
-        "sales": 3682.14
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Ian Gindhart",
-        "sales": 9300.5
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Mark Ruiz",
-        "sales": 4678.41
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "sales": 794.48
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "sales": 1124.88
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bikus Rodriguez",
-        "sales": 4707.51
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Angelique Cervera",
-        "sales": 7199.73
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Peralta Cornejo",
-        "sales": 2194.56
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "sales": 1132.15
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Ian Gindhart",
-        "sales": 4907.84
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Julian Meisner",
-        "sales": 4547.42
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Mark Ruiz",
-        "sales": 1687.09
-      },
       {
         "date": "2026-06-03",
         "name": "Bikus Rodriguez",
@@ -9837,37 +9593,189 @@
         "date": "2026-11-22",
         "name": "Jose Soto",
         "sales": 720.11
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Ian Gindhart",
+        "sales": 4036.79
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Mark Ruiz",
+        "sales": 4074.25
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Sean Detschermitsch",
+        "sales": 2542.15
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Julian Meisner",
+        "sales": 30463.18
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Steven Peralta Cornejo",
+        "sales": 472.83
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Jose Soto",
+        "sales": 10.0
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Luke Bosick",
+        "sales": 673.3
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Bailey Pixton",
+        "sales": 3851.33
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Maralisa Dictor",
+        "sales": 135.31
+      },
+      {
+        "date": "2026-11-23",
+        "name": "Angelique Cervera",
+        "sales": 2399.46
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Mark Ruiz",
+        "sales": 2624.5
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Steven Peralta Cornejo",
+        "sales": 516.0
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Bailey Pixton",
+        "sales": 5792.02
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Dakota George",
+        "sales": 131.63
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Maralisa Dictor",
+        "sales": 1877.79
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Julian Meisner",
+        "sales": 3612.84
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Sean Detschermitsch",
+        "sales": 2076.14
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Jose Soto",
+        "sales": 765.64
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Ian Gindhart",
+        "sales": 7328.98
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Luke Bosick",
+        "sales": 178.0
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Ian Gindhart",
+        "sales": 4103.76
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Steven Peralta Cornejo",
+        "sales": 1019.49
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Sean Detschermitsch",
+        "sales": 7144.98
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Mark Ruiz",
+        "sales": 2048.61
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Julian Meisner",
+        "sales": 3119.0
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Maralisa Dictor",
+        "sales": 518.04
+      },
+      {
+        "date": "2026-11-25",
+        "name": "Jose Soto",
+        "sales": 1097.56
+      },
+      {
+        "date": "2026-11-26",
+        "name": "Ian Gindhart",
+        "sales": 302.1
+      },
+      {
+        "date": "2026-11-26",
+        "name": "Sean Detschermitsch",
+        "sales": 276.36
+      },
+      {
+        "date": "2026-11-27",
+        "name": "Luke Bosick",
+        "sales": 616.54
+      },
+      {
+        "date": "2026-11-27",
+        "name": "Julian Meisner",
+        "sales": 1135.0
+      },
+      {
+        "date": "2026-11-27",
+        "name": "Sean Detschermitsch",
+        "sales": 6474.01
+      },
+      {
+        "date": "2026-11-27",
+        "name": "Mark Ruiz",
+        "sales": 4966.1
+      },
+      {
+        "date": "2026-11-28",
+        "name": "Mark Ruiz",
+        "sales": 136.85
+      },
+      {
+        "date": "2026-11-29",
+        "name": "Mark Ruiz",
+        "sales": 679.21
+      },
+      {
+        "date": "2026-11-29",
+        "name": "Sean Detschermitsch",
+        "sales": 2374.11
       }
     ],
     "graphicDesign": [
-      {
-        "date": "2026-05-27",
-        "value": 2769.2
-      },
-      {
-        "date": "2026-05-28",
-        "value": 2409.03
-      },
-      {
-        "date": "2026-05-29",
-        "value": 407.8
-      },
-      {
-        "date": "2026-05-30",
-        "value": 0.0
-      },
-      {
-        "date": "2026-05-31",
-        "value": 0.0
-      },
-      {
-        "date": "2026-06-01",
-        "value": 526.15
-      },
-      {
-        "date": "2026-06-02",
-        "value": 2731.56
-      },
       {
         "date": "2026-06-03",
         "value": 989.12
@@ -10559,879 +10467,37 @@
       {
         "date": "2026-11-22",
         "value": 0.0
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1072.88
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1882.27
+      },
+      {
+        "date": "2026-11-25",
+        "value": 274.0
+      },
+      {
+        "date": "2026-11-26",
+        "value": 0.0
+      },
+      {
+        "date": "2026-11-27",
+        "value": 586.06
+      },
+      {
+        "date": "2026-11-28",
+        "value": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "value": 0.0
       }
     ],
     "graphicsHours": [
-      {
-        "date": "2026-05-27",
-        "name": "Raymond Manahan",
-        "hours": 8.15
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.82
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 1.25
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.75
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.18
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.31
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 1.25
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.73
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Rischelle Quimson",
-        "hours": 8.21
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Jan-Michael Cata-al",
-        "hours": 2.42
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Rose Anne Manahan",
-        "hours": 6.4
-      },
-      {
-        "date": "2026-05-27",
-        "name": "louie.fuentes",
-        "hours": 0.56
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Jan-Michael Cata-al",
-        "hours": 3.12
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Jayvee Respeto",
-        "hours": 7.45
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Luke Bosick",
-        "hours": 0.99
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.82
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Luke Bosick",
-        "hours": 0.73
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 1.32
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 1.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "louie.fuentes",
-        "hours": 7.56
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Luke Bosick",
-        "hours": 1.28
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 1.47
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.72
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Rose Anne Manahan",
-        "hours": 2.21
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 1.25
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.81
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Luke Bosick",
-        "hours": 1.86
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.41
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.46
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.13
-      },
-      {
-        "date": "2026-05-27",
-        "name": "Bailey Pixton",
-        "hours": 0.12
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Raymond Manahan",
-        "hours": 8.12
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 1.46
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Luke Bosick",
-        "hours": 1.72
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Jan-Michael Cata-al",
-        "hours": 2.15
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 3.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 1.04
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Rischelle Quimson",
-        "hours": 8.17
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Rose Anne Manahan",
-        "hours": 6.73
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Jan-Michael Cata-al",
-        "hours": 3.04
-      },
-      {
-        "date": "2026-05-28",
-        "name": "louie.fuentes",
-        "hours": 2.04
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Jayvee Respeto",
-        "hours": 7.91
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.11
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.34
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Luke Bosick",
-        "hours": 0.71
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Luke Bosick",
-        "hours": 0.38
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.83
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.89
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 2.75
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.45
-      },
-      {
-        "date": "2026-05-28",
-        "name": "louie.fuentes",
-        "hours": 6.07
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 1.04
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 0.75
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.19
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.35
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Rose Anne Manahan",
-        "hours": 1.7
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Luke Bosick",
-        "hours": 2.09
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.78
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.64
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 1.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Bailey Pixton",
-        "hours": 0.83
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Raymond Manahan",
-        "hours": 8.15
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Luke Bosick",
-        "hours": 1.04
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 0.51
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 3.71
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 1.11
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 1.5
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.58
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Jan-Michael Cata-al",
-        "hours": 0.98
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Jayvee Respeto",
-        "hours": 7.96
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Rose Anne Manahan",
-        "hours": 7.04
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Jan-Michael Cata-al",
-        "hours": 1.93
-      },
-      {
-        "date": "2026-05-29",
-        "name": "louie.fuentes",
-        "hours": 2.01
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.4
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.15
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 1.5
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.94
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Luke Bosick",
-        "hours": 2.34
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.86
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-05-29",
-        "name": "louie.fuentes",
-        "hours": 6.06
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.34
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Rose Anne Manahan",
-        "hours": 1.39
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 1.2
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.49
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.6
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Luke Bosick",
-        "hours": 2.12
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.29
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Bailey Pixton",
-        "hours": 0.62
-      },
-      {
-        "date": "2026-05-29",
-        "name": "Luke Bosick",
-        "hours": 1.05
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Rose Anne Manahan",
-        "hours": 4.46
-      },
-      {
-        "date": "2026-05-30",
-        "name": "louie.fuentes",
-        "hours": 0.96
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Jayvee Respeto",
-        "hours": 7.82
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 0.74
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 1.4
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 0.35
-      },
-      {
-        "date": "2026-05-30",
-        "name": "louie.fuentes",
-        "hours": 7.12
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Luke Bosick",
-        "hours": 3.4
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 0.43
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 0.42
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Rose Anne Manahan",
-        "hours": 1.11
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Bailey Pixton",
-        "hours": 0.24
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Steven Cornejo",
-        "hours": 4.0
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Luke Bosick",
-        "hours": 2.72
-      },
-      {
-        "date": "2026-05-30",
-        "name": "Steven Cornejo",
-        "hours": 1.99
-      },
-      {
-        "date": "2026-05-31",
-        "name": "Rischelle Quimson",
-        "hours": 8.64
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Raymond Manahan",
-        "hours": 8.07
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "hours": 0.78
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Luke Bosick",
-        "hours": 0.75
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Steven Cornejo",
-        "hours": 0.25
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Steven Cornejo",
-        "hours": 0.25
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "hours": 1.8
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "hours": 0.14
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "hours": 0.17
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Jan-Michael Cata-al",
-        "hours": 2.36
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Steven Cornejo",
-        "hours": 0.75
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Bailey Pixton",
-        "hours": 0.29
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Rischelle Quimson",
-        "hours": 8.15
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Rose Anne Manahan",
-        "hours": 6.98
-      },
-      {
-        "date": "2026-06-01",
-        "name": "Jan-Michael Cata-al",
-        "hours": 3.17
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.52
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Raymond Manahan",
-        "hours": 8.15
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "hours": 1.01
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 1.12
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.45
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.05
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.28
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 2.0
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.37
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.08
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.21
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Rischelle Quimson",
-        "hours": 8.18
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Jan-Michael Cata-al",
-        "hours": 3.09
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Rose Anne Manahan",
-        "hours": 6.91
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Jan-Michael Cata-al",
-        "hours": 2.39
-      },
-      {
-        "date": "2026-06-02",
-        "name": "louie.fuentes",
-        "hours": 1.9
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Jayvee Respeto",
-        "hours": 7.87
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.2
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.36
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.69
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "hours": 1.07
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 1.3
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-06-02",
-        "name": "louie.fuentes",
-        "hours": 6.18
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "hours": 2.13
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 1.0
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Rose Anne Manahan",
-        "hours": 1.25
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 2.0
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.39
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.05
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.24
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "hours": 1.49
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 1.25
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.64
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Steven Cornejo",
-        "hours": 0.5
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Bailey Pixton",
-        "hours": 0.22
-      },
-      {
-        "date": "2026-06-02",
-        "name": "Luke Bosick",
-        "hours": 0.97
-      },
       {
         "date": "2026-06-03",
         "name": "Raymond Manahan",
@@ -22220,55 +21286,6 @@
     ],
     "terraSlateTracker": [
       {
-        "date": "2026-05-27",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-05-28",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-05-29",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-05-30",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-05-31",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-06-01",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
-        "date": "2026-06-02",
-        "prodValue": 0.0,
-        "printedOrders": 0,
-        "blankValue": 0.0,
-        "blankOrders": 0
-      },
-      {
         "date": "2026-06-03",
         "prodValue": 0.0,
         "printedOrders": 0,
@@ -23103,24 +22120,24 @@
       },
       {
         "date": "2026-09-30",
-        "prodValue": 2219.1,
-        "printedOrders": 2,
+        "prodValue": 0.0,
+        "printedOrders": 0,
         "blankValue": 0.0,
         "blankOrders": 0
       },
       {
         "date": "2026-10-01",
-        "prodValue": 37898.23,
-        "printedOrders": 73,
-        "blankValue": 12826.18,
-        "blankOrders": 32
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-02",
-        "prodValue": 31073.67,
-        "printedOrders": 69,
-        "blankValue": 8435.26,
-        "blankOrders": 30
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-03",
@@ -23138,38 +22155,38 @@
       },
       {
         "date": "2026-10-05",
-        "prodValue": 30038.26,
-        "printedOrders": 68,
-        "blankValue": 6732.56,
-        "blankOrders": 40
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-06",
-        "prodValue": 40121.99,
-        "printedOrders": 89,
-        "blankValue": 13065.19,
-        "blankOrders": 35
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-07",
-        "prodValue": 41508.61,
-        "printedOrders": 63,
-        "blankValue": 7612.96,
-        "blankOrders": 38
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-08",
-        "prodValue": 36594.4,
-        "printedOrders": 66,
-        "blankValue": 7169.94,
-        "blankOrders": 67
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-09",
-        "prodValue": 67313.49,
-        "printedOrders": 58,
-        "blankValue": 9790.79,
-        "blankOrders": 35
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-10",
@@ -23187,38 +22204,38 @@
       },
       {
         "date": "2026-10-12",
-        "prodValue": 39872.44,
-        "printedOrders": 71,
-        "blankValue": 6600.39,
-        "blankOrders": 47
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-13",
-        "prodValue": 19224.01,
-        "printedOrders": 50,
-        "blankValue": 6323.57,
-        "blankOrders": 117
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-14",
-        "prodValue": 54520.84,
-        "printedOrders": 90,
-        "blankValue": 11376.88,
-        "blankOrders": 81
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-15",
-        "prodValue": 71751.74,
-        "printedOrders": 91,
-        "blankValue": 4418.9,
-        "blankOrders": 62
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-16",
-        "prodValue": 27162.78,
-        "printedOrders": 55,
-        "blankValue": 5737.53,
-        "blankOrders": 24
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-17",
@@ -23236,38 +22253,38 @@
       },
       {
         "date": "2026-10-19",
-        "prodValue": 27591.41,
-        "printedOrders": 70,
-        "blankValue": 7312.68,
-        "blankOrders": 54
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-20",
-        "prodValue": 3479.13,
-        "printedOrders": 14,
-        "blankValue": 8518.68,
-        "blankOrders": 44
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-21",
-        "prodValue": 2521.14,
-        "printedOrders": 1,
-        "blankValue": 9990.45,
-        "blankOrders": 23
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-22",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 6929.49,
-        "blankOrders": 73
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-23",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 8667.26,
-        "blankOrders": 48
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-24",
@@ -23287,36 +22304,36 @@
         "date": "2026-10-26",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 8945.51,
-        "blankOrders": 48
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-27",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 5479.68,
-        "blankOrders": 42
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-28",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 7673.76,
-        "blankOrders": 51
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-29",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 33618.05,
-        "blankOrders": 45
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-30",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 6551.55,
-        "blankOrders": 52
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-10-31",
@@ -23336,36 +22353,36 @@
         "date": "2026-11-02",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 18159.87,
-        "blankOrders": 50
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-03",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 4517.72,
-        "blankOrders": 39
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-04",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 7182.64,
-        "blankOrders": 57
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-05",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 9687.02,
-        "blankOrders": 52
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-06",
         "prodValue": 0.0,
         "printedOrders": 0,
-        "blankValue": 4054.82,
-        "blankOrders": 19
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-07",
@@ -23383,38 +22400,38 @@
       },
       {
         "date": "2026-11-09",
-        "prodValue": 41885.66,
-        "printedOrders": 79,
-        "blankValue": 11973.37,
-        "blankOrders": 56
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-10",
-        "prodValue": 45665.36,
-        "printedOrders": 77,
-        "blankValue": 19209.92,
-        "blankOrders": 25
+        "prodValue": 0.0,
+        "printedOrders": 1,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-11",
-        "prodValue": 32239.23,
-        "printedOrders": 73,
-        "blankValue": 6898.2,
-        "blankOrders": 56
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-12",
-        "prodValue": 36825.4,
-        "printedOrders": 63,
-        "blankValue": 7436.74,
-        "blankOrders": 29
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-13",
-        "prodValue": 45816.81,
-        "printedOrders": 65,
-        "blankValue": 3069.4,
-        "blankOrders": 85
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-14",
@@ -23432,10 +22449,10 @@
       },
       {
         "date": "2026-11-16",
-        "prodValue": 55347.69,
-        "printedOrders": 87,
-        "blankValue": 9148.94,
-        "blankOrders": 50
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       },
       {
         "date": "2026-11-17",
@@ -23460,10 +22477,10 @@
       },
       {
         "date": "2026-11-20",
-        "prodValue": 57290.39,
-        "printedOrders": 55,
+        "prodValue": 56484.79,
+        "printedOrders": 54,
         "blankValue": 20338.75,
-        "blankOrders": 26
+        "blankOrders": 33
       },
       {
         "date": "2026-11-21",
@@ -23478,6 +22495,55 @@
         "printedOrders": 0,
         "blankValue": 0.0,
         "blankOrders": 0
+      },
+      {
+        "date": "2026-11-23",
+        "prodValue": 82450.23,
+        "printedOrders": 89,
+        "blankValue": 14542.88,
+        "blankOrders": 42
+      },
+      {
+        "date": "2026-11-24",
+        "prodValue": 36227.29,
+        "printedOrders": 72,
+        "blankValue": 8894.02,
+        "blankOrders": 42
+      },
+      {
+        "date": "2026-11-25",
+        "prodValue": 32366.19,
+        "printedOrders": 61,
+        "blankValue": 2963.25,
+        "blankOrders": 32
+      },
+      {
+        "date": "2026-11-26",
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
+      },
+      {
+        "date": "2026-11-27",
+        "prodValue": 20888.26,
+        "printedOrders": 51,
+        "blankValue": 2556.84,
+        "blankOrders": 18
+      },
+      {
+        "date": "2026-11-28",
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
+      },
+      {
+        "date": "2026-11-29",
+        "prodValue": 0.0,
+        "printedOrders": 0,
+        "blankValue": 0.0,
+        "blankOrders": 0
       }
     ]
   },
@@ -23485,23 +22551,23 @@
     "allTime": [
       {
         "assignee": "RFM",
-        "allTime": 391,
-        "allTimePct": 29.0
+        "allTime": 172,
+        "allTimePct": 32.0
       },
       {
         "assignee": "RM",
-        "allTime": 387,
-        "allTimePct": 29.0
-      },
-      {
-        "assignee": "LF",
-        "allTime": 294,
-        "allTimePct": 22.0
+        "allTime": 143,
+        "allTimePct": 27.0
       },
       {
         "assignee": "RQ",
-        "allTime": 280,
-        "allTimePct": 21.0
+        "allTime": 115,
+        "allTimePct": 22.0
+      },
+      {
+        "assignee": "LF",
+        "allTime": 103,
+        "allTimePct": 19.0
       },
       {
         "assignee": "SN",
@@ -23512,9 +22578,9 @@
     "todayYesterday": [
       {
         "assignee": "RQ",
-        "t": 0,
-        "tPct": 0.0,
-        "y": 2,
+        "t": 12,
+        "tPct": 55.0,
+        "y": 8,
         "yPct": 100.0
       },
       {
@@ -23526,15 +22592,15 @@
       },
       {
         "assignee": "RM",
-        "t": 0,
-        "tPct": 0.0,
+        "t": 7,
+        "tPct": 32.0,
         "y": 0,
         "yPct": 0.0
       },
       {
         "assignee": "RFM",
-        "t": 0,
-        "tPct": 0.0,
+        "t": 3,
+        "tPct": 14.0,
         "y": 0,
         "yPct": 0.0
       },
@@ -23555,55 +22621,55 @@
       "rows": [
         {
           "person": "DG",
-          "value": 198691.21
+          "value": 112930.32
         },
         {
           "person": "RM",
-          "value": 163944.76
+          "value": 71093.23
         },
         {
           "person": "RFM",
-          "value": 137028.3
-        },
-        {
-          "person": "MQ",
-          "value": 136891.96
+          "value": 50312.45
         },
         {
           "person": "LF",
-          "value": 123595.34
+          "value": 41859.9
         },
         {
           "person": "JS",
-          "value": 106078.55
+          "value": 38499.78
         },
         {
           "person": "RQ",
-          "value": 96967.16
+          "value": 37458.94
+        },
+        {
+          "person": "MQ",
+          "value": 36495.73
         },
         {
           "person": "CA",
-          "value": 42051.09
-        },
-        {
-          "person": "X",
-          "value": 30320.42
-        },
-        {
-          "person": "x",
-          "value": 21977.43
+          "value": 17717.75
         },
         {
           "person": "JMS",
           "value": 17419.81
         },
         {
-          "person": "JMH",
-          "value": 17092.0
+          "person": "X",
+          "value": 14361.22
+        },
+        {
+          "person": "x",
+          "value": 10670.57
+        },
+        {
+          "person": "T",
+          "value": 2459.0
         },
         {
           "person": "READY",
-          "value": 2290.46
+          "value": 381.46
         }
       ]
     },
@@ -23614,47 +22680,55 @@
       "rows": [
         {
           "person": "WW",
-          "value": 255427.68
-        },
-        {
-          "person": "PS",
-          "value": 196992.11
+          "value": 117079.3
         },
         {
           "person": "DM",
-          "value": 179136.74
+          "value": 59807.93
         },
         {
           "person": "LG",
-          "value": 169765.28
+          "value": 54001.66
+        },
+        {
+          "person": "PS",
+          "value": 53318.87
         },
         {
           "person": "AJH",
-          "value": 131742.4
+          "value": 44040.21
         },
         {
           "person": "CA",
-          "value": 86032.84
+          "value": 42180.6
+        },
+        {
+          "person": "$75,559",
+          "value": 7887.0
         },
         {
           "person": "JMS",
-          "value": 5207.36
+          "value": 4796.17
         },
         {
           "person": "In Progress",
-          "value": 5138.78
+          "value": 4759.57
         },
         {
-          "person": "JS",
-          "value": 562.51
+          "person": "96",
+          "value": 4257.0
+        },
+        {
+          "person": "F",
+          "value": 2459.0
         },
         {
           "person": "DG",
-          "value": 341.8
+          "value": 207.39
         },
         {
-          "person": "X",
-          "value": 126.14
+          "person": "JS",
+          "value": 204.13
         }
       ]
     },
@@ -23664,100 +22738,88 @@
       "personLabel": "Quality By",
       "rows": [
         {
-          "person": "RP",
-          "value": 240612.77
+          "person": "RK",
+          "value": 117687.68
         },
         {
-          "person": "RK",
-          "value": 231743.03
+          "person": "RP",
+          "value": 77972.97
         },
         {
           "person": "JB",
-          "value": 114769.25
-        },
-        {
-          "person": "CK",
-          "value": 103601.16
-        },
-        {
-          "person": "DO",
-          "value": 70428.56
-        },
-        {
-          "person": "In Progress",
-          "value": 68791.09
-        },
-        {
-          "person": "X",
-          "value": 56990.57
-        },
-        {
-          "person": "VC",
-          "value": 40868.82
-        },
-        {
-          "person": "SPS",
-          "value": 13710.22
+          "value": 47677.79
         },
         {
           "person": "MM",
-          "value": 12943.36
+          "value": 39892.4
         },
         {
-          "person": "AO",
-          "value": 12270.56
+          "person": "In Progress",
+          "value": 23283.19
+        },
+        {
+          "person": "DO",
+          "value": 14813.07
+        },
+        {
+          "person": "X",
+          "value": 14510.81
+        },
+        {
+          "person": "CK",
+          "value": 9610.82
+        },
+        {
+          "person": "SPS",
+          "value": 8777.87
+        },
+        {
+          "person": "VC",
+          "value": 6564.49
         },
         {
           "person": "JMS",
-          "value": 4534.21
+          "value": 4796.17
         },
         {
-          "person": "JMH",
-          "value": 4531.61
+          "person": "4/28/25",
+          "value": 4257.0
         },
         {
           "person": "LG",
-          "value": 3936.52
+          "value": 4022.36
         },
         {
-          "person": "VM",
-          "value": 3721.93
+          "person": "AO",
+          "value": 2238.43
         },
         {
           "person": "(blank)",
-          "value": 3109.2
-        },
-        {
-          "person": "RS",
-          "value": 868.0
-        },
-        {
-          "person": "x",
-          "value": 867.98
+          "value": 1275.03
         },
         {
           "person": "AJH",
-          "value": 740.28
+          "value": 797.5
         },
         {
-          "person": "PS",
-          "value": 585.87
-        },
-        {
-          "person": "JS",
-          "value": 562.51
-        },
-        {
-          "person": "DG",
-          "value": 341.8
+          "person": "VM",
+          "value": 775.2
         },
         {
           "person": "rp",
           "value": 329.72
         },
         {
-          "person": "CA",
-          "value": 10.8
+          "person": "DG",
+          "value": 207.39
+        },
+        {
+          "person": "JS",
+          "value": 204.13
+        },
+        {
+          "person": "LXG",
+          "value": 78.11
         }
       ]
     },
@@ -23768,75 +22830,63 @@
       "rows": [
         {
           "person": "VC",
-          "value": 286877.07
+          "value": 148753.5
         },
         {
           "person": "JB",
-          "value": 188799.83
-        },
-        {
-          "person": "CK",
-          "value": 179080.9
+          "value": 51107.12
         },
         {
           "person": "DO",
-          "value": 137214.75
+          "value": 48926.23
         },
         {
-          "person": "Not Coated",
-          "value": 63005.32
+          "person": "CK",
+          "value": 47568.5
         },
         {
           "person": "In Progress",
-          "value": 62037.72
+          "value": 29570.23
+        },
+        {
+          "person": "Not Coated",
+          "value": 19383.56
         },
         {
           "person": "RP",
-          "value": 18473.58
-        },
-        {
-          "person": "SPS",
-          "value": 13948.11
+          "value": 15383.54
         },
         {
           "person": "AO",
-          "value": 12963.25
+          "value": 2557.55
         },
         {
-          "person": "RK",
-          "value": 9849.67
+          "person": "SPS",
+          "value": 1868.46
         },
         {
           "person": "X",
-          "value": 2058.34
-        },
-        {
-          "person": "AH",
-          "value": 1820.75
+          "value": 775.2
         },
         {
           "person": "(blank)",
-          "value": 1551.47
+          "value": 715.2
         },
         {
-          "person": "PS",
-          "value": 585.87
+          "person": "RK",
+          "value": 669.3
         },
         {
-          "person": "JS",
-          "value": 488.31
+          "person": "AH",
+          "value": 297.83
         },
         {
           "person": "DG",
-          "value": 299.29
+          "value": 207.39
         },
         {
-          "person": "833",
-          "value": 151.59
-        },
-        {
-          "person": "CA",
-          "value": 10.8
+          "person": "JS",
+          "value": 204.13
         }
       ]
     },
@@ -23847,83 +22897,75 @@
       "rows": [
         {
           "person": "AH",
-          "value": 505277.67
+          "value": 207242.11
         },
         {
           "person": "VC",
-          "value": 227696.7
+          "value": 66613.59
         },
         {
           "person": "In Progress",
-          "value": 84922.25
+          "value": 38749.29
         },
         {
           "person": "AO",
-          "value": 45119.05
-        },
-        {
-          "person": "VM",
-          "value": 38524.07
+          "value": 16434.02
         },
         {
           "person": "CK",
-          "value": 27057.58
+          "value": 10227.3
+        },
+        {
+          "person": "VM",
+          "value": 9935.4
+        },
+        {
+          "person": "3",
+          "value": 7887.0
         },
         {
           "person": "DO",
-          "value": 16154.81
+          "value": 4442.27
         },
         {
-          "person": "RK",
-          "value": 9559.99
-        },
-        {
-          "person": "JMS",
-          "value": 7739.54
-        },
-        {
-          "person": "SPS",
-          "value": 7635.06
+          "person": "12",
+          "value": 4257.0
         },
         {
           "person": "No Cuts",
-          "value": 3486.76
+          "value": 3824.53
         },
         {
-          "person": "$7.00",
-          "value": 738.56
+          "person": "172",
+          "value": 2459.0
         },
         {
-          "person": "dr",
-          "value": 723.56
+          "person": "JMS",
+          "value": 1435.48
+        },
+        {
+          "person": "SPS",
+          "value": 1426.34
         },
         {
           "person": "w",
           "value": 652.96
         },
         {
-          "person": "JMH",
-          "value": 579.48
-        },
-        {
-          "person": "JS",
-          "value": 562.51
+          "person": "RK",
+          "value": 326.81
         },
         {
           "person": "DG",
-          "value": 341.8
+          "value": 207.39
+        },
+        {
+          "person": "JS",
+          "value": 204.13
         },
         {
           "person": "(blank)",
-          "value": 184.04
-        },
-        {
-          "person": "ah",
-          "value": 145.22
-        },
-        {
-          "person": "CA",
-          "value": 10.8
+          "value": 148.73
         }
       ]
     },
@@ -23934,27 +22976,39 @@
       "rows": [
         {
           "person": "DJ",
-          "value": 861894.74
-        },
-        {
-          "person": "JMH",
-          "value": 49319.86
+          "value": 316937.15
         },
         {
           "person": "VM",
-          "value": 20880.51
+          "value": 23977.33
         },
         {
           "person": "X",
-          "value": 12568.0
+          "value": 17777.2
+        },
+        {
+          "person": "F",
+          "value": 7887.0
+        },
+        {
+          "person": "TH",
+          "value": 4257.0
         },
         {
           "person": "R2Ship",
-          "value": 4318.12
+          "value": 4218.83
         },
         {
           "person": "LXG",
           "value": 2836.24
+        },
+        {
+          "person": "T",
+          "value": 2459.0
+        },
+        {
+          "person": "REPRNT",
+          "value": 1673.21
         },
         {
           "person": "In Progress",
@@ -23967,139 +23021,139 @@
     "rows": [
       {
         "region": "Florida",
-        "orders": 2850
+        "orders": 2904
       },
       {
         "region": "California",
-        "orders": 2666
+        "orders": 2715
       },
       {
         "region": "Texas",
-        "orders": 1802
+        "orders": 1833
       },
       {
         "region": "New York",
-        "orders": 1515
+        "orders": 1551
       },
       {
         "region": "Colorado",
-        "orders": 1218
+        "orders": 1242
       },
       {
         "region": "Illinois",
-        "orders": 712
+        "orders": 723
       },
       {
         "region": "Massachusetts",
-        "orders": 707
+        "orders": 713
       },
       {
         "region": "Pennsylvania",
-        "orders": 689
+        "orders": 708
       },
       {
         "region": "Virginia",
-        "orders": 607
-      },
-      {
-        "region": "Hawaii",
-        "orders": 575
+        "orders": 619
       },
       {
         "region": "New Jersey",
-        "orders": 569
+        "orders": 582
+      },
+      {
+        "region": "Hawaii",
+        "orders": 577
       },
       {
         "region": "Michigan",
-        "orders": 512
+        "orders": 525
       },
       {
         "region": "Georgia",
-        "orders": 493
+        "orders": 503
       },
       {
         "region": "North Carolina",
-        "orders": 474
+        "orders": 487
       },
       {
         "region": "Washington",
-        "orders": 469
+        "orders": 479
       },
       {
         "region": "South Carolina",
-        "orders": 442
+        "orders": 443
       },
       {
         "region": "Arizona",
-        "orders": 426
+        "orders": 429
       },
       {
         "region": "Ohio",
-        "orders": 375
+        "orders": 380
       },
       {
         "region": "Maryland",
-        "orders": 357
+        "orders": 359
       },
       {
         "region": "Missouri",
-        "orders": 340
+        "orders": 348
       },
       {
         "region": "Tennessee",
-        "orders": 313
+        "orders": 325
       },
       {
         "region": "Louisiana",
-        "orders": 311
+        "orders": 314
       },
       {
         "region": "Wisconsin",
-        "orders": 309
+        "orders": 314
       },
       {
         "region": "Connecticut",
-        "orders": 273
+        "orders": 279
       },
       {
         "region": "Indiana",
-        "orders": 258
+        "orders": 260
       },
       {
         "region": "Oregon",
-        "orders": 254
+        "orders": 257
       },
       {
         "region": "Nevada",
-        "orders": 223
+        "orders": 231
       },
       {
         "region": "Minnesota",
-        "orders": 221
+        "orders": 229
       },
       {
         "region": "Alabama",
-        "orders": 190
+        "orders": 193
       },
       {
         "region": "Utah",
-        "orders": 176
+        "orders": 184
       },
       {
         "region": "Kentucky",
-        "orders": 159
+        "orders": 163
       },
       {
         "region": "Montana",
-        "orders": 143
+        "orders": 144
       },
       {
         "region": "Arkansas",
-        "orders": 143
+        "orders": 144
       },
       {
         "region": "New Hampshire",
-        "orders": 134
+        "orders": 137
       },
       {
         "region": "Iowa",
@@ -24107,11 +23161,11 @@
       },
       {
         "region": "Oklahoma",
-        "orders": 118
+        "orders": 122
       },
       {
         "region": "Idaho",
-        "orders": 117
+        "orders": 118
       },
       {
         "region": "Kansas",
@@ -24119,23 +23173,23 @@
       },
       {
         "region": "Maine",
-        "orders": 109
+        "orders": 110
       },
       {
         "region": "Mississippi",
-        "orders": 105
+        "orders": 107
       },
       {
         "region": "New Mexico",
-        "orders": 101
+        "orders": 103
       },
       {
         "region": "Delaware",
-        "orders": 100
+        "orders": 103
       },
       {
         "region": "Rhode Island",
-        "orders": 70
+        "orders": 73
       },
       {
         "region": "District of Columbia",
@@ -24155,15 +23209,15 @@
       },
       {
         "region": "Wyoming",
+        "orders": 46
+      },
+      {
+        "region": "South Dakota",
         "orders": 44
       },
       {
         "region": "Vermont",
         "orders": 43
-      },
-      {
-        "region": "South Dakota",
-        "orders": 40
       },
       {
         "region": "Virgin Islands",
@@ -24175,14 +23229,14 @@
       },
       {
         "region": "Puerto Rico",
-        "orders": 11
+        "orders": 12
       },
       {
         "region": "Guam",
         "orders": 6
       }
     ],
-    "grandTotal": 22305,
+    "grandTotal": 22717,
     "unmappedOrders": 2
   },
   "trafficTable": {
