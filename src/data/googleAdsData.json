@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T16:55:43.926752Z",
-  "anchor": "2026-11-29",
+  "generatedAt": "2026-12-01T03:25:53.883462Z",
+  "anchor": "2026-11-30",
   "summary": {
     "windows": {
       "today": {
@@ -12,25 +12,113 @@
             "stats": [
               {
                 "label": "Clicks",
-                "value": "8",
+                "value": "93",
                 "trend": {
-                  "changePct": -86.7,
+                  "changePct": 447.1,
+                  "direction": "up"
+                }
+              },
+              {
+                "label": "CTR",
+                "value": "0.8%",
+                "trend": {
+                  "changePct": -96.3,
+                  "direction": "down"
+                }
+              },
+              {
+                "label": "Impressions",
+                "value": "11.4K",
+                "trend": {
+                  "changePct": 14768.8,
+                  "direction": "up"
+                }
+              }
+            ]
+          },
+          {
+            "id": "conversion-cost",
+            "title": "Conversion Rate & Cost",
+            "subtitle": "by Conversions Rate and Cost / Conv.",
+            "stats": [
+              {
+                "label": "Conversions",
+                "value": "1.0",
+                "trend": null
+              },
+              {
+                "label": "Conv. rate",
+                "value": "1.1%",
+                "trend": null
+              },
+              {
+                "label": "Cost/conv.",
+                "value": "$1K",
+                "trend": null
+              }
+            ]
+          },
+          {
+            "id": "cost-per-click",
+            "title": "Cost Per Click",
+            "subtitle": "by Cost, CPC, and CPM",
+            "stats": [
+              {
+                "label": "Cost",
+                "value": "$1K",
+                "trend": {
+                  "changePct": 1456.8,
+                  "direction": "up"
+                }
+              },
+              {
+                "label": "Avg. CPC",
+                "value": "$11.25",
+                "trend": {
+                  "changePct": 184.8,
+                  "direction": "up"
+                }
+              },
+              {
+                "label": "Avg. CPM",
+                "value": "$91.41",
+                "trend": {
+                  "changePct": -89.5,
+                  "direction": "down"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "yesterday": {
+        "trios": [
+          {
+            "id": "ctr-impressions",
+            "title": "Click Through Rate & Impressions",
+            "subtitle": "by Clicks, CTR, and Impressions",
+            "stats": [
+              {
+                "label": "Clicks",
+                "value": "17",
+                "trend": {
+                  "changePct": -71.7,
                   "direction": "down"
                 }
               },
               {
                 "label": "CTR",
-                "value": "26.7%",
+                "value": "22.1%",
                 "trend": {
-                  "changePct": 1726.7,
+                  "changePct": 1412.3,
                   "direction": "up"
                 }
               },
               {
                 "label": "Impressions",
-                "value": "30",
+                "value": "77",
                 "trend": {
-                  "changePct": -99.3,
+                  "changePct": -98.1,
                   "direction": "down"
                 }
               }
@@ -71,7 +159,7 @@
             "stats": [
               {
                 "label": "Cost",
-                "value": "$67.32",
+                "value": "$67.23",
                 "trend": {
                   "changePct": -78.9,
                   "direction": "down"
@@ -79,114 +167,17 @@
               },
               {
                 "label": "Avg. CPC",
-                "value": "$8.41",
+                "value": "$3.95",
                 "trend": {
-                  "changePct": 58.1,
-                  "direction": "up"
-                }
-              },
-              {
-                "label": "Avg. CPM",
-                "value": "$2K",
-                "trend": {
-                  "changePct": 2795.1,
-                  "direction": "up"
-                }
-              }
-            ]
-          }
-        ]
-      },
-      "yesterday": {
-        "trios": [
-          {
-            "id": "ctr-impressions",
-            "title": "Click Through Rate & Impressions",
-            "subtitle": "by Clicks, CTR, and Impressions",
-            "stats": [
-              {
-                "label": "Clicks",
-                "value": "60",
-                "trend": {
-                  "changePct": -66.5,
-                  "direction": "down"
-                }
-              },
-              {
-                "label": "CTR",
-                "value": "1.5%",
-                "trend": {
-                  "changePct": 100.0,
-                  "direction": "up"
-                }
-              },
-              {
-                "label": "Impressions",
-                "value": "4.1K",
-                "trend": {
-                  "changePct": -83.1,
-                  "direction": "down"
-                }
-              }
-            ]
-          },
-          {
-            "id": "conversion-cost",
-            "title": "Conversion Rate & Cost",
-            "subtitle": "by Conversions Rate and Cost / Conv.",
-            "stats": [
-              {
-                "label": "Conversions",
-                "value": "2.0",
-                "trend": {
-                  "changePct": -70.7,
-                  "direction": "down"
-                }
-              },
-              {
-                "label": "Conv. rate",
-                "value": "3.3%",
-                "trend": {
-                  "changePct": -12.6,
-                  "direction": "down"
-                }
-              },
-              {
-                "label": "Cost/conv.",
-                "value": "$160",
-                "trend": {
-                  "changePct": -24.0,
-                  "direction": "down"
-                }
-              }
-            ]
-          },
-          {
-            "id": "cost-per-click",
-            "title": "Cost Per Click",
-            "subtitle": "by Cost, CPC, and CPM",
-            "stats": [
-              {
-                "label": "Cost",
-                "value": "$319",
-                "trend": {
-                  "changePct": -77.7,
-                  "direction": "down"
-                }
-              },
-              {
-                "label": "Avg. CPC",
-                "value": "$5.32",
-                "trend": {
-                  "changePct": -33.5,
+                  "changePct": -25.8,
                   "direction": "down"
                 }
               },
               {
                 "label": "Avg. CPM",
-                "value": "$77.51",
+                "value": "$873",
                 "trend": {
-                  "changePct": 31.8,
+                  "changePct": 1026.5,
                   "direction": "up"
                 }
               }
@@ -203,9 +194,9 @@
             "stats": [
               {
                 "label": "Clicks",
-                "value": "869",
+                "value": "878",
                 "trend": {
-                  "changePct": -7.8,
+                  "changePct": -6.9,
                   "direction": "down"
                 }
               },
@@ -213,15 +204,15 @@
                 "label": "CTR",
                 "value": "0.9%",
                 "trend": {
-                  "changePct": -26.1,
+                  "changePct": -25.2,
                   "direction": "down"
                 }
               },
               {
                 "label": "Impressions",
-                "value": "98.2K",
+                "value": "98.3K",
                 "trend": {
-                  "changePct": 24.2,
+                  "changePct": 24.3,
                   "direction": "up"
                 }
               }
@@ -234,25 +225,25 @@
             "stats": [
               {
                 "label": "Conversions",
-                "value": "57.6",
+                "value": "60.6",
                 "trend": {
-                  "changePct": -42.5,
+                  "changePct": -40.7,
                   "direction": "down"
                 }
               },
               {
                 "label": "Conv. rate",
-                "value": "6.6%",
+                "value": "6.9%",
                 "trend": {
-                  "changePct": -37.6,
+                  "changePct": -36.3,
                   "direction": "down"
                 }
               },
               {
                 "label": "Cost/conv.",
-                "value": "$105",
+                "value": "$99.52",
                 "trend": {
-                  "changePct": 57.6,
+                  "changePct": 52.8,
                   "direction": "up"
                 }
               }
@@ -273,17 +264,17 @@
               },
               {
                 "label": "Avg. CPC",
-                "value": "$6.94",
+                "value": "$6.87",
                 "trend": {
-                  "changePct": -1.7,
+                  "changePct": -2.7,
                   "direction": "down"
                 }
               },
               {
                 "label": "Avg. CPM",
-                "value": "$61.42",
+                "value": "$61.39",
                 "trend": {
-                  "changePct": -27.0,
+                  "changePct": -27.1,
                   "direction": "down"
                 }
               }
@@ -300,9 +291,9 @@
             "stats": [
               {
                 "label": "Clicks",
-                "value": "3.8K",
+                "value": "3.9K",
                 "trend": {
-                  "changePct": -13.2,
+                  "changePct": -9.4,
                   "direction": "down"
                 }
               },
@@ -310,16 +301,16 @@
                 "label": "CTR",
                 "value": "1.0%",
                 "trend": {
-                  "changePct": -13.3,
+                  "changePct": -13.4,
                   "direction": "down"
                 }
               },
               {
                 "label": "Impressions",
-                "value": "367.3K",
+                "value": "377.7K",
                 "trend": {
-                  "changePct": -0.3,
-                  "direction": "down"
+                  "changePct": 5.1,
+                  "direction": "up"
                 }
               }
             ]
@@ -331,9 +322,9 @@
             "stats": [
               {
                 "label": "Conversions",
-                "value": "410.7",
+                "value": "415.7",
                 "trend": {
-                  "changePct": -20.0,
+                  "changePct": -15.9,
                   "direction": "down"
                 }
               },
@@ -341,15 +332,15 @@
                 "label": "Conv. rate",
                 "value": "10.7%",
                 "trend": {
-                  "changePct": -7.8,
+                  "changePct": -7.1,
                   "direction": "down"
                 }
               },
               {
                 "label": "Cost/conv.",
-                "value": "$67.43",
+                "value": "$67.83",
                 "trend": {
-                  "changePct": 10.4,
+                  "changePct": 8.3,
                   "direction": "up"
                 }
               }
@@ -364,23 +355,23 @@
                 "label": "Cost",
                 "value": "$28K",
                 "trend": {
-                  "changePct": -11.7,
+                  "changePct": -8.9,
                   "direction": "down"
                 }
               },
               {
                 "label": "Avg. CPC",
-                "value": "$7.24",
+                "value": "$7.25",
                 "trend": {
-                  "changePct": 1.7,
+                  "changePct": 0.7,
                   "direction": "up"
                 }
               },
               {
                 "label": "Avg. CPM",
-                "value": "$75.39",
+                "value": "$74.65",
                 "trend": {
-                  "changePct": -11.5,
+                  "changePct": -13.3,
                   "direction": "down"
                 }
               }
@@ -397,9 +388,9 @@
             "stats": [
               {
                 "label": "Clicks",
-                "value": "3.8K",
+                "value": "3.9K",
                 "trend": {
-                  "changePct": -8.4,
+                  "changePct": -9.4,
                   "direction": "down"
                 }
               },
@@ -407,15 +398,15 @@
                 "label": "CTR",
                 "value": "1.0%",
                 "trend": {
-                  "changePct": -14.2,
+                  "changePct": -13.4,
                   "direction": "down"
                 }
               },
               {
                 "label": "Impressions",
-                "value": "366.2K",
+                "value": "377.7K",
                 "trend": {
-                  "changePct": 6.2,
+                  "changePct": 5.1,
                   "direction": "up"
                 }
               }
@@ -428,25 +419,25 @@
             "stats": [
               {
                 "label": "Conversions",
-                "value": "408.7",
+                "value": "415.7",
                 "trend": {
-                  "changePct": -12.4,
+                  "changePct": -15.9,
                   "direction": "down"
                 }
               },
               {
                 "label": "Conv. rate",
-                "value": "10.8%",
+                "value": "10.7%",
                 "trend": {
-                  "changePct": -4.4,
+                  "changePct": -7.1,
                   "direction": "down"
                 }
               },
               {
                 "label": "Cost/conv.",
-                "value": "$66.43",
+                "value": "$67.83",
                 "trend": {
-                  "changePct": 3.5,
+                  "changePct": 8.3,
                   "direction": "up"
                 }
               }
@@ -459,25 +450,25 @@
             "stats": [
               {
                 "label": "Cost",
-                "value": "$27K",
+                "value": "$28K",
                 "trend": {
-                  "changePct": -9.3,
+                  "changePct": -8.9,
                   "direction": "down"
                 }
               },
               {
                 "label": "Avg. CPC",
-                "value": "$7.16",
+                "value": "$7.25",
                 "trend": {
-                  "changePct": -1.1,
-                  "direction": "down"
+                  "changePct": 0.7,
+                  "direction": "up"
                 }
               },
               {
                 "label": "Avg. CPM",
-                "value": "$74.14",
+                "value": "$74.65",
                 "trend": {
-                  "changePct": -14.6,
+                  "changePct": -13.3,
                   "direction": "down"
                 }
               }
@@ -588,28 +579,28 @@
     "windows": {
       "today": [
         {
-          "date": "2026-11-29",
-          "clicks": 8,
-          "ctr": 26.67,
-          "impressions": 30,
-          "conversions": 0.0,
-          "convRate": 0.0,
-          "cost": 67.32,
-          "avgCpc": 8.41,
-          "avgCpm": 2244.0
+          "date": "2026-11-30",
+          "clicks": 93,
+          "ctr": 0.81,
+          "impressions": 11449,
+          "conversions": 1.0,
+          "convRate": 1.08,
+          "cost": 1046.61,
+          "avgCpc": 11.25,
+          "avgCpm": 91.41
         }
       ],
       "yesterday": [
         {
-          "date": "2026-11-28",
-          "clicks": 60,
-          "ctr": 1.46,
-          "impressions": 4116,
-          "conversions": 2.0,
-          "convRate": 3.33,
-          "cost": 319.02,
-          "avgCpc": 5.32,
-          "avgCpm": 77.51
+          "date": "2026-11-29",
+          "clicks": 17,
+          "ctr": 22.08,
+          "impressions": 77,
+          "conversions": 0.0,
+          "convRate": 0.0,
+          "cost": 67.23,
+          "avgCpc": 3.95,
+          "avgCpm": 873.12
         }
       ],
       "last7": [
@@ -628,12 +619,12 @@
           "date": "2026-11-24",
           "clicks": 192,
           "ctr": 0.9,
-          "impressions": 21246,
+          "impressions": 21245,
           "conversions": 13.4,
           "convRate": 6.98,
-          "cost": 1213.25,
+          "cost": 1213.21,
           "avgCpc": 6.32,
-          "avgCpm": 57.1
+          "avgCpm": 57.11
         },
         {
           "date": "2026-11-25",
@@ -651,8 +642,8 @@
           "clicks": 110,
           "ctr": 0.74,
           "impressions": 14910,
-          "conversions": 5.0,
-          "convRate": 4.55,
+          "conversions": 8.0,
+          "convRate": 7.27,
           "cost": 671.49,
           "avgCpc": 6.1,
           "avgCpm": 45.04
@@ -660,8 +651,8 @@
         {
           "date": "2026-11-27",
           "clicks": 179,
-          "ctr": 0.73,
-          "impressions": 24354,
+          "ctr": 0.74,
+          "impressions": 24353,
           "conversions": 6.8,
           "convRate": 3.81,
           "cost": 1432.05,
@@ -681,28 +672,17 @@
         },
         {
           "date": "2026-11-29",
-          "clicks": 8,
-          "ctr": 26.67,
-          "impressions": 30,
+          "clicks": 17,
+          "ctr": 22.08,
+          "impressions": 77,
           "conversions": 0.0,
           "convRate": 0.0,
-          "cost": 67.32,
-          "avgCpc": 8.41,
-          "avgCpm": 2244.0
+          "cost": 67.23,
+          "avgCpc": 3.95,
+          "avgCpm": 873.12
         }
       ],
       "last30": [
-        {
-          "date": "2026-10-31",
-          "clicks": 33,
-          "ctr": 3.05,
-          "impressions": 1081,
-          "conversions": 2.0,
-          "convRate": 6.06,
-          "cost": 540.8,
-          "avgCpc": 16.39,
-          "avgCpm": 500.28
-        },
         {
           "date": "2026-11-01",
           "clicks": 21,
@@ -763,8 +743,8 @@
           "clicks": 193,
           "ctr": 0.84,
           "impressions": 22938,
-          "conversions": 31.5,
-          "convRate": 16.32,
+          "conversions": 32.5,
+          "convRate": 16.84,
           "cost": 1166.5,
           "avgCpc": 6.04,
           "avgCpm": 50.85
@@ -873,8 +853,8 @@
           "clicks": 172,
           "ctr": 1.3,
           "impressions": 13256,
-          "conversions": 26.3,
-          "convRate": 15.28,
+          "conversions": 27.3,
+          "convRate": 15.87,
           "cost": 1498.95,
           "avgCpc": 8.71,
           "avgCpm": 113.08
@@ -895,8 +875,8 @@
           "clicks": 235,
           "ctr": 1.16,
           "impressions": 20297,
-          "conversions": 15.5,
-          "convRate": 6.6,
+          "conversions": 16.5,
+          "convRate": 7.02,
           "cost": 1421.45,
           "avgCpc": 6.05,
           "avgCpm": 70.03
@@ -960,12 +940,12 @@
           "date": "2026-11-24",
           "clicks": 192,
           "ctr": 0.9,
-          "impressions": 21246,
+          "impressions": 21245,
           "conversions": 13.4,
           "convRate": 6.98,
-          "cost": 1213.25,
+          "cost": 1213.21,
           "avgCpc": 6.32,
-          "avgCpm": 57.1
+          "avgCpm": 57.11
         },
         {
           "date": "2026-11-25",
@@ -983,8 +963,8 @@
           "clicks": 110,
           "ctr": 0.74,
           "impressions": 14910,
-          "conversions": 5.0,
-          "convRate": 4.55,
+          "conversions": 8.0,
+          "convRate": 7.27,
           "cost": 671.49,
           "avgCpc": 6.1,
           "avgCpm": 45.04
@@ -992,8 +972,8 @@
         {
           "date": "2026-11-27",
           "clicks": 179,
-          "ctr": 0.73,
-          "impressions": 24354,
+          "ctr": 0.74,
+          "impressions": 24353,
           "conversions": 6.8,
           "convRate": 3.81,
           "cost": 1432.05,
@@ -1013,14 +993,25 @@
         },
         {
           "date": "2026-11-29",
-          "clicks": 8,
-          "ctr": 26.67,
-          "impressions": 30,
+          "clicks": 17,
+          "ctr": 22.08,
+          "impressions": 77,
           "conversions": 0.0,
           "convRate": 0.0,
-          "cost": 67.32,
-          "avgCpc": 8.41,
-          "avgCpm": 2244.0
+          "cost": 67.23,
+          "avgCpc": 3.95,
+          "avgCpm": 873.12
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 93,
+          "ctr": 0.81,
+          "impressions": 11449,
+          "conversions": 1.0,
+          "convRate": 1.08,
+          "cost": 1046.61,
+          "avgCpc": 11.25,
+          "avgCpm": 91.41
         }
       ],
       "thisMonth": [
@@ -1084,8 +1075,8 @@
           "clicks": 193,
           "ctr": 0.84,
           "impressions": 22938,
-          "conversions": 31.5,
-          "convRate": 16.32,
+          "conversions": 32.5,
+          "convRate": 16.84,
           "cost": 1166.5,
           "avgCpc": 6.04,
           "avgCpm": 50.85
@@ -1194,8 +1185,8 @@
           "clicks": 172,
           "ctr": 1.3,
           "impressions": 13256,
-          "conversions": 26.3,
-          "convRate": 15.28,
+          "conversions": 27.3,
+          "convRate": 15.87,
           "cost": 1498.95,
           "avgCpc": 8.71,
           "avgCpm": 113.08
@@ -1216,8 +1207,8 @@
           "clicks": 235,
           "ctr": 1.16,
           "impressions": 20297,
-          "conversions": 15.5,
-          "convRate": 6.6,
+          "conversions": 16.5,
+          "convRate": 7.02,
           "cost": 1421.45,
           "avgCpc": 6.05,
           "avgCpm": 70.03
@@ -1281,12 +1272,12 @@
           "date": "2026-11-24",
           "clicks": 192,
           "ctr": 0.9,
-          "impressions": 21246,
+          "impressions": 21245,
           "conversions": 13.4,
           "convRate": 6.98,
-          "cost": 1213.25,
+          "cost": 1213.21,
           "avgCpc": 6.32,
-          "avgCpm": 57.1
+          "avgCpm": 57.11
         },
         {
           "date": "2026-11-25",
@@ -1304,8 +1295,8 @@
           "clicks": 110,
           "ctr": 0.74,
           "impressions": 14910,
-          "conversions": 5.0,
-          "convRate": 4.55,
+          "conversions": 8.0,
+          "convRate": 7.27,
           "cost": 671.49,
           "avgCpc": 6.1,
           "avgCpm": 45.04
@@ -1313,8 +1304,8 @@
         {
           "date": "2026-11-27",
           "clicks": 179,
-          "ctr": 0.73,
-          "impressions": 24354,
+          "ctr": 0.74,
+          "impressions": 24353,
           "conversions": 6.8,
           "convRate": 3.81,
           "cost": 1432.05,
@@ -1334,14 +1325,25 @@
         },
         {
           "date": "2026-11-29",
-          "clicks": 8,
-          "ctr": 26.67,
-          "impressions": 30,
+          "clicks": 17,
+          "ctr": 22.08,
+          "impressions": 77,
           "conversions": 0.0,
           "convRate": 0.0,
-          "cost": 67.32,
-          "avgCpc": 8.41,
-          "avgCpm": 2244.0
+          "cost": 67.23,
+          "avgCpc": 3.95,
+          "avgCpm": 873.12
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 93,
+          "ctr": 0.81,
+          "impressions": 11449,
+          "conversions": 1.0,
+          "convRate": 1.08,
+          "cost": 1046.61,
+          "avgCpc": 11.25,
+          "avgCpm": 91.41
         }
       ],
       "lastMonth": [
@@ -1695,8 +1697,62 @@
         "rows": [
           {
             "campaign": "SN - Branded II",
-            "ctr": 26.67,
-            "avgCpc": 8.41,
+            "ctr": 19.15,
+            "avgCpc": 10.12,
+            "costPerConv": 273.35
+          },
+          {
+            "campaign": "SN - WM Broad",
+            "ctr": 8.33,
+            "avgCpc": 29.95,
+            "costPerConv": null
+          },
+          {
+            "campaign": "DSA - Category - Paper II",
+            "ctr": 7.14,
+            "avgCpc": 11.41,
+            "costPerConv": null
+          },
+          {
+            "campaign": "SN - Waterproof Paper II",
+            "ctr": 3.33,
+            "avgCpc": 14.59,
+            "costPerConv": null
+          },
+          {
+            "campaign": "Shopping - WM - Top 10",
+            "ctr": 0.68,
+            "avgCpc": 7.53,
+            "costPerConv": null
+          },
+          {
+            "campaign": "PMAX - Menu Design",
+            "ctr": 0.64,
+            "avgCpc": 11.47,
+            "costPerConv": null
+          },
+          {
+            "campaign": "PMAX - Waterproof Menus",
+            "ctr": 0.6,
+            "avgCpc": 14.88,
+            "costPerConv": null
+          },
+          {
+            "campaign": "PMAX (Full) - Waterproof Paper",
+            "ctr": 0.59,
+            "avgCpc": 16.33,
+            "costPerConv": null
+          },
+          {
+            "campaign": "PMAX - Waterproof Paper II",
+            "ctr": 0.4,
+            "avgCpc": 6.56,
+            "costPerConv": null
+          },
+          {
+            "campaign": "PMAX - Business Cards",
+            "ctr": 0.15,
+            "avgCpc": 21.36,
             "costPerConv": null
           }
         ]
@@ -1705,14 +1761,8 @@
         "rows": [
           {
             "campaign": "SN - Branded II",
-            "ctr": 22.69,
-            "avgCpc": 4.0,
-            "costPerConv": 53.98
-          },
-          {
-            "campaign": "PMAX - Waterproof Menus",
-            "ctr": 0.83,
-            "avgCpc": 6.4,
+            "ctr": 22.08,
+            "avgCpc": 3.95,
             "costPerConv": null
           }
         ]
@@ -1721,9 +1771,9 @@
         "rows": [
           {
             "campaign": "SN - Branded II",
-            "ctr": 24.86,
-            "avgCpc": 4.68,
-            "costPerConv": 34.86
+            "ctr": 24.63,
+            "avgCpc": 4.53,
+            "costPerConv": 32.21
           },
           {
             "campaign": "SN - WM Broad",
@@ -1777,7 +1827,7 @@
             "campaign": "PMAX - Business Cards",
             "ctr": 0.38,
             "avgCpc": 10.7,
-            "costPerConv": 332.18
+            "costPerConv": 332.15
           }
         ]
       },
@@ -1785,63 +1835,63 @@
         "rows": [
           {
             "campaign": "SN - Branded II",
-            "ctr": 23.77,
-            "avgCpc": 5.77,
-            "costPerConv": 28.93
+            "ctr": 23.55,
+            "avgCpc": 5.59,
+            "costPerConv": 28.02
           },
           {
             "campaign": "DSA - Category - Paper II",
-            "ctr": 6.96,
-            "avgCpc": 8.81,
-            "costPerConv": 198.68
+            "ctr": 6.97,
+            "avgCpc": 8.88,
+            "costPerConv": 205.99
           },
           {
             "campaign": "SN - Waterproof Paper II",
-            "ctr": 6.4,
-            "avgCpc": 9.97,
-            "costPerConv": 108.39
+            "ctr": 6.2,
+            "avgCpc": 10.14,
+            "costPerConv": 114.23
           },
           {
             "campaign": "SN - WM Broad",
-            "ctr": 5.99,
-            "avgCpc": 12.9,
-            "costPerConv": 143.66
+            "ctr": 6.15,
+            "avgCpc": 13.12,
+            "costPerConv": 144.7
           },
           {
             "campaign": "PMAX - Waterproof Menus",
-            "ctr": 0.75,
-            "avgCpc": 7.99,
-            "costPerConv": 136.29
+            "ctr": 0.74,
+            "avgCpc": 8.08,
+            "costPerConv": 137.43
           },
           {
             "campaign": "PMAX (Full) - Waterproof Paper",
             "ctr": 0.74,
-            "avgCpc": 7.26,
-            "costPerConv": 96.67
+            "avgCpc": 7.4,
+            "costPerConv": 98.28
           },
           {
             "campaign": "Shopping - WM - Top 10",
             "ctr": 0.59,
-            "avgCpc": 8.84,
-            "costPerConv": 273.33
+            "avgCpc": 8.8,
+            "costPerConv": 280.28
           },
           {
             "campaign": "PMAX - Menu Design",
             "ctr": 0.53,
-            "avgCpc": 4.15,
-            "costPerConv": 104.75
+            "avgCpc": 4.29,
+            "costPerConv": 98.21
           },
           {
             "campaign": "PMAX - Waterproof Paper II",
             "ctr": 0.52,
-            "avgCpc": 8.81,
-            "costPerConv": 123.62
+            "avgCpc": 8.68,
+            "costPerConv": 129.19
           },
           {
             "campaign": "PMAX - Business Cards",
-            "ctr": 0.5,
-            "avgCpc": 6.14,
-            "costPerConv": 58.95
+            "ctr": 0.49,
+            "avgCpc": 6.22,
+            "costPerConv": 59.98
           }
         ]
       },
@@ -1849,63 +1899,63 @@
         "rows": [
           {
             "campaign": "SN - Branded II",
-            "ctr": 23.72,
-            "avgCpc": 5.53,
-            "costPerConv": 27.45
+            "ctr": 23.55,
+            "avgCpc": 5.59,
+            "costPerConv": 28.02
           },
           {
             "campaign": "DSA - Category - Paper II",
-            "ctr": 6.96,
-            "avgCpc": 8.81,
-            "costPerConv": 198.68
+            "ctr": 6.97,
+            "avgCpc": 8.88,
+            "costPerConv": 205.99
           },
           {
             "campaign": "SN - Waterproof Paper II",
-            "ctr": 6.4,
-            "avgCpc": 9.97,
-            "costPerConv": 108.39
+            "ctr": 6.2,
+            "avgCpc": 10.14,
+            "costPerConv": 114.23
           },
           {
             "campaign": "SN - WM Broad",
-            "ctr": 6.12,
-            "avgCpc": 12.79,
-            "costPerConv": 138.22
+            "ctr": 6.15,
+            "avgCpc": 13.12,
+            "costPerConv": 144.7
           },
           {
             "campaign": "PMAX - Waterproof Menus",
-            "ctr": 0.75,
-            "avgCpc": 7.95,
-            "costPerConv": 132.69
+            "ctr": 0.74,
+            "avgCpc": 8.08,
+            "costPerConv": 137.43
           },
           {
             "campaign": "PMAX (Full) - Waterproof Paper",
             "ctr": 0.74,
-            "avgCpc": 7.26,
-            "costPerConv": 96.67
+            "avgCpc": 7.4,
+            "costPerConv": 98.28
           },
           {
             "campaign": "Shopping - WM - Top 10",
             "ctr": 0.59,
-            "avgCpc": 8.84,
-            "costPerConv": 273.33
+            "avgCpc": 8.8,
+            "costPerConv": 280.28
           },
           {
             "campaign": "PMAX - Menu Design",
             "ctr": 0.53,
-            "avgCpc": 4.15,
-            "costPerConv": 104.75
+            "avgCpc": 4.29,
+            "costPerConv": 98.21
           },
           {
             "campaign": "PMAX - Waterproof Paper II",
             "ctr": 0.52,
-            "avgCpc": 8.81,
-            "costPerConv": 123.62
+            "avgCpc": 8.68,
+            "costPerConv": 129.19
           },
           {
             "campaign": "PMAX - Business Cards",
-            "ctr": 0.5,
-            "avgCpc": 6.14,
-            "costPerConv": 58.95
+            "ctr": 0.49,
+            "avgCpc": 6.22,
+            "costPerConv": 59.98
           }
         ]
       },
@@ -1977,11 +2027,110 @@
   },
   "dailyRaw": [
     {
+      "date": "2026-11-30",
+      "campaign": "PMAX - Waterproof Menus",
+      "cost": 119.0,
+      "clicks": 8.0,
+      "impressions": 1325.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "PMAX - Waterproof Paper II",
+      "cost": 137.76,
+      "clicks": 21.0,
+      "impressions": 5215.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "SN - WM Broad",
+      "cost": 59.89,
+      "clicks": 2.0,
+      "impressions": 24.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "PMAX - Menu Design",
+      "cost": 45.88,
+      "clicks": 4.0,
+      "impressions": 629.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "PMAX - Business Cards",
+      "cost": 21.36,
+      "clicks": 1.0,
+      "impressions": 660.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "SN - Waterproof Paper II",
+      "cost": 87.51,
+      "clicks": 6.0,
+      "impressions": 180.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "SN - Branded II",
+      "cost": 273.35,
+      "clicks": 27.0,
+      "impressions": 141.0,
+      "conversions": 1.0,
+      "value": 1512.25
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "DSA - Category - Paper II",
+      "cost": 45.66,
+      "clicks": 4.0,
+      "impressions": 56.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "Shopping - WM - Top 10",
+      "cost": 60.26,
+      "clicks": 8.0,
+      "impressions": 1181.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "campaign": "PMAX (Full) - Waterproof Paper",
+      "cost": 195.94,
+      "clicks": 12.0,
+      "impressions": 2038.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "campaign": "PMAX - Waterproof Menus",
+      "cost": 0.0,
+      "clicks": 0.0,
+      "impressions": 0.0,
+      "conversions": 0.0,
+      "value": 0.0
+    },
+    {
       "date": "2026-11-29",
       "campaign": "SN - Branded II",
-      "cost": 67.32,
-      "clicks": 8.0,
-      "impressions": 30.0,
+      "cost": 67.23,
+      "clicks": 17.0,
+      "impressions": 77.0,
       "conversions": 0.0,
       "value": 0.0
     },
@@ -2089,7 +2238,7 @@
       "campaign": "PMAX - Menu Design",
       "cost": 75.46,
       "clicks": 50.0,
-      "impressions": 9529.0,
+      "impressions": 9528.0,
       "conversions": 0.0,
       "value": 0.0
     },
@@ -2207,8 +2356,8 @@
       "cost": 54.08,
       "clicks": 18.0,
       "impressions": 76.0,
-      "conversions": 2.0,
-      "value": 293.18
+      "conversions": 5.0,
+      "value": 802.33
     },
     {
       "date": "2026-11-26",
@@ -2366,9 +2515,9 @@
     {
       "date": "2026-11-24",
       "campaign": "PMAX - Business Cards",
-      "cost": 84.2,
+      "cost": 84.16,
       "clicks": 8.0,
-      "impressions": 3647.0,
+      "impressions": 3646.0,
       "conversions": 0.16,
       "value": 118.81
     },
@@ -2792,8 +2941,8 @@
       "cost": 226.12,
       "clicks": 54.0,
       "impressions": 239.0,
-      "conversions": 8.5,
-      "value": 2563.83
+      "conversions": 9.5,
+      "value": 2757.39
     },
     {
       "date": "2026-11-18",
@@ -2945,8 +3094,8 @@
       "cost": 60.06,
       "clicks": 15.0,
       "impressions": 1678.0,
-      "conversions": 0.0,
-      "value": 0.0
+      "conversions": 1.0,
+      "value": 3606.76
     },
     {
       "date": "2026-11-16",
@@ -3683,8 +3832,8 @@
       "cost": 372.44,
       "clicks": 70.0,
       "impressions": 8945.0,
-      "conversions": 7.0,
-      "value": 527.0
+      "conversions": 8.0,
+      "value": 636.15
     },
     {
       "date": "2026-11-05",
@@ -14008,105 +14157,6 @@
       "impressions": 919.0,
       "conversions": 1.0,
       "value": 242.48
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "PMAX - Waterproof Menus",
-      "cost": 152.44,
-      "clicks": 30.0,
-      "impressions": 2580.0,
-      "conversions": 5.0,
-      "value": 1287.66
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "PMAX - Waterproof Paper II",
-      "cost": 195.78,
-      "clicks": 33.0,
-      "impressions": 5818.0,
-      "conversions": 1.33,
-      "value": 239.77
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "SN - WM Broad",
-      "cost": 50.89,
-      "clicks": 1.0,
-      "impressions": 4.0,
-      "conversions": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "PMAX - Menu Design",
-      "cost": 26.3,
-      "clicks": 0.0,
-      "impressions": 929.0,
-      "conversions": 1.0,
-      "value": 1149.72
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "PMAX - Business Cards",
-      "cost": 17.66,
-      "clicks": 6.0,
-      "impressions": 1101.0,
-      "conversions": 3.0,
-      "value": 258.94
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "SN - Waterproof Paper II",
-      "cost": 59.57,
-      "clicks": 8.0,
-      "impressions": 48.0,
-      "conversions": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "SN - Branded II",
-      "cost": 166.1,
-      "clicks": 87.0,
-      "impressions": 307.0,
-      "conversions": 12.0,
-      "value": 2618.77
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "DN - Remarketing II",
-      "cost": 1.41,
-      "clicks": 2.0,
-      "impressions": 7.0,
-      "conversions": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "DSA - URL - Menu Main II",
-      "cost": 75.16,
-      "clicks": 9.0,
-      "impressions": 169.0,
-      "conversions": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "DSA - Category - Paper II",
-      "cost": 33.14,
-      "clicks": 1.0,
-      "impressions": 55.0,
-      "conversions": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-03",
-      "campaign": "Shopping - WM - Top 10",
-      "cost": 50.51,
-      "clicks": 11.0,
-      "impressions": 1170.0,
-      "conversions": 0.0,
-      "value": 0.0
     }
   ]
 }

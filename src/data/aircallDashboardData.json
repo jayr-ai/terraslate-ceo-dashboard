@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T16:55:23.514450Z",
-  "anchor": "2026-11-22",
+  "generatedAt": "2026-12-01T03:25:37.475592Z",
+  "anchor": "2026-11-29",
   "summary": {
     "windows": {
       "today": {
         "totalCalls": {
-          "value": 2,
+          "value": 1,
           "trend": {
-            "changePct": -66.7,
+            "changePct": -83.3,
             "direction": "down"
           }
         },
@@ -16,10 +16,10 @@
           "trend": null
         },
         "avgCallDurationSeconds": {
-          "value": 59.0,
+          "value": 11.0,
           "trend": {
-            "changePct": 253.3,
-            "direction": "up"
+            "changePct": -29.9,
+            "direction": "down"
           }
         },
         "inboundPct": 100.0,
@@ -28,13 +28,13 @@
           "value": 0.0,
           "trend": null
         },
-        "narrative": "Team handled 2 calls totaling 0.0 hours this period, down 66.7% vs. the prior period. Inbound activity (100.0% of calls) continues to outpace outbound. Tag coverage remains a gap at 0.0% of calls categorized."
+        "narrative": "Team handled 1 calls totaling 0.0 hours this period, down 83.3% vs. the prior period. Inbound activity (100.0% of calls) continues to outpace outbound. Tag coverage remains a gap at 0.0% of calls categorized."
       },
       "yesterday": {
         "totalCalls": {
           "value": 6,
           "trend": {
-            "changePct": -94.5,
+            "changePct": -78.6,
             "direction": "down"
           }
         },
@@ -46,9 +46,9 @@
           }
         },
         "avgCallDurationSeconds": {
-          "value": 16.7,
+          "value": 15.7,
           "trend": {
-            "changePct": -82.6,
+            "changePct": -88.4,
             "direction": "down"
           }
         },
@@ -61,103 +61,106 @@
             "direction": "down"
           }
         },
-        "narrative": "Team handled 6 calls totaling 0.0 hours this period, down 94.5% vs. the prior period. Inbound activity (100.0% of calls) continues to outpace outbound. Tag coverage remains a gap at 0.0% of calls categorized."
+        "narrative": "Team handled 6 calls totaling 0.0 hours this period, down 78.6% vs. the prior period. Inbound activity (100.0% of calls) continues to outpace outbound. Tag coverage remains a gap at 0.0% of calls categorized."
       },
       "last7": {
         "totalCalls": {
-          "value": 0,
+          "value": 297,
           "trend": {
-            "changePct": -100.0,
+            "changePct": -43.1,
             "direction": "down"
           }
         },
         "totalTalkTimeHours": {
-          "value": 0.0,
+          "value": 9.2,
           "trend": {
-            "changePct": -100.0,
+            "changePct": -43.2,
             "direction": "down"
           }
         },
         "avgCallDurationSeconds": {
-          "value": null,
-          "trend": null
-        },
-        "inboundPct": 0,
-        "outboundPct": 0,
-        "tagCoveragePct": {
-          "value": 0,
+          "value": 111.0,
           "trend": {
-            "changePct": -100.0,
+            "changePct": -0.7,
             "direction": "down"
           }
         },
-        "narrative": "Team handled 0 calls totaling 0.0 hours this period, down 100.0% vs. the prior period. Inbound and outbound activity are evenly split this period. Tag coverage remains a gap at 0% of calls categorized."
+        "inboundPct": 48.1,
+        "outboundPct": 51.9,
+        "tagCoveragePct": {
+          "value": 49.8,
+          "trend": {
+            "changePct": -24.0,
+            "direction": "down"
+          }
+        },
+        "narrative": "Team handled 297 calls totaling 9.2 hours this period, down 43.1% vs. the prior period. Outbound activity (51.9% of calls) continues to outpace inbound. Tag coverage remains a gap at 49.8% of calls categorized."
       },
       "last30": {
         "totalCalls": {
-          "value": 2440,
+          "value": 2099,
           "trend": {
-            "changePct": -17.5,
+            "changePct": -26.2,
             "direction": "down"
           }
         },
         "totalTalkTimeHours": {
-          "value": 80.7,
+          "value": 59.3,
           "trend": {
-            "changePct": 0.7,
-            "direction": "up"
+            "changePct": -34.5,
+            "direction": "down"
           }
         },
         "avgCallDurationSeconds": {
-          "value": 119.1,
+          "value": 101.7,
           "trend": {
-            "changePct": 22.2,
-            "direction": "up"
+            "changePct": -11.3,
+            "direction": "down"
           }
         },
-        "inboundPct": 31.6,
-        "outboundPct": 68.4,
+        "inboundPct": 34.2,
+        "outboundPct": 65.8,
         "tagCoveragePct": {
-          "value": 62.1,
+          "value": 61.0,
           "trend": {
-            "changePct": 0.2,
-            "direction": "up"
+            "changePct": -1.1,
+            "direction": "down"
           }
         },
-        "narrative": "Team handled 2,440 calls totaling 80.7 hours this period, down 17.5% vs. the prior period. Outbound activity (68.4% of calls) continues to outpace inbound. Tag coverage stands at 62.1% of calls categorized."
+        "narrative": "Team handled 2,099 calls totaling 59.3 hours this period, down 26.2% vs. the prior period. Outbound activity (65.8% of calls) continues to outpace inbound. Tag coverage stands at 61.0% of calls categorized."
       },
       "thisMonth": {
         "totalCalls": {
-          "value": 1801,
+          "value": 2098,
           "trend": {
-            "changePct": 3.0,
-            "direction": "up"
+            "changePct": -17.6,
+            "direction": "down"
           }
         },
         "totalTalkTimeHours": {
-          "value": 50.1,
+          "value": 59.3,
           "trend": {
-            "changePct": -21.1,
+            "changePct": -29.5,
             "direction": "down"
           }
         },
         "avgCallDurationSeconds": {
-          "value": 100.2,
+          "value": 101.7,
           "trend": {
-            "changePct": -23.3,
+            "changePct": -14.5,
             "direction": "down"
           }
         },
-        "inboundPct": 31.8,
-        "outboundPct": 68.2,
+        "inboundPct": 34.1,
+        "outboundPct": 65.9,
         "tagCoveragePct": {
-          "value": 62.9,
+          "value": 61.1,
           "trend": {
-            "changePct": -0.6,
+            "changePct": -1.3,
             "direction": "down"
           }
         },
-        "narrative": "Team handled 1,801 calls totaling 50.1 hours this period, up 3.0% vs. the prior period. Outbound activity (68.2% of calls) continues to outpace inbound. Tag coverage stands at 62.9% of calls categorized."
+        "narrative": "Team handled 2,098 calls totaling 59.3 hours this period, down 17.6% vs. the prior period. Outbound activity (65.9% of calls) continues to outpace inbound. Tag coverage stands at 61.1% of calls categorized."
       },
       "lastMonth": {
         "totalCalls": {
@@ -201,16 +204,16 @@
           "rows": [
             {
               "employee": "[No associated user]",
-              "durationTotal": 0.03,
+              "durationTotal": 0.0,
               "durationInCall": 0.0,
-              "count": 2,
+              "count": 1,
               "countPct": 100.0
             }
           ],
           "grandTotal": {
-            "durationTotal": 0.03,
+            "durationTotal": 0.0,
             "durationInCall": 0.0,
-            "count": 2,
+            "count": 1,
             "countPct": 100.0
           },
           "countLabel": "IB (total)",
@@ -231,16 +234,16 @@
           "rows": [
             {
               "employee": "[No associated user]",
-              "durationTotal": 0.03,
+              "durationTotal": 0.0,
               "durationInCall": 0.0,
-              "count": 2,
+              "count": 1,
               "countPct": 100.0
             }
           ],
           "grandTotal": {
-            "durationTotal": 0.03,
+            "durationTotal": 0.0,
             "durationInCall": 0.0,
-            "count": 2,
+            "count": 1,
             "countPct": 100.0
           },
           "countLabel": "Total Calls",
@@ -300,34 +303,219 @@
       },
       "last7": {
         "inbound": {
-          "rows": [],
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 1.4,
+              "durationInCall": 1.32,
+              "count": 37,
+              "countPct": 25.9
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 1.57,
+              "durationInCall": 1.5,
+              "count": 31,
+              "countPct": 21.7
+            },
+            {
+              "employee": "[No associated user]",
+              "durationTotal": 0.19,
+              "durationInCall": 0.0,
+              "count": 25,
+              "countPct": 17.5
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 1.3,
+              "durationInCall": 1.24,
+              "count": 23,
+              "countPct": 16.1
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 0.68,
+              "durationInCall": 0.66,
+              "count": 11,
+              "countPct": 7.7
+            },
+            {
+              "employee": "Steven Peralta Cornejo",
+              "durationTotal": 0.74,
+              "durationInCall": 0.73,
+              "count": 6,
+              "countPct": 4.2
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 0.37,
+              "durationInCall": 0.35,
+              "count": 4,
+              "countPct": 2.8
+            },
+            {
+              "employee": "Luke Bosick",
+              "durationTotal": 0.33,
+              "durationInCall": 0.32,
+              "count": 4,
+              "countPct": 2.8
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 0.14,
+              "durationInCall": 0.14,
+              "count": 2,
+              "countPct": 1.4
+            }
+          ],
           "grandTotal": {
-            "durationTotal": 0.0,
-            "durationInCall": 0.0,
-            "count": 0,
-            "countPct": 0
+            "durationTotal": 6.72,
+            "durationInCall": 6.25,
+            "count": 143,
+            "countPct": 100.0
           },
           "countLabel": "IB (total)",
           "countPctLabel": "IB %"
         },
         "outbound": {
-          "rows": [],
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 0.73,
+              "durationInCall": 0.55,
+              "count": 58,
+              "countPct": 37.7
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 0.48,
+              "durationInCall": 0.33,
+              "count": 37,
+              "countPct": 24.0
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 0.26,
+              "durationInCall": 0.16,
+              "count": 29,
+              "countPct": 18.8
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 0.38,
+              "durationInCall": 0.26,
+              "count": 24,
+              "countPct": 15.6
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 0.18,
+              "durationInCall": 0.17,
+              "count": 4,
+              "countPct": 2.6
+            },
+            {
+              "employee": "Ryan Smith",
+              "durationTotal": 0.24,
+              "durationInCall": 0.24,
+              "count": 1,
+              "countPct": 0.6
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 0.15,
+              "durationInCall": 0.15,
+              "count": 1,
+              "countPct": 0.6
+            }
+          ],
           "grandTotal": {
-            "durationTotal": 0.0,
-            "durationInCall": 0.0,
-            "count": 0,
-            "countPct": 0
+            "durationTotal": 2.44,
+            "durationInCall": 1.84,
+            "count": 154,
+            "countPct": 100.0
           },
           "countLabel": "OB (total)",
           "countPctLabel": "OB %"
         },
         "total": {
-          "rows": [],
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 2.14,
+              "durationInCall": 1.87,
+              "count": 95,
+              "countPct": 32.0
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 1.83,
+              "durationInCall": 1.65,
+              "count": 60,
+              "countPct": 20.2
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 1.79,
+              "durationInCall": 1.56,
+              "count": 60,
+              "countPct": 20.2
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 0.75,
+              "durationInCall": 0.61,
+              "count": 28,
+              "countPct": 9.4
+            },
+            {
+              "employee": "[No associated user]",
+              "durationTotal": 0.19,
+              "durationInCall": 0.0,
+              "count": 25,
+              "countPct": 8.4
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 0.86,
+              "durationInCall": 0.83,
+              "count": 15,
+              "countPct": 5.1
+            },
+            {
+              "employee": "Steven Peralta Cornejo",
+              "durationTotal": 0.74,
+              "durationInCall": 0.73,
+              "count": 6,
+              "countPct": 2.0
+            },
+            {
+              "employee": "Luke Bosick",
+              "durationTotal": 0.33,
+              "durationInCall": 0.32,
+              "count": 4,
+              "countPct": 1.3
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 0.29,
+              "durationInCall": 0.28,
+              "count": 3,
+              "countPct": 1.0
+            },
+            {
+              "employee": "Ryan Smith",
+              "durationTotal": 0.24,
+              "durationInCall": 0.24,
+              "count": 1,
+              "countPct": 0.3
+            }
+          ],
           "grandTotal": {
-            "durationTotal": 0.0,
-            "durationInCall": 0.0,
-            "count": 0,
-            "countPct": 0
+            "durationTotal": 9.16,
+            "durationInCall": 8.09,
+            "count": 297,
+            "countPct": 100.0
           },
           "countLabel": "Total Calls",
           "countPctLabel": "IB/OB %"
@@ -338,334 +526,72 @@
           "rows": [
             {
               "employee": "Julian Meisner",
-              "durationTotal": 10.9,
-              "durationInCall": 10.47,
-              "count": 219,
-              "countPct": 28.4
+              "durationTotal": 10.16,
+              "durationInCall": 9.74,
+              "count": 212,
+              "countPct": 29.6
             },
             {
               "employee": "Sean Detschermitsch",
-              "durationTotal": 14.78,
-              "durationInCall": 10.6,
-              "count": 178,
-              "countPct": 23.1
-            },
-            {
-              "employee": "Mark Ruiz",
-              "durationTotal": 9.85,
-              "durationInCall": 9.55,
-              "count": 152,
-              "countPct": 19.7
-            },
-            {
-              "employee": "[No associated user]",
-              "durationTotal": 0.52,
-              "durationInCall": 0.0,
-              "count": 83,
-              "countPct": 10.8
-            },
-            {
-              "employee": "Maralisa Dictor",
-              "durationTotal": 2.93,
-              "durationInCall": 2.79,
-              "count": 60,
-              "countPct": 7.8
-            },
-            {
-              "employee": "Ian Gindhart",
-              "durationTotal": 2.15,
-              "durationInCall": 2.04,
-              "count": 37,
-              "countPct": 4.8
-            },
-            {
-              "employee": "Steven Peralta Cornejo",
-              "durationTotal": 3.43,
-              "durationInCall": 3.36,
-              "count": 27,
-              "countPct": 3.5
-            },
-            {
-              "employee": "Bailey Pixton",
-              "durationTotal": 0.63,
-              "durationInCall": 0.61,
-              "count": 9,
-              "countPct": 1.2
-            },
-            {
-              "employee": "Luke Bosick",
-              "durationTotal": 0.48,
-              "durationInCall": 0.46,
-              "count": 6,
-              "countPct": 0.8
-            }
-          ],
-          "grandTotal": {
-            "durationTotal": 45.65,
-            "durationInCall": 39.88,
-            "count": 771,
-            "countPct": 100.0
-          },
-          "countLabel": "IB (total)",
-          "countPctLabel": "IB %"
-        },
-        "outbound": {
-          "rows": [
-            {
-              "employee": "Julian Meisner",
-              "durationTotal": 7.56,
-              "durationInCall": 5.06,
-              "count": 609,
-              "countPct": 36.5
-            },
-            {
-              "employee": "Sean Detschermitsch",
-              "durationTotal": 5.91,
-              "durationInCall": 4.36,
-              "count": 482,
-              "countPct": 28.9
-            },
-            {
-              "employee": "Ian Gindhart",
-              "durationTotal": 8.62,
-              "durationInCall": 3.5,
-              "count": 300,
-              "countPct": 18.0
-            },
-            {
-              "employee": "Mark Ruiz",
-              "durationTotal": 7.11,
-              "durationInCall": 2.49,
-              "count": 166,
-              "countPct": 9.9
-            },
-            {
-              "employee": "Maralisa Dictor",
-              "durationTotal": 1.77,
-              "durationInCall": 1.69,
-              "count": 40,
-              "countPct": 2.4
-            },
-            {
-              "employee": "Angelique Cervera",
-              "durationTotal": 1.71,
-              "durationInCall": 1.61,
-              "count": 34,
-              "countPct": 2.0
-            },
-            {
-              "employee": "Steven Peralta Cornejo",
-              "durationTotal": 0.8,
-              "durationInCall": 0.74,
-              "count": 14,
-              "countPct": 0.8
-            },
-            {
-              "employee": "Bailey Pixton",
-              "durationTotal": 0.58,
-              "durationInCall": 0.55,
-              "count": 10,
-              "countPct": 0.6
-            },
-            {
-              "employee": "Luke Bosick",
-              "durationTotal": 0.9,
-              "durationInCall": 0.87,
-              "count": 7,
-              "countPct": 0.4
-            },
-            {
-              "employee": "Ryan Smith",
-              "durationTotal": 0.13,
-              "durationInCall": 0.11,
-              "count": 6,
-              "countPct": 0.4
-            },
-            {
-              "employee": "Claudia Aculteco",
-              "durationTotal": 0.0,
-              "durationInCall": 0.0,
-              "count": 1,
-              "countPct": 0.1
-            }
-          ],
-          "grandTotal": {
-            "durationTotal": 35.09,
-            "durationInCall": 20.99,
-            "count": 1669,
-            "countPct": 100.0
-          },
-          "countLabel": "OB (total)",
-          "countPctLabel": "OB %"
-        },
-        "total": {
-          "rows": [
-            {
-              "employee": "Julian Meisner",
-              "durationTotal": 18.47,
-              "durationInCall": 15.53,
-              "count": 828,
-              "countPct": 33.9
-            },
-            {
-              "employee": "Sean Detschermitsch",
-              "durationTotal": 20.69,
-              "durationInCall": 14.96,
-              "count": 660,
-              "countPct": 27.0
-            },
-            {
-              "employee": "Ian Gindhart",
-              "durationTotal": 10.77,
-              "durationInCall": 5.54,
-              "count": 337,
-              "countPct": 13.8
-            },
-            {
-              "employee": "Mark Ruiz",
-              "durationTotal": 16.96,
-              "durationInCall": 12.04,
-              "count": 318,
-              "countPct": 13.0
-            },
-            {
-              "employee": "Maralisa Dictor",
-              "durationTotal": 4.69,
-              "durationInCall": 4.49,
-              "count": 100,
-              "countPct": 4.1
-            },
-            {
-              "employee": "[No associated user]",
-              "durationTotal": 0.52,
-              "durationInCall": 0.0,
-              "count": 83,
-              "countPct": 3.4
-            },
-            {
-              "employee": "Steven Peralta Cornejo",
-              "durationTotal": 4.22,
-              "durationInCall": 4.1,
-              "count": 41,
-              "countPct": 1.7
-            },
-            {
-              "employee": "Angelique Cervera",
-              "durationTotal": 1.71,
-              "durationInCall": 1.61,
-              "count": 34,
-              "countPct": 1.4
-            },
-            {
-              "employee": "Bailey Pixton",
-              "durationTotal": 1.21,
-              "durationInCall": 1.16,
-              "count": 19,
-              "countPct": 0.8
-            },
-            {
-              "employee": "Luke Bosick",
-              "durationTotal": 1.38,
-              "durationInCall": 1.34,
-              "count": 13,
-              "countPct": 0.5
-            },
-            {
-              "employee": "Ryan Smith",
-              "durationTotal": 0.13,
-              "durationInCall": 0.11,
-              "count": 6,
-              "countPct": 0.2
-            },
-            {
-              "employee": "Claudia Aculteco",
-              "durationTotal": 0.0,
-              "durationInCall": 0.0,
-              "count": 1,
-              "countPct": 0.0
-            }
-          ],
-          "grandTotal": {
-            "durationTotal": 80.75,
-            "durationInCall": 60.87,
-            "count": 2440,
-            "countPct": 100.0
-          },
-          "countLabel": "Total Calls",
-          "countPctLabel": "IB/OB %"
-        }
-      },
-      "thisMonth": {
-        "inbound": {
-          "rows": [
-            {
-              "employee": "Julian Meisner",
-              "durationTotal": 8.76,
-              "durationInCall": 8.42,
-              "count": 175,
-              "countPct": 30.5
-            },
-            {
-              "employee": "Sean Detschermitsch",
-              "durationTotal": 7.82,
-              "durationInCall": 7.57,
-              "count": 124,
+              "durationTotal": 9.38,
+              "durationInCall": 9.06,
+              "count": 155,
               "countPct": 21.6
             },
             {
               "employee": "Mark Ruiz",
-              "durationTotal": 6.54,
-              "durationInCall": 6.33,
-              "count": 104,
-              "countPct": 18.2
+              "durationTotal": 7.84,
+              "durationInCall": 7.56,
+              "count": 127,
+              "countPct": 17.7
             },
             {
               "employee": "[No associated user]",
-              "durationTotal": 0.37,
+              "durationTotal": 0.57,
               "durationInCall": 0.0,
-              "count": 57,
-              "countPct": 9.9
+              "count": 83,
+              "countPct": 11.6
             },
             {
               "employee": "Maralisa Dictor",
-              "durationTotal": 2.16,
-              "durationInCall": 2.06,
-              "count": 48,
-              "countPct": 8.4
+              "durationTotal": 2.85,
+              "durationInCall": 2.72,
+              "count": 59,
+              "countPct": 8.2
             },
             {
               "employee": "Ian Gindhart",
-              "durationTotal": 2.02,
-              "durationInCall": 1.93,
-              "count": 34,
-              "countPct": 5.9
+              "durationTotal": 2.39,
+              "durationInCall": 2.28,
+              "count": 38,
+              "countPct": 5.3
             },
             {
               "employee": "Steven Peralta Cornejo",
-              "durationTotal": 2.35,
-              "durationInCall": 2.3,
-              "count": 19,
-              "countPct": 3.3
+              "durationTotal": 3.09,
+              "durationInCall": 3.03,
+              "count": 25,
+              "countPct": 3.5
             },
             {
               "employee": "Bailey Pixton",
-              "durationTotal": 0.63,
-              "durationInCall": 0.61,
-              "count": 9,
-              "countPct": 1.6
+              "durationTotal": 0.77,
+              "durationInCall": 0.75,
+              "count": 11,
+              "countPct": 1.5
             },
             {
               "employee": "Luke Bosick",
-              "durationTotal": 0.19,
-              "durationInCall": 0.18,
-              "count": 3,
-              "countPct": 0.5
+              "durationTotal": 0.52,
+              "durationInCall": 0.5,
+              "count": 7,
+              "countPct": 1.0
             }
           ],
           "grandTotal": {
-            "durationTotal": 30.83,
-            "durationInCall": 29.4,
-            "count": 573,
+            "durationTotal": 37.56,
+            "durationInCall": 35.65,
+            "count": 717,
             "countPct": 100.0
           },
           "countLabel": "IB (total)",
@@ -675,37 +601,37 @@
           "rows": [
             {
               "employee": "Julian Meisner",
-              "durationTotal": 5.8,
-              "durationInCall": 3.95,
-              "count": 458,
+              "durationTotal": 6.53,
+              "durationInCall": 4.51,
+              "count": 516,
               "countPct": 37.3
             },
             {
               "employee": "Sean Detschermitsch",
-              "durationTotal": 4.05,
-              "durationInCall": 2.91,
-              "count": 357,
-              "countPct": 29.1
+              "durationTotal": 4.32,
+              "durationInCall": 3.07,
+              "count": 386,
+              "countPct": 27.9
             },
             {
               "employee": "Ian Gindhart",
-              "durationTotal": 3.45,
-              "durationInCall": 2.57,
-              "count": 222,
-              "countPct": 18.1
+              "durationTotal": 3.83,
+              "durationInCall": 2.83,
+              "count": 246,
+              "countPct": 17.8
             },
             {
               "employee": "Mark Ruiz",
-              "durationTotal": 2.34,
-              "durationInCall": 1.92,
-              "count": 122,
-              "countPct": 9.9
+              "durationTotal": 2.83,
+              "durationInCall": 2.25,
+              "count": 159,
+              "countPct": 11.5
             },
             {
               "employee": "Maralisa Dictor",
-              "durationTotal": 1.09,
-              "durationInCall": 1.04,
-              "count": 29,
+              "durationTotal": 1.27,
+              "durationInCall": 1.2,
+              "count": 33,
               "countPct": 2.4
             },
             {
@@ -713,13 +639,13 @@
               "durationTotal": 0.48,
               "durationInCall": 0.44,
               "count": 12,
-              "countPct": 1.0
+              "countPct": 0.9
             },
             {
               "employee": "Bailey Pixton",
-              "durationTotal": 0.58,
-              "durationInCall": 0.55,
-              "count": 10,
+              "durationTotal": 0.73,
+              "durationInCall": 0.7,
+              "count": 11,
               "countPct": 0.8
             },
             {
@@ -738,10 +664,10 @@
             },
             {
               "employee": "Ryan Smith",
-              "durationTotal": 0.04,
-              "durationInCall": 0.03,
-              "count": 3,
-              "countPct": 0.2
+              "durationTotal": 0.27,
+              "durationInCall": 0.26,
+              "count": 4,
+              "countPct": 0.3
             },
             {
               "employee": "Claudia Aculteco",
@@ -752,9 +678,9 @@
             }
           ],
           "grandTotal": {
-            "durationTotal": 19.28,
-            "durationInCall": 14.8,
-            "count": 1228,
+            "durationTotal": 21.72,
+            "durationInCall": 16.65,
+            "count": 1382,
             "countPct": 100.0
           },
           "countLabel": "OB (total)",
@@ -764,80 +690,246 @@
           "rows": [
             {
               "employee": "Julian Meisner",
-              "durationTotal": 14.56,
-              "durationInCall": 12.37,
-              "count": 633,
-              "countPct": 35.1
+              "durationTotal": 16.69,
+              "durationInCall": 14.25,
+              "count": 728,
+              "countPct": 34.7
             },
             {
               "employee": "Sean Detschermitsch",
-              "durationTotal": 11.87,
-              "durationInCall": 10.48,
-              "count": 481,
-              "countPct": 26.7
-            },
-            {
-              "employee": "Ian Gindhart",
-              "durationTotal": 5.47,
-              "durationInCall": 4.5,
-              "count": 256,
-              "countPct": 14.2
+              "durationTotal": 13.7,
+              "durationInCall": 12.13,
+              "count": 541,
+              "countPct": 25.8
             },
             {
               "employee": "Mark Ruiz",
-              "durationTotal": 8.88,
-              "durationInCall": 8.25,
-              "count": 226,
-              "countPct": 12.5
+              "durationTotal": 10.67,
+              "durationInCall": 9.81,
+              "count": 286,
+              "countPct": 13.6
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 6.22,
+              "durationInCall": 5.11,
+              "count": 284,
+              "countPct": 13.5
             },
             {
               "employee": "Maralisa Dictor",
-              "durationTotal": 3.25,
-              "durationInCall": 3.1,
-              "count": 77,
-              "countPct": 4.3
+              "durationTotal": 4.11,
+              "durationInCall": 3.93,
+              "count": 92,
+              "countPct": 4.4
             },
             {
               "employee": "[No associated user]",
-              "durationTotal": 0.37,
+              "durationTotal": 0.57,
               "durationInCall": 0.0,
-              "count": 57,
-              "countPct": 3.2
+              "count": 83,
+              "countPct": 4.0
             },
             {
               "employee": "Steven Peralta Cornejo",
-              "durationTotal": 2.97,
-              "durationInCall": 2.88,
-              "count": 28,
+              "durationTotal": 3.71,
+              "durationInCall": 3.61,
+              "count": 34,
               "countPct": 1.6
             },
             {
               "employee": "Bailey Pixton",
-              "durationTotal": 1.21,
-              "durationInCall": 1.16,
-              "count": 19,
-              "countPct": 1.1
+              "durationTotal": 1.5,
+              "durationInCall": 1.44,
+              "count": 22,
+              "countPct": 1.0
             },
             {
               "employee": "Angelique Cervera",
               "durationTotal": 0.48,
               "durationInCall": 0.44,
               "count": 12,
+              "countPct": 0.6
+            },
+            {
+              "employee": "Luke Bosick",
+              "durationTotal": 1.34,
+              "durationInCall": 1.31,
+              "count": 12,
+              "countPct": 0.6
+            },
+            {
+              "employee": "Ryan Smith",
+              "durationTotal": 0.27,
+              "durationInCall": 0.26,
+              "count": 4,
+              "countPct": 0.2
+            },
+            {
+              "employee": "Claudia Aculteco",
+              "durationTotal": 0.0,
+              "durationInCall": 0.0,
+              "count": 1,
+              "countPct": 0.0
+            }
+          ],
+          "grandTotal": {
+            "durationTotal": 59.28,
+            "durationInCall": 52.29,
+            "count": 2099,
+            "countPct": 100.0
+          },
+          "countLabel": "Total Calls",
+          "countPctLabel": "IB/OB %"
+        }
+      },
+      "thisMonth": {
+        "inbound": {
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 10.16,
+              "durationInCall": 9.74,
+              "count": 212,
+              "countPct": 29.6
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 9.38,
+              "durationInCall": 9.06,
+              "count": 155,
+              "countPct": 21.6
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 7.84,
+              "durationInCall": 7.56,
+              "count": 127,
+              "countPct": 17.7
+            },
+            {
+              "employee": "[No associated user]",
+              "durationTotal": 0.56,
+              "durationInCall": 0.0,
+              "count": 82,
+              "countPct": 11.5
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 2.85,
+              "durationInCall": 2.72,
+              "count": 59,
+              "countPct": 8.2
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 2.39,
+              "durationInCall": 2.28,
+              "count": 38,
+              "countPct": 5.3
+            },
+            {
+              "employee": "Steven Peralta Cornejo",
+              "durationTotal": 3.09,
+              "durationInCall": 3.03,
+              "count": 25,
+              "countPct": 3.5
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 0.77,
+              "durationInCall": 0.75,
+              "count": 11,
+              "countPct": 1.5
+            },
+            {
+              "employee": "Luke Bosick",
+              "durationTotal": 0.52,
+              "durationInCall": 0.5,
+              "count": 7,
+              "countPct": 1.0
+            }
+          ],
+          "grandTotal": {
+            "durationTotal": 37.56,
+            "durationInCall": 35.65,
+            "count": 716,
+            "countPct": 100.0
+          },
+          "countLabel": "IB (total)",
+          "countPctLabel": "IB %"
+        },
+        "outbound": {
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 6.53,
+              "durationInCall": 4.51,
+              "count": 516,
+              "countPct": 37.3
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 4.32,
+              "durationInCall": 3.07,
+              "count": 386,
+              "countPct": 27.9
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 3.83,
+              "durationInCall": 2.83,
+              "count": 246,
+              "countPct": 17.8
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 2.83,
+              "durationInCall": 2.25,
+              "count": 159,
+              "countPct": 11.5
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 1.27,
+              "durationInCall": 1.2,
+              "count": 33,
+              "countPct": 2.4
+            },
+            {
+              "employee": "Angelique Cervera",
+              "durationTotal": 0.48,
+              "durationInCall": 0.44,
+              "count": 12,
+              "countPct": 0.9
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 0.73,
+              "durationInCall": 0.7,
+              "count": 11,
+              "countPct": 0.8
+            },
+            {
+              "employee": "Steven Peralta Cornejo",
+              "durationTotal": 0.62,
+              "durationInCall": 0.58,
+              "count": 9,
               "countPct": 0.7
             },
             {
               "employee": "Luke Bosick",
-              "durationTotal": 1.02,
-              "durationInCall": 0.99,
-              "count": 8,
+              "durationTotal": 0.83,
+              "durationInCall": 0.81,
+              "count": 5,
               "countPct": 0.4
             },
             {
               "employee": "Ryan Smith",
-              "durationTotal": 0.04,
-              "durationInCall": 0.03,
-              "count": 3,
-              "countPct": 0.2
+              "durationTotal": 0.27,
+              "durationInCall": 0.26,
+              "count": 4,
+              "countPct": 0.3
             },
             {
               "employee": "Claudia Aculteco",
@@ -848,9 +940,105 @@
             }
           ],
           "grandTotal": {
-            "durationTotal": 50.12,
-            "durationInCall": 44.2,
-            "count": 1801,
+            "durationTotal": 21.72,
+            "durationInCall": 16.65,
+            "count": 1382,
+            "countPct": 100.0
+          },
+          "countLabel": "OB (total)",
+          "countPctLabel": "OB %"
+        },
+        "total": {
+          "rows": [
+            {
+              "employee": "Julian Meisner",
+              "durationTotal": 16.69,
+              "durationInCall": 14.25,
+              "count": 728,
+              "countPct": 34.7
+            },
+            {
+              "employee": "Sean Detschermitsch",
+              "durationTotal": 13.7,
+              "durationInCall": 12.13,
+              "count": 541,
+              "countPct": 25.8
+            },
+            {
+              "employee": "Mark Ruiz",
+              "durationTotal": 10.67,
+              "durationInCall": 9.81,
+              "count": 286,
+              "countPct": 13.6
+            },
+            {
+              "employee": "Ian Gindhart",
+              "durationTotal": 6.22,
+              "durationInCall": 5.11,
+              "count": 284,
+              "countPct": 13.5
+            },
+            {
+              "employee": "Maralisa Dictor",
+              "durationTotal": 4.11,
+              "durationInCall": 3.93,
+              "count": 92,
+              "countPct": 4.4
+            },
+            {
+              "employee": "[No associated user]",
+              "durationTotal": 0.56,
+              "durationInCall": 0.0,
+              "count": 82,
+              "countPct": 3.9
+            },
+            {
+              "employee": "Steven Peralta Cornejo",
+              "durationTotal": 3.71,
+              "durationInCall": 3.61,
+              "count": 34,
+              "countPct": 1.6
+            },
+            {
+              "employee": "Bailey Pixton",
+              "durationTotal": 1.5,
+              "durationInCall": 1.44,
+              "count": 22,
+              "countPct": 1.0
+            },
+            {
+              "employee": "Angelique Cervera",
+              "durationTotal": 0.48,
+              "durationInCall": 0.44,
+              "count": 12,
+              "countPct": 0.6
+            },
+            {
+              "employee": "Luke Bosick",
+              "durationTotal": 1.34,
+              "durationInCall": 1.31,
+              "count": 12,
+              "countPct": 0.6
+            },
+            {
+              "employee": "Ryan Smith",
+              "durationTotal": 0.27,
+              "durationInCall": 0.26,
+              "count": 4,
+              "countPct": 0.2
+            },
+            {
+              "employee": "Claudia Aculteco",
+              "durationTotal": 0.0,
+              "durationInCall": 0.0,
+              "count": 1,
+              "countPct": 0.0
+            }
+          ],
+          "grandTotal": {
+            "durationTotal": 59.27,
+            "durationInCall": 52.29,
+            "count": 2098,
             "countPct": 100.0
           },
           "countLabel": "Total Calls",
@@ -1154,12 +1342,12 @@
       "today": {
         "points": [
           {
-            "date": "2026-11-22",
-            "inboundDurationTotal": 118.0,
+            "date": "2026-11-29",
+            "inboundDurationTotal": 11.0,
             "inboundDurationInCall": 0.0,
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
-            "totalDurationTotal": 118.0,
+            "totalDurationTotal": 11.0,
             "totalDurationInCall": 0.0
           }
         ]
@@ -1167,12 +1355,12 @@
       "yesterday": {
         "points": [
           {
-            "date": "2026-11-21",
-            "inboundDurationTotal": 100.0,
+            "date": "2026-11-28",
+            "inboundDurationTotal": 94.0,
             "inboundDurationInCall": 0.0,
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
-            "totalDurationTotal": 100.0,
+            "totalDurationTotal": 94.0,
             "totalDurationInCall": 0.0
           }
         ]
@@ -1181,134 +1369,71 @@
         "points": [
           {
             "date": "2026-11-23",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "inboundDurationTotal": 5565.0,
+            "inboundDurationInCall": 5166.0,
+            "outboundDurationTotal": 2093.0,
+            "outboundDurationInCall": 1308.0,
+            "totalDurationTotal": 7658.0,
+            "totalDurationInCall": 6474.0
           },
           {
             "date": "2026-11-24",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "inboundDurationTotal": 7293.0,
+            "inboundDurationInCall": 6923.0,
+            "outboundDurationTotal": 4380.0,
+            "outboundDurationInCall": 3770.0,
+            "totalDurationTotal": 11673.0,
+            "totalDurationInCall": 10693.0
           },
           {
             "date": "2026-11-25",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "inboundDurationTotal": 7653.0,
+            "inboundDurationInCall": 7323.0,
+            "outboundDurationTotal": 2087.0,
+            "outboundDurationInCall": 1379.0,
+            "totalDurationTotal": 9740.0,
+            "totalDurationInCall": 8702.0
           },
           {
             "date": "2026-11-26",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
+            "inboundDurationTotal": 14.0,
+            "inboundDurationInCall": 0.0,
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "totalDurationTotal": 14.0,
+            "totalDurationInCall": 0.0
           },
           {
             "date": "2026-11-27",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "inboundDurationTotal": 3577.0,
+            "inboundDurationInCall": 3087.0,
+            "outboundDurationTotal": 207.0,
+            "outboundDurationInCall": 174.0,
+            "totalDurationTotal": 3784.0,
+            "totalDurationInCall": 3261.0
           },
           {
             "date": "2026-11-28",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
+            "inboundDurationTotal": 94.0,
+            "inboundDurationInCall": 0.0,
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "totalDurationTotal": 94.0,
+            "totalDurationInCall": 0.0
           },
           {
             "date": "2026-11-29",
-            "inboundDurationTotal": 0,
-            "inboundDurationInCall": 0,
+            "inboundDurationTotal": 11.0,
+            "inboundDurationInCall": 0.0,
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
-            "totalDurationTotal": 0,
-            "totalDurationInCall": 0
+            "totalDurationTotal": 11.0,
+            "totalDurationInCall": 0.0
           }
         ]
       },
       "last30": {
         "points": [
-          {
-            "date": "2026-10-24",
-            "inboundDurationTotal": 93.0,
-            "inboundDurationInCall": 0.0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 93.0,
-            "totalDurationInCall": 0.0
-          },
-          {
-            "date": "2026-10-25",
-            "inboundDurationTotal": 85.0,
-            "inboundDurationInCall": 0.0,
-            "outboundDurationTotal": 0,
-            "outboundDurationInCall": 0,
-            "totalDurationTotal": 85.0,
-            "totalDurationInCall": 0.0
-          },
-          {
-            "date": "2026-10-26",
-            "inboundDurationTotal": 9651.0,
-            "inboundDurationInCall": 9218.0,
-            "outboundDurationTotal": 4282.0,
-            "outboundDurationInCall": 3351.0,
-            "totalDurationTotal": 13933.0,
-            "totalDurationInCall": 12569.0
-          },
-          {
-            "date": "2026-10-27",
-            "inboundDurationTotal": 9036.0,
-            "inboundDurationInCall": 8666.0,
-            "outboundDurationTotal": 3373.0,
-            "outboundDurationInCall": 2618.0,
-            "totalDurationTotal": 12409.0,
-            "totalDurationInCall": 11284.0
-          },
-          {
-            "date": "2026-10-28",
-            "inboundDurationTotal": 9463.0,
-            "inboundDurationInCall": 9138.0,
-            "outboundDurationTotal": 5281.0,
-            "outboundDurationInCall": 4297.0,
-            "totalDurationTotal": 14744.0,
-            "totalDurationInCall": 13435.0
-          },
-          {
-            "date": "2026-10-29",
-            "inboundDurationTotal": 19269.0,
-            "inboundDurationInCall": 5269.0,
-            "outboundDurationTotal": 35266.0,
-            "outboundDurationInCall": 4709.0,
-            "totalDurationTotal": 54535.0,
-            "totalDurationInCall": 9978.0
-          },
-          {
-            "date": "2026-10-30",
-            "inboundDurationTotal": 5737.0,
-            "inboundDurationInCall": 5459.0,
-            "outboundDurationTotal": 8718.0,
-            "outboundDurationInCall": 7296.0,
-            "totalDurationTotal": 14455.0,
-            "totalDurationInCall": 12755.0
-          },
           {
             "date": "2026-10-31",
             "inboundDurationTotal": 24.0,
@@ -1515,6 +1640,69 @@
             "outboundDurationInCall": 0,
             "totalDurationTotal": 118.0,
             "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-23",
+            "inboundDurationTotal": 5565.0,
+            "inboundDurationInCall": 5166.0,
+            "outboundDurationTotal": 2093.0,
+            "outboundDurationInCall": 1308.0,
+            "totalDurationTotal": 7658.0,
+            "totalDurationInCall": 6474.0
+          },
+          {
+            "date": "2026-11-24",
+            "inboundDurationTotal": 7293.0,
+            "inboundDurationInCall": 6923.0,
+            "outboundDurationTotal": 4380.0,
+            "outboundDurationInCall": 3770.0,
+            "totalDurationTotal": 11673.0,
+            "totalDurationInCall": 10693.0
+          },
+          {
+            "date": "2026-11-25",
+            "inboundDurationTotal": 7653.0,
+            "inboundDurationInCall": 7323.0,
+            "outboundDurationTotal": 2087.0,
+            "outboundDurationInCall": 1379.0,
+            "totalDurationTotal": 9740.0,
+            "totalDurationInCall": 8702.0
+          },
+          {
+            "date": "2026-11-26",
+            "inboundDurationTotal": 14.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 14.0,
+            "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-27",
+            "inboundDurationTotal": 3577.0,
+            "inboundDurationInCall": 3087.0,
+            "outboundDurationTotal": 207.0,
+            "outboundDurationInCall": 174.0,
+            "totalDurationTotal": 3784.0,
+            "totalDurationInCall": 3261.0
+          },
+          {
+            "date": "2026-11-28",
+            "inboundDurationTotal": 94.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 94.0,
+            "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "inboundDurationTotal": 11.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 11.0,
+            "totalDurationInCall": 0.0
           }
         ]
       },
@@ -1716,6 +1904,69 @@
             "outboundDurationTotal": 0,
             "outboundDurationInCall": 0,
             "totalDurationTotal": 118.0,
+            "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-23",
+            "inboundDurationTotal": 5565.0,
+            "inboundDurationInCall": 5166.0,
+            "outboundDurationTotal": 2093.0,
+            "outboundDurationInCall": 1308.0,
+            "totalDurationTotal": 7658.0,
+            "totalDurationInCall": 6474.0
+          },
+          {
+            "date": "2026-11-24",
+            "inboundDurationTotal": 7293.0,
+            "inboundDurationInCall": 6923.0,
+            "outboundDurationTotal": 4380.0,
+            "outboundDurationInCall": 3770.0,
+            "totalDurationTotal": 11673.0,
+            "totalDurationInCall": 10693.0
+          },
+          {
+            "date": "2026-11-25",
+            "inboundDurationTotal": 7653.0,
+            "inboundDurationInCall": 7323.0,
+            "outboundDurationTotal": 2087.0,
+            "outboundDurationInCall": 1379.0,
+            "totalDurationTotal": 9740.0,
+            "totalDurationInCall": 8702.0
+          },
+          {
+            "date": "2026-11-26",
+            "inboundDurationTotal": 14.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 14.0,
+            "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-27",
+            "inboundDurationTotal": 3577.0,
+            "inboundDurationInCall": 3087.0,
+            "outboundDurationTotal": 207.0,
+            "outboundDurationInCall": 174.0,
+            "totalDurationTotal": 3784.0,
+            "totalDurationInCall": 3261.0
+          },
+          {
+            "date": "2026-11-28",
+            "inboundDurationTotal": 94.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 94.0,
+            "totalDurationInCall": 0.0
+          },
+          {
+            "date": "2026-11-29",
+            "inboundDurationTotal": 11.0,
+            "inboundDurationInCall": 0.0,
+            "outboundDurationTotal": 0,
+            "outboundDurationInCall": 0,
+            "totalDurationTotal": 11.0,
             "totalDurationInCall": 0.0
           }
         ]
@@ -2011,11 +2262,11 @@
         "rows": [
           {
             "tag": "-",
-            "total": 2,
+            "total": 1,
             "pctOfTotal": 100.0
           }
         ],
-        "grandTotal": 2
+        "grandTotal": 1
       },
       "yesterday": {
         "rows": [
@@ -2028,108 +2279,149 @@
         "grandTotal": 6
       },
       "last7": {
-        "rows": [],
-        "grandTotal": 0
+        "rows": [
+          {
+            "tag": "-",
+            "total": 149,
+            "pctOfTotal": 50.17
+          },
+          {
+            "tag": "Biz Dev Follow Up",
+            "total": 93,
+            "pctOfTotal": 31.31
+          },
+          {
+            "tag": "New Business Outreach",
+            "total": 30,
+            "pctOfTotal": 10.1
+          },
+          {
+            "tag": "Other",
+            "total": 12,
+            "pctOfTotal": 4.04
+          },
+          {
+            "tag": "Order Placed",
+            "total": 4,
+            "pctOfTotal": 1.35
+          },
+          {
+            "tag": "Graphic Design",
+            "total": 4,
+            "pctOfTotal": 1.35
+          },
+          {
+            "tag": "Proof",
+            "total": 3,
+            "pctOfTotal": 1.01
+          },
+          {
+            "tag": "Customer Question",
+            "total": 2,
+            "pctOfTotal": 0.67
+          }
+        ],
+        "grandTotal": 297
       },
       "last30": {
         "rows": [
           {
             "tag": "-",
-            "total": 924,
-            "pctOfTotal": 37.87
+            "total": 818,
+            "pctOfTotal": 38.97
           },
           {
             "tag": "Biz Dev Follow Up",
-            "total": 710,
-            "pctOfTotal": 29.1
+            "total": 661,
+            "pctOfTotal": 31.49
           },
           {
             "tag": "New Business Outreach",
-            "total": 570,
-            "pctOfTotal": 23.36
+            "total": 425,
+            "pctOfTotal": 20.25
           },
           {
             "tag": "Other",
-            "total": 101,
-            "pctOfTotal": 4.14
-          },
-          {
-            "tag": "Order Placed",
-            "total": 37,
-            "pctOfTotal": 1.52
+            "total": 73,
+            "pctOfTotal": 3.48
           },
           {
             "tag": "Tradeshow Follow Up",
             "total": 35,
-            "pctOfTotal": 1.43
+            "pctOfTotal": 1.67
+          },
+          {
+            "tag": "Order Placed",
+            "total": 29,
+            "pctOfTotal": 1.38
           },
           {
             "tag": "Proof",
-            "total": 28,
-            "pctOfTotal": 1.15
+            "total": 24,
+            "pctOfTotal": 1.14
           },
           {
             "tag": "Graphic Design",
             "total": 20,
-            "pctOfTotal": 0.82
+            "pctOfTotal": 0.95
           },
           {
             "tag": "Customer Question",
-            "total": 15,
-            "pctOfTotal": 0.61
+            "total": 14,
+            "pctOfTotal": 0.67
           }
         ],
-        "grandTotal": 2440
+        "grandTotal": 2099
       },
       "thisMonth": {
         "rows": [
           {
             "tag": "-",
-            "total": 668,
-            "pctOfTotal": 37.09
+            "total": 817,
+            "pctOfTotal": 38.94
           },
           {
             "tag": "Biz Dev Follow Up",
-            "total": 568,
-            "pctOfTotal": 31.54
+            "total": 661,
+            "pctOfTotal": 31.51
           },
           {
             "tag": "New Business Outreach",
-            "total": 395,
-            "pctOfTotal": 21.93
+            "total": 425,
+            "pctOfTotal": 20.26
           },
           {
             "tag": "Other",
-            "total": 61,
-            "pctOfTotal": 3.39
+            "total": 73,
+            "pctOfTotal": 3.48
           },
           {
             "tag": "Tradeshow Follow Up",
             "total": 35,
-            "pctOfTotal": 1.94
+            "pctOfTotal": 1.67
           },
           {
             "tag": "Order Placed",
-            "total": 25,
-            "pctOfTotal": 1.39
+            "total": 29,
+            "pctOfTotal": 1.38
           },
           {
             "tag": "Proof",
-            "total": 21,
-            "pctOfTotal": 1.17
+            "total": 24,
+            "pctOfTotal": 1.14
           },
           {
             "tag": "Graphic Design",
-            "total": 16,
-            "pctOfTotal": 0.89
+            "total": 20,
+            "pctOfTotal": 0.95
           },
           {
             "tag": "Customer Question",
-            "total": 12,
+            "total": 14,
             "pctOfTotal": 0.67
           }
         ],
-        "grandTotal": 1801
+        "grandTotal": 2098
       },
       "lastMonth": {
         "rows": [
@@ -2202,20 +2494,90 @@
         "maxCell": 0
       },
       "last7": {
-        "rowOrder": [],
-        "colOrder": [],
-        "matrix": {},
-        "colTotals": {},
-        "grandTotal": 0,
-        "maxCell": 0
+        "rowOrder": [
+          "Biz Dev Follow Up",
+          "New Business Outreach",
+          "Other",
+          "Order Placed",
+          "Graphic Design",
+          "Proof",
+          "Customer Question"
+        ],
+        "colOrder": [
+          "MR",
+          "JM",
+          "IG",
+          "SD",
+          "BP"
+        ],
+        "matrix": {
+          "Biz Dev Follow Up": {
+            "MR": 5,
+            "JM": 50,
+            "IG": 23,
+            "SD": 15,
+            "BP": 0
+          },
+          "New Business Outreach": {
+            "MR": 28,
+            "JM": 2,
+            "IG": 0,
+            "SD": 0,
+            "BP": 0
+          },
+          "Other": {
+            "MR": 11,
+            "JM": 0,
+            "IG": 0,
+            "SD": 1,
+            "BP": 0
+          },
+          "Order Placed": {
+            "MR": 2,
+            "JM": 1,
+            "IG": 0,
+            "SD": 0,
+            "BP": 1
+          },
+          "Graphic Design": {
+            "MR": 3,
+            "JM": 0,
+            "IG": 0,
+            "SD": 0,
+            "BP": 1
+          },
+          "Proof": {
+            "MR": 3,
+            "JM": 0,
+            "IG": 0,
+            "SD": 0,
+            "BP": 0
+          },
+          "Customer Question": {
+            "MR": 2,
+            "JM": 0,
+            "IG": 0,
+            "SD": 0,
+            "BP": 0
+          }
+        },
+        "colTotals": {
+          "MR": 54,
+          "JM": 53,
+          "IG": 23,
+          "SD": 16,
+          "BP": 2
+        },
+        "grandTotal": 148,
+        "maxCell": 50
       },
       "last30": {
         "rowOrder": [
           "Biz Dev Follow Up",
           "New Business Outreach",
           "Other",
-          "Order Placed",
           "Tradeshow Follow Up",
+          "Order Placed",
           "Proof",
           "Graphic Design",
           "Customer Question"
@@ -2226,50 +2588,36 @@
           "MR",
           "IG",
           "BP",
-          "SPC",
-          "LB",
-          "MD"
+          "MD",
+          "SPC"
         ],
         "matrix": {
           "Biz Dev Follow Up": {
-            "JM": 103,
-            "SD": 253,
-            "MR": 56,
-            "IG": 298,
+            "JM": 140,
+            "SD": 227,
+            "MR": 50,
+            "IG": 244,
             "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 0,
+            "SPC": 0
           },
           "New Business Outreach": {
-            "JM": 434,
-            "SD": 65,
-            "MR": 71,
+            "JM": 312,
+            "SD": 47,
+            "MR": 66,
             "IG": 0,
             "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 0,
+            "SPC": 0
           },
           "Other": {
             "JM": 3,
-            "SD": 18,
-            "MR": 76,
+            "SD": 10,
+            "MR": 57,
             "IG": 0,
             "BP": 2,
-            "SPC": 1,
-            "LB": 0,
-            "MD": 1
-          },
-          "Order Placed": {
-            "JM": 14,
-            "SD": 4,
-            "MR": 19,
-            "IG": 0,
-            "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 1,
+            "SPC": 0
           },
           "Tradeshow Follow Up": {
             "JM": 0,
@@ -2277,53 +2625,57 @@
             "MR": 35,
             "IG": 0,
             "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 0,
+            "SPC": 0
+          },
+          "Order Placed": {
+            "JM": 10,
+            "SD": 3,
+            "MR": 15,
+            "IG": 0,
+            "BP": 1,
+            "MD": 0,
+            "SPC": 0
           },
           "Proof": {
-            "JM": 1,
-            "SD": 2,
-            "MR": 25,
+            "JM": 0,
+            "SD": 0,
+            "MR": 24,
             "IG": 0,
             "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 0,
+            "SPC": 0
           },
           "Graphic Design": {
             "JM": 0,
-            "SD": 3,
-            "MR": 4,
+            "SD": 2,
+            "MR": 5,
             "IG": 0,
-            "BP": 11,
-            "SPC": 1,
-            "LB": 1,
-            "MD": 0
+            "BP": 12,
+            "MD": 0,
+            "SPC": 1
           },
           "Customer Question": {
             "JM": 1,
             "SD": 0,
-            "MR": 14,
+            "MR": 13,
             "IG": 0,
             "BP": 0,
-            "SPC": 0,
-            "LB": 0,
-            "MD": 0
+            "MD": 0,
+            "SPC": 0
           }
         },
         "colTotals": {
-          "JM": 556,
-          "SD": 345,
-          "MR": 300,
-          "IG": 298,
-          "BP": 13,
-          "SPC": 2,
-          "LB": 1,
-          "MD": 1
+          "JM": 466,
+          "SD": 289,
+          "MR": 265,
+          "IG": 244,
+          "BP": 15,
+          "MD": 1,
+          "SPC": 1
         },
-        "grandTotal": 1516,
-        "maxCell": 434
+        "grandTotal": 1281,
+        "maxCell": 312
       },
       "thisMonth": {
         "rowOrder": [
@@ -2339,36 +2691,36 @@
         "colOrder": [
           "JM",
           "SD",
-          "IG",
           "MR",
+          "IG",
           "BP",
           "MD",
           "SPC"
         ],
         "matrix": {
           "Biz Dev Follow Up": {
-            "JM": 90,
-            "SD": 212,
-            "IG": 221,
-            "MR": 45,
+            "JM": 140,
+            "SD": 227,
+            "MR": 50,
+            "IG": 244,
             "BP": 0,
             "MD": 0,
             "SPC": 0
           },
           "New Business Outreach": {
-            "JM": 310,
+            "JM": 312,
             "SD": 47,
+            "MR": 66,
             "IG": 0,
-            "MR": 38,
             "BP": 0,
             "MD": 0,
             "SPC": 0
           },
           "Other": {
             "JM": 3,
-            "SD": 9,
+            "SD": 10,
+            "MR": 57,
             "IG": 0,
-            "MR": 46,
             "BP": 2,
             "MD": 1,
             "SPC": 0
@@ -2376,26 +2728,26 @@
           "Tradeshow Follow Up": {
             "JM": 0,
             "SD": 0,
-            "IG": 0,
             "MR": 35,
+            "IG": 0,
             "BP": 0,
             "MD": 0,
             "SPC": 0
           },
           "Order Placed": {
-            "JM": 9,
+            "JM": 10,
             "SD": 3,
+            "MR": 15,
             "IG": 0,
-            "MR": 13,
-            "BP": 0,
+            "BP": 1,
             "MD": 0,
             "SPC": 0
           },
           "Proof": {
             "JM": 0,
             "SD": 0,
+            "MR": 24,
             "IG": 0,
-            "MR": 21,
             "BP": 0,
             "MD": 0,
             "SPC": 0
@@ -2403,33 +2755,33 @@
           "Graphic Design": {
             "JM": 0,
             "SD": 2,
+            "MR": 5,
             "IG": 0,
-            "MR": 2,
-            "BP": 11,
+            "BP": 12,
             "MD": 0,
             "SPC": 1
           },
           "Customer Question": {
             "JM": 1,
             "SD": 0,
+            "MR": 13,
             "IG": 0,
-            "MR": 11,
             "BP": 0,
             "MD": 0,
             "SPC": 0
           }
         },
         "colTotals": {
-          "JM": 413,
-          "SD": 273,
-          "IG": 221,
-          "MR": 211,
-          "BP": 13,
+          "JM": 466,
+          "SD": 289,
+          "MR": 265,
+          "IG": 244,
+          "BP": 15,
           "MD": 1,
           "SPC": 1
         },
-        "grandTotal": 1133,
-        "maxCell": 310
+        "grandTotal": 1281,
+        "maxCell": 312
       },
       "lastMonth": {
         "rowOrder": [
@@ -2561,606 +2913,6 @@
   },
   "dailyRaw": {
     "calls": [
-      {
-        "date": "2026-05-27",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1940.0,
-        "durationInCall": 1675.0,
-        "count": 20
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 357.0,
-        "durationInCall": 276.0,
-        "count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 2504.0,
-        "durationInCall": 2418.0,
-        "count": 11
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 59.0,
-        "durationInCall": 30.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Ian Gindhart",
-        "direction": "inbound",
-        "durationTotal": 3350.0,
-        "durationInCall": 3253.0,
-        "count": 10
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Bikus Rodriguez",
-        "direction": "outbound",
-        "durationTotal": 1218.0,
-        "durationInCall": 1062.0,
-        "count": 12
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Bikus Rodriguez",
-        "direction": "inbound",
-        "durationTotal": 5003.0,
-        "durationInCall": 4867.0,
-        "count": 17
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 163.0,
-        "durationInCall": 104.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 1171.0,
-        "durationInCall": 1128.0,
-        "count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 23.0,
-        "durationInCall": 12.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 158.0,
-        "durationInCall": 149.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 123.0,
-        "durationInCall": 0.0,
-        "count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "outbound",
-        "durationTotal": 50.0,
-        "durationInCall": 37.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Bikus Rodriguez",
-        "direction": "outbound",
-        "durationTotal": 4216.0,
-        "durationInCall": 3681.0,
-        "count": 41
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 593.0,
-        "durationInCall": 528.0,
-        "count": 8
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 854.0,
-        "durationInCall": 738.0,
-        "count": 9
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Luke Bosick",
-        "direction": "outbound",
-        "durationTotal": 94.0,
-        "durationInCall": 75.0,
-        "count": 2
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 1607.0,
-        "durationInCall": 1536.0,
-        "count": 9
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 3725.0,
-        "durationInCall": 3603.0,
-        "count": 17
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Bikus Rodriguez",
-        "direction": "inbound",
-        "durationTotal": 2983.0,
-        "durationInCall": 2894.0,
-        "count": 12
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1301.0,
-        "durationInCall": 1059.0,
-        "count": 27
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Bailey Pixton",
-        "direction": "outbound",
-        "durationTotal": 810.0,
-        "durationInCall": 788.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 585.0,
-        "durationInCall": 576.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Ian Gindhart",
-        "direction": "inbound",
-        "durationTotal": 1310.0,
-        "durationInCall": 1261.0,
-        "count": 5
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 692.0,
-        "durationInCall": 664.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 9.0,
-        "durationInCall": 4.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 93.0,
-        "durationInCall": 0.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 4030.0,
-        "durationInCall": 3987.0,
-        "count": 10
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 2276.0,
-        "durationInCall": 1896.0,
-        "count": 31
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Angelique Cervera",
-        "direction": "outbound",
-        "durationTotal": 843.0,
-        "durationInCall": 787.0,
-        "count": 4
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Bikus Rodriguez",
-        "direction": "inbound",
-        "durationTotal": 4113.0,
-        "durationInCall": 4009.0,
-        "count": 11
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 2038.0,
-        "durationInCall": 1933.0,
-        "count": 10
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 2536.0,
-        "durationInCall": 2094.0,
-        "count": 30
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 2688.0,
-        "durationInCall": 2398.0,
-        "count": 23
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 2552.0,
-        "durationInCall": 2427.0,
-        "count": 12
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Bikus Rodriguez",
-        "direction": "outbound",
-        "durationTotal": 1523.0,
-        "durationInCall": 1380.0,
-        "count": 17
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Angelique Cervera",
-        "direction": "inbound",
-        "durationTotal": 73.0,
-        "durationInCall": 64.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 168.0,
-        "durationInCall": 0.0,
-        "count": 8
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 130.0,
-        "durationInCall": 121.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Bailey Pixton",
-        "direction": "inbound",
-        "durationTotal": 600.0,
-        "durationInCall": 586.0,
-        "count": 2
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Bailey Pixton",
-        "direction": "outbound",
-        "durationTotal": 226.0,
-        "durationInCall": 216.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Ian Gindhart",
-        "direction": "inbound",
-        "durationTotal": 335.0,
-        "durationInCall": 317.0,
-        "count": 2
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "outbound",
-        "durationTotal": 638.0,
-        "durationInCall": 610.0,
-        "count": 3
-      },
-      {
-        "date": "2026-05-29",
-        "employee": "Luke Bosick",
-        "direction": "outbound",
-        "durationTotal": 181.0,
-        "durationInCall": 173.0,
-        "count": 1
-      },
-      {
-        "date": "2026-05-30",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 16.0,
-        "durationInCall": 0.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 263.0,
-        "durationInCall": 0.0,
-        "count": 4
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Bikus Rodriguez",
-        "direction": "inbound",
-        "durationTotal": 1777.0,
-        "durationInCall": 1694.0,
-        "count": 10
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 1152.0,
-        "durationInCall": 1047.0,
-        "count": 8
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 1274.0,
-        "durationInCall": 1216.0,
-        "count": 9
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 2047.0,
-        "durationInCall": 1993.0,
-        "count": 6
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 206.0,
-        "durationInCall": 173.0,
-        "count": 2
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1401.0,
-        "durationInCall": 1126.0,
-        "count": 27
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Bailey Pixton",
-        "direction": "inbound",
-        "durationTotal": 383.0,
-        "durationInCall": 378.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 117.0,
-        "durationInCall": 98.0,
-        "count": 2
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Bikus Rodriguez",
-        "direction": "outbound",
-        "durationTotal": 241.0,
-        "durationInCall": 106.0,
-        "count": 5
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 459.0,
-        "durationInCall": 430.0,
-        "count": 3
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "outbound",
-        "durationTotal": 70.0,
-        "durationInCall": 49.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 1706.0,
-        "durationInCall": 1685.0,
-        "count": 4
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Bailey Pixton",
-        "direction": "outbound",
-        "durationTotal": 1639.0,
-        "durationInCall": 1623.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "employee": "Angelique Cervera",
-        "direction": "outbound",
-        "durationTotal": 93.0,
-        "durationInCall": 90.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Bikus Rodriguez",
-        "direction": "inbound",
-        "durationTotal": 3828.0,
-        "durationInCall": 3682.0,
-        "count": 14
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Bikus Rodriguez",
-        "direction": "outbound",
-        "durationTotal": 1346.0,
-        "durationInCall": 1253.0,
-        "count": 6
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 79.0,
-        "durationInCall": 0.0,
-        "count": 6
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 1368.0,
-        "durationInCall": 1170.0,
-        "count": 18
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 2740.0,
-        "durationInCall": 2166.0,
-        "count": 34
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 996.0,
-        "durationInCall": 750.0,
-        "count": 17
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 471.0,
-        "durationInCall": 460.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 1738.0,
-        "durationInCall": 1673.0,
-        "count": 10
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Bailey Pixton",
-        "direction": "outbound",
-        "durationTotal": 493.0,
-        "durationInCall": 436.0,
-        "count": 3
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 1933.0,
-        "durationInCall": 1867.0,
-        "count": 7
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Luke Bosick",
-        "direction": "outbound",
-        "durationTotal": 58.0,
-        "durationInCall": 38.0,
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Bailey Pixton",
-        "direction": "inbound",
-        "durationTotal": 1575.0,
-        "durationInCall": 1561.0,
-        "count": 3
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Luke Bosick",
-        "direction": "inbound",
-        "durationTotal": 2016.0,
-        "durationInCall": 1978.0,
-        "count": 4
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 2353.0,
-        "durationInCall": 2328.0,
-        "count": 3
-      },
-      {
-        "date": "2026-06-02",
-        "employee": "Ian Gindhart",
-        "direction": "inbound",
-        "durationTotal": 379.0,
-        "durationInCall": 363.0,
-        "count": 1
-      },
       {
         "date": "2026-06-03",
         "employee": "[No associated user]",
@@ -15978,195 +15730,195 @@
         "count": 1
       },
       {
-        "date": "2026-11-22",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 118.0,
-        "durationInCall": 0.0,
-        "count": 2
-      },
-      {
-        "date": "2026-11-21",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 100.0,
-        "durationInCall": 0.0,
-        "count": 6
-      },
-      {
-        "date": "2026-11-20",
+        "date": "2026-11-16",
         "employee": "Mark Ruiz",
         "direction": "outbound",
-        "durationTotal": 1437.0,
-        "durationInCall": 1064.0,
-        "count": 33
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 2410.0,
-        "durationInCall": 2292.0,
-        "count": 15
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 2340.0,
-        "durationInCall": 2257.0,
-        "count": 12
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 137.0,
-        "durationInCall": 130.0,
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Angelique Cervera",
-        "direction": "outbound",
-        "durationTotal": 629.0,
-        "durationInCall": 569.0,
-        "count": 4
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1657.0,
-        "durationInCall": 1455.0,
-        "count": 16
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 218.0,
-        "durationInCall": 204.0,
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Ian Gindhart",
-        "direction": "inbound",
-        "durationTotal": 590.0,
-        "durationInCall": 572.0,
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 1132.0,
-        "durationInCall": 742.0,
-        "count": 23
-      },
-      {
-        "date": "2026-11-20",
-        "employee": "Ryan Smith",
-        "direction": "outbound",
-        "durationTotal": 21.0,
-        "durationInCall": 17.0,
+        "durationTotal": 51.0,
+        "durationInCall": 48.0,
         "count": 1
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
         "employee": "Sean Detschermitsch",
         "direction": "inbound",
-        "durationTotal": 2124.0,
-        "durationInCall": 2068.0,
+        "durationTotal": 791.0,
+        "durationInCall": 745.0,
         "count": 7
       },
       {
-        "date": "2026-11-19",
-        "employee": "Ian Gindhart",
+        "date": "2026-11-16",
+        "employee": "Luke Bosick",
         "direction": "inbound",
-        "durationTotal": 715.0,
-        "durationInCall": 634.0,
-        "count": 8
-      },
-      {
-        "date": "2026-11-19",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 607.0,
-        "durationInCall": 559.0,
-        "count": 7
-      },
-      {
-        "date": "2026-11-19",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 1519.0,
-        "durationInCall": 1467.0,
-        "count": 7
-      },
-      {
-        "date": "2026-11-19",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 199.0,
-        "durationInCall": 84.0,
-        "count": 5
-      },
-      {
-        "date": "2026-11-19",
-        "employee": "Ryan Smith",
-        "direction": "outbound",
-        "durationTotal": 93.0,
-        "durationInCall": 71.0,
+        "durationTotal": 148.0,
+        "durationInCall": 141.0,
         "count": 1
       },
       {
-        "date": "2026-11-19",
-        "employee": "Ian Gindhart",
-        "direction": "outbound",
-        "durationTotal": 835.0,
-        "durationInCall": 595.0,
-        "count": 11
-      },
-      {
-        "date": "2026-11-19",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 87.0,
-        "durationInCall": 0.0,
-        "count": 4
-      },
-      {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
         "employee": "Maralisa Dictor",
         "direction": "inbound",
-        "durationTotal": 468.0,
-        "durationInCall": 462.0,
+        "durationTotal": 307.0,
+        "durationInCall": 300.0,
         "count": 1
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
         "employee": "Sean Detschermitsch",
         "direction": "outbound",
-        "durationTotal": 681.0,
-        "durationInCall": 651.0,
+        "durationTotal": 970.0,
+        "durationInCall": 597.0,
+        "count": 31
+      },
+      {
+        "date": "2026-11-16",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 309.0,
+        "durationInCall": 285.0,
         "count": 3
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
         "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1713.0,
-        "durationInCall": 1146.0,
-        "count": 34
+        "direction": "inbound",
+        "durationTotal": 2501.0,
+        "durationInCall": 2402.0,
+        "count": 14
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 1241.0,
+        "durationInCall": 753.0,
+        "count": 30
+      },
+      {
+        "date": "2026-11-16",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 48.0,
+        "durationInCall": 0.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-16",
         "employee": "Bailey Pixton",
         "direction": "outbound",
-        "durationTotal": 329.0,
-        "durationInCall": 319.0,
+        "durationTotal": 555.0,
+        "durationInCall": 524.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-16",
+        "employee": "Maralisa Dictor",
+        "direction": "outbound",
+        "durationTotal": 869.0,
+        "durationInCall": 868.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-16",
+        "employee": "Ian Gindhart",
+        "direction": "inbound",
+        "durationTotal": 111.0,
+        "durationInCall": 97.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 90.0,
+        "durationInCall": 0.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 1741.0,
+        "durationInCall": 1705.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Sean Detschermitsch",
+        "direction": "inbound",
+        "durationTotal": 3595.0,
+        "durationInCall": 3523.0,
+        "count": 10
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 1855.0,
+        "durationInCall": 1440.0,
+        "count": 32
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Steven Peralta Cornejo",
+        "direction": "inbound",
+        "durationTotal": 115.0,
+        "durationInCall": 107.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 516.0,
+        "durationInCall": 486.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 862.0,
+        "durationInCall": 818.0,
+        "count": 7
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Ian Gindhart",
+        "direction": "inbound",
+        "durationTotal": 1927.0,
+        "durationInCall": 1882.0,
+        "count": 5
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Ian Gindhart",
+        "direction": "outbound",
+        "durationTotal": 926.0,
+        "durationInCall": 652.0,
+        "count": 21
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Sean Detschermitsch",
+        "direction": "outbound",
+        "durationTotal": 193.0,
+        "durationInCall": 140.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Maralisa Dictor",
+        "direction": "outbound",
+        "durationTotal": 139.0,
+        "durationInCall": 135.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "employee": "Luke Bosick",
+        "direction": "outbound",
+        "durationTotal": 2210.0,
+        "durationInCall": 2204.0,
         "count": 1
       },
       {
@@ -16274,733 +16026,543 @@
         "count": 24
       },
       {
-        "date": "2026-11-17",
-        "employee": "[No associated user]",
-        "direction": "inbound",
-        "durationTotal": 90.0,
-        "durationInCall": 0.0,
-        "count": 3
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 1741.0,
-        "durationInCall": 1705.0,
-        "count": 4
-      },
-      {
-        "date": "2026-11-17",
+        "date": "2026-11-19",
         "employee": "Sean Detschermitsch",
         "direction": "inbound",
-        "durationTotal": 3595.0,
-        "durationInCall": 3523.0,
-        "count": 10
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1855.0,
-        "durationInCall": 1440.0,
-        "count": 32
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Steven Peralta Cornejo",
-        "direction": "inbound",
-        "durationTotal": 115.0,
-        "durationInCall": 107.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 516.0,
-        "durationInCall": 486.0,
-        "count": 4
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 862.0,
-        "durationInCall": 818.0,
+        "durationTotal": 2124.0,
+        "durationInCall": 2068.0,
         "count": 7
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-19",
         "employee": "Ian Gindhart",
         "direction": "inbound",
-        "durationTotal": 1927.0,
-        "durationInCall": 1882.0,
+        "durationTotal": 715.0,
+        "durationInCall": 634.0,
+        "count": 8
+      },
+      {
+        "date": "2026-11-19",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 607.0,
+        "durationInCall": 559.0,
+        "count": 7
+      },
+      {
+        "date": "2026-11-19",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 1519.0,
+        "durationInCall": 1467.0,
+        "count": 7
+      },
+      {
+        "date": "2026-11-19",
+        "employee": "Mark Ruiz",
+        "direction": "outbound",
+        "durationTotal": 199.0,
+        "durationInCall": 84.0,
         "count": 5
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-19",
+        "employee": "Ryan Smith",
+        "direction": "outbound",
+        "durationTotal": 93.0,
+        "durationInCall": 71.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
         "employee": "Ian Gindhart",
         "direction": "outbound",
-        "durationTotal": 926.0,
-        "durationInCall": 652.0,
-        "count": 21
+        "durationTotal": 835.0,
+        "durationInCall": 595.0,
+        "count": 11
       },
       {
-        "date": "2026-11-17",
-        "employee": "Sean Detschermitsch",
-        "direction": "outbound",
-        "durationTotal": 193.0,
-        "durationInCall": 140.0,
-        "count": 3
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Maralisa Dictor",
-        "direction": "outbound",
-        "durationTotal": 139.0,
-        "durationInCall": 135.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-17",
-        "employee": "Luke Bosick",
-        "direction": "outbound",
-        "durationTotal": 2210.0,
-        "durationInCall": 2204.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Mark Ruiz",
-        "direction": "outbound",
-        "durationTotal": 51.0,
-        "durationInCall": 48.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Sean Detschermitsch",
-        "direction": "inbound",
-        "durationTotal": 791.0,
-        "durationInCall": 745.0,
-        "count": 7
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Luke Bosick",
-        "direction": "inbound",
-        "durationTotal": 148.0,
-        "durationInCall": 141.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Maralisa Dictor",
-        "direction": "inbound",
-        "durationTotal": 307.0,
-        "durationInCall": 300.0,
-        "count": 1
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Sean Detschermitsch",
-        "direction": "outbound",
-        "durationTotal": 970.0,
-        "durationInCall": 597.0,
-        "count": 31
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Mark Ruiz",
-        "direction": "inbound",
-        "durationTotal": 309.0,
-        "durationInCall": 285.0,
-        "count": 3
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Julian Meisner",
-        "direction": "inbound",
-        "durationTotal": 2501.0,
-        "durationInCall": 2402.0,
-        "count": 14
-      },
-      {
-        "date": "2026-11-16",
-        "employee": "Julian Meisner",
-        "direction": "outbound",
-        "durationTotal": 1241.0,
-        "durationInCall": 753.0,
-        "count": 30
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-11-19",
         "employee": "[No associated user]",
         "direction": "inbound",
-        "durationTotal": 48.0,
+        "durationTotal": 87.0,
         "durationInCall": 0.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-19",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 468.0,
+        "durationInCall": 462.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "employee": "Sean Detschermitsch",
+        "direction": "outbound",
+        "durationTotal": 681.0,
+        "durationInCall": 651.0,
         "count": 3
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-19",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 1713.0,
+        "durationInCall": 1146.0,
+        "count": 34
+      },
+      {
+        "date": "2026-11-19",
         "employee": "Bailey Pixton",
         "direction": "outbound",
-        "durationTotal": 555.0,
-        "durationInCall": 524.0,
+        "durationTotal": 329.0,
+        "durationInCall": 319.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Mark Ruiz",
+        "direction": "outbound",
+        "durationTotal": 1437.0,
+        "durationInCall": 1064.0,
+        "count": 33
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 2410.0,
+        "durationInCall": 2292.0,
+        "count": 15
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 2340.0,
+        "durationInCall": 2257.0,
+        "count": 12
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Maralisa Dictor",
+        "direction": "outbound",
+        "durationTotal": 137.0,
+        "durationInCall": 130.0,
         "count": 2
       },
       {
-        "date": "2026-11-16",
-        "employee": "Maralisa Dictor",
+        "date": "2026-11-20",
+        "employee": "Angelique Cervera",
         "direction": "outbound",
-        "durationTotal": 869.0,
-        "durationInCall": 868.0,
+        "durationTotal": 629.0,
+        "durationInCall": 569.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 1657.0,
+        "durationInCall": 1455.0,
+        "count": 16
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 218.0,
+        "durationInCall": 204.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Ian Gindhart",
+        "direction": "inbound",
+        "durationTotal": 590.0,
+        "durationInCall": 572.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Ian Gindhart",
+        "direction": "outbound",
+        "durationTotal": 1132.0,
+        "durationInCall": 742.0,
+        "count": 23
+      },
+      {
+        "date": "2026-11-20",
+        "employee": "Ryan Smith",
+        "direction": "outbound",
+        "durationTotal": 21.0,
+        "durationInCall": 17.0,
         "count": 1
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-21",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 100.0,
+        "durationInCall": 0.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-22",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 118.0,
+        "durationInCall": 0.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Sean Detschermitsch",
+        "direction": "outbound",
+        "durationTotal": 610.0,
+        "durationInCall": 314.0,
+        "count": 22
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 539.0,
+        "durationInCall": 487.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 2100.0,
+        "durationInCall": 1959.0,
+        "count": 17
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Sean Detschermitsch",
+        "direction": "inbound",
+        "durationTotal": 1017.0,
+        "durationInCall": 934.0,
+        "count": 8
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 983.0,
+        "durationInCall": 953.0,
+        "count": 5
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 1121.0,
+        "durationInCall": 686.0,
+        "count": 34
+      },
+      {
+        "date": "2026-11-23",
         "employee": "Ian Gindhart",
         "direction": "inbound",
-        "durationTotal": 111.0,
-        "durationInCall": 97.0,
+        "durationTotal": 677.0,
+        "durationInCall": 654.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Mark Ruiz",
+        "direction": "outbound",
+        "durationTotal": 61.0,
+        "durationInCall": 53.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Ian Gindhart",
+        "direction": "outbound",
+        "durationTotal": 114.0,
+        "durationInCall": 76.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Maralisa Dictor",
+        "direction": "outbound",
+        "durationTotal": 187.0,
+        "durationInCall": 179.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "Steven Peralta Cornejo",
+        "direction": "inbound",
+        "durationTotal": 185.0,
+        "durationInCall": 179.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 64.0,
+        "durationInCall": 0.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 347.0,
+        "durationInCall": 323.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 38.0,
+        "durationInCall": 0.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 2069.0,
+        "durationInCall": 1955.0,
+        "count": 14
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Mark Ruiz",
+        "direction": "outbound",
+        "durationTotal": 383.0,
+        "durationInCall": 375.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Luke Bosick",
+        "direction": "inbound",
+        "durationTotal": 1106.0,
+        "durationInCall": 1067.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Bailey Pixton",
+        "direction": "inbound",
+        "durationTotal": 516.0,
+        "durationInCall": 495.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Maralisa Dictor",
+        "direction": "outbound",
+        "durationTotal": 458.0,
+        "durationInCall": 417.0,
+        "count": 3
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 1088.0,
+        "durationInCall": 1049.0,
+        "count": 5
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Ryan Smith",
+        "direction": "outbound",
+        "durationTotal": 858.0,
+        "durationInCall": 850.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Bailey Pixton",
+        "direction": "outbound",
+        "durationTotal": 542.0,
+        "durationInCall": 529.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Sean Detschermitsch",
+        "direction": "inbound",
+        "durationTotal": 1485.0,
+        "durationInCall": 1417.0,
+        "count": 7
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Ian Gindhart",
+        "direction": "outbound",
+        "durationTotal": 1268.0,
+        "durationInCall": 854.0,
+        "count": 22
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 871.0,
+        "durationInCall": 745.0,
+        "count": 16
+      },
+      {
+        "date": "2026-11-24",
+        "employee": "Ian Gindhart",
+        "direction": "inbound",
+        "durationTotal": 644.0,
+        "durationInCall": 617.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Maralisa Dictor",
+        "direction": "inbound",
+        "durationTotal": 387.0,
+        "durationInCall": 381.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Julian Meisner",
+        "direction": "outbound",
+        "durationTotal": 654.0,
+        "durationInCall": 561.0,
+        "count": 8
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Steven Peralta Cornejo",
+        "direction": "inbound",
+        "durationTotal": 2485.0,
+        "durationInCall": 2446.0,
+        "count": 5
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 2226.0,
+        "durationInCall": 2170.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Julian Meisner",
+        "direction": "inbound",
+        "durationTotal": 873.0,
+        "durationInCall": 829.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Sean Detschermitsch",
+        "direction": "inbound",
+        "durationTotal": 1471.0,
+        "durationInCall": 1430.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Luke Bosick",
+        "direction": "inbound",
+        "durationTotal": 78.0,
+        "durationInCall": 67.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 133.0,
+        "durationInCall": 0.0,
+        "count": 4
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Sean Detschermitsch",
+        "direction": "outbound",
+        "durationTotal": 136.0,
+        "durationInCall": 75.0,
+        "count": 5
+      },
+      {
+        "date": "2026-11-25",
+        "employee": "Mark Ruiz",
+        "direction": "outbound",
+        "durationTotal": 1297.0,
+        "durationInCall": 743.0,
+        "count": 35
+      },
+      {
+        "date": "2026-11-26",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 14.0,
+        "durationInCall": 0.0,
+        "count": 1
+      },
+      {
+        "date": "2026-11-27",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 331.0,
+        "durationInCall": 0.0,
+        "count": 8
+      },
+      {
+        "date": "2026-11-27",
+        "employee": "Sean Detschermitsch",
+        "direction": "inbound",
+        "durationTotal": 1670.0,
+        "durationInCall": 1604.0,
+        "count": 10
+      },
+      {
+        "date": "2026-11-27",
+        "employee": "Mark Ruiz",
+        "direction": "inbound",
+        "durationTotal": 1576.0,
+        "durationInCall": 1483.0,
+        "count": 8
+      },
+      {
+        "date": "2026-11-27",
+        "employee": "Sean Detschermitsch",
+        "direction": "outbound",
+        "durationTotal": 207.0,
+        "durationInCall": 174.0,
+        "count": 2
+      },
+      {
+        "date": "2026-11-28",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 94.0,
+        "durationInCall": 0.0,
+        "count": 6
+      },
+      {
+        "date": "2026-11-29",
+        "employee": "[No associated user]",
+        "direction": "inbound",
+        "durationTotal": 11.0,
+        "durationInCall": 0.0,
         "count": 1
       }
     ],
     "tags": [
-      {
-        "date": "2026-05-27",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 19
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "JM",
-        "count": 12
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "MD",
-        "count": 2
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "IG",
-        "count": 9
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "BR",
-        "count": 24
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Order Placed",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Other",
-        "initial": "IG",
-        "count": 1
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Other",
-        "initial": "BR",
-        "count": 3
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 3
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 3
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "SPC",
-        "count": 2
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "-",
-        "initial": "",
-        "count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "tag": "Biz Dev Follow Up",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Biz Dev Follow Up",
-        "initial": "BR",
-        "count": 41
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 8
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 6
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "LB",
-        "count": 2
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 6
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "JM",
-        "count": 18
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Proof",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "BR",
-        "count": 10
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "MR",
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Tradeshow Follow Up",
-        "initial": "MR",
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 26
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "BP",
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Graphic Design",
-        "initial": "BP",
-        "count": 2
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "SPC",
-        "count": 1
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "IG",
-        "count": 5
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "MD",
-        "count": 6
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "-",
-        "initial": "",
-        "count": 3
-      },
-      {
-        "date": "2026-05-28",
-        "tag": "Other",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "MD",
-        "count": 10
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 30
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "AC",
-        "count": 5
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "BR",
-        "count": 26
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "JM",
-        "count": 10
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 7
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 23
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 9
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Other",
-        "initial": "BR",
-        "count": 2
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Tradeshow Follow Up",
-        "initial": "MR",
-        "count": 24
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "IG",
-        "count": 3
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "",
-        "count": 8
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "SPC",
-        "count": 4
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "Graphic Design",
-        "initial": "BP",
-        "count": 3
-      },
-      {
-        "date": "2026-05-29",
-        "tag": "-",
-        "initial": "LB",
-        "count": 1
-      },
-      {
-        "date": "2026-05-30",
-        "tag": "-",
-        "initial": "",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "",
-        "count": 4
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Other",
-        "initial": "BR",
-        "count": 7
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 8
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 8
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Proof",
-        "initial": "BR",
-        "count": 2
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "MD",
-        "count": 7
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Customer Question",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 26
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Other",
-        "initial": "MD",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Graphic Design",
-        "initial": "BP",
-        "count": 2
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Biz Dev Follow Up",
-        "initial": "BR",
-        "count": 5
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "JM",
-        "count": 4
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "SPC",
-        "count": 3
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Graphic Design",
-        "initial": "SPC",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "Other",
-        "initial": "SPC",
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "tag": "-",
-        "initial": "AC",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Other",
-        "initial": "BR",
-        "count": 11
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Biz Dev Follow Up",
-        "initial": "BR",
-        "count": 6
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "",
-        "count": 6
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 18
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 33
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Tradeshow Follow Up",
-        "initial": "MR",
-        "count": 9
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 7
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "SPC",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "JM",
-        "count": 11
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "BP",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Other",
-        "initial": "MD",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "LB",
-        "count": 4
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Graphic Design",
-        "initial": "BP",
-        "count": 5
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Order Placed",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "MD",
-        "count": 6
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 3
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Graphic Design",
-        "initial": "LB",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "Proof",
-        "initial": "BR",
-        "count": 1
-      },
-      {
-        "date": "2026-06-02",
-        "tag": "-",
-        "initial": "IG",
-        "count": 1
-      },
       {
         "date": "2026-06-03",
         "tag": "-",
@@ -27946,208 +27508,178 @@
         "count": 1
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-11-16",
+        "tag": "Biz Dev Follow Up",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "Other",
+        "initial": "SD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-16",
         "tag": "-",
-        "initial": "",
+        "initial": "LB",
+        "count": 1
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "-",
+        "initial": "MD",
         "count": 2
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-11-16",
         "tag": "-",
-        "initial": "",
-        "count": 6
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Biz Dev Follow Up",
-        "initial": "MR",
-        "count": 21
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Other",
-        "initial": "MR",
+        "initial": "SD",
         "count": 9
       },
       {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "JM",
-        "count": 13
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "MD",
-        "count": 4
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "AC",
-        "count": 4
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Order Placed",
-        "initial": "JM",
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Biz Dev Follow Up",
-        "initial": "JM",
-        "count": 13
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "IG",
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Proof",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-11-20",
+        "date": "2026-11-16",
         "tag": "New Business Outreach",
-        "initial": "MR",
-        "count": 12
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 23
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Customer Question",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "Order Placed",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-11-20",
-        "tag": "-",
-        "initial": "RS",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
         "initial": "SD",
-        "count": 7
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "IG",
-        "count": 8
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "JM",
-        "count": 12
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "Other",
-        "initial": "MR",
-        "count": 4
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "New Business Outreach",
-        "initial": "MR",
         "count": 5
       },
       {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "RS",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "Biz Dev Follow Up",
-        "initial": "IG",
-        "count": 11
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "",
-        "count": 4
-      },
-      {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
         "tag": "Biz Dev Follow Up",
         "initial": "SD",
+        "count": 23
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 3
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "-",
+        "initial": "JM",
+        "count": 17
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "New Business Outreach",
+        "initial": "JM",
+        "count": 20
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "Biz Dev Follow Up",
+        "initial": "JM",
+        "count": 5
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "-",
+        "initial": "",
+        "count": 3
+      },
+      {
+        "date": "2026-11-16",
+        "tag": "Graphic Design",
+        "initial": "BP",
         "count": 2
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-16",
+        "tag": "Order Placed",
+        "initial": "JM",
+        "count": 2
+      },
+      {
+        "date": "2026-11-16",
         "tag": "-",
-        "initial": "MD",
+        "initial": "IG",
         "count": 1
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "",
+        "count": 3
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "Order Placed",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "SD",
+        "count": 9
+      },
+      {
+        "date": "2026-11-17",
         "tag": "Biz Dev Follow Up",
         "initial": "JM",
-        "count": 15
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "Other",
-        "initial": "SD",
         "count": 1
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "SPC",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "MD",
+        "count": 5
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "JM",
+        "count": 11
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "IG",
+        "count": 5
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "Biz Dev Follow Up",
+        "initial": "IG",
+        "count": 21
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "tag": "-",
+        "initial": "LB",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
         "tag": "New Business Outreach",
         "initial": "JM",
-        "count": 14
+        "count": 27
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-11-17",
+        "tag": "Biz Dev Follow Up",
+        "initial": "SD",
+        "count": 4
+      },
+      {
+        "date": "2026-11-17",
         "tag": "Proof",
         "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "Customer Question",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "MR",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "tag": "-",
-        "initial": "BP",
-        "count": 1
+        "count": 2
       },
       {
         "date": "2026-11-18",
@@ -28270,177 +27802,549 @@
         "count": 1
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-19",
         "tag": "-",
-        "initial": "",
-        "count": 3
+        "initial": "SD",
+        "count": 7
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "IG",
+        "count": 8
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "JM",
+        "count": 12
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 4
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "New Business Outreach",
+        "initial": "MR",
+        "count": 5
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "RS",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Biz Dev Follow Up",
+        "initial": "IG",
+        "count": 11
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "",
+        "count": 4
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Biz Dev Follow Up",
+        "initial": "SD",
+        "count": 2
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "MD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Biz Dev Follow Up",
+        "initial": "JM",
+        "count": 15
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Other",
+        "initial": "SD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "New Business Outreach",
+        "initial": "JM",
+        "count": 14
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Proof",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "Customer Question",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "tag": "-",
+        "initial": "BP",
+        "count": 1
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Biz Dev Follow Up",
+        "initial": "MR",
+        "count": 21
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 9
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "-",
+        "initial": "JM",
+        "count": 13
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "-",
+        "initial": "MD",
+        "count": 4
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "-",
+        "initial": "AC",
+        "count": 4
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Order Placed",
+        "initial": "JM",
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Biz Dev Follow Up",
+        "initial": "JM",
+        "count": 13
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "-",
+        "initial": "IG",
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Proof",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "New Business Outreach",
+        "initial": "MR",
+        "count": 12
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Biz Dev Follow Up",
+        "initial": "IG",
+        "count": 23
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "-",
+        "initial": "MR",
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "tag": "Customer Question",
+        "initial": "MR",
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
         "tag": "Order Placed",
         "initial": "MR",
         "count": 1
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-20",
         "tag": "-",
+        "initial": "RS",
+        "count": 1
+      },
+      {
+        "date": "2026-11-21",
+        "tag": "-",
+        "initial": "",
+        "count": 6
+      },
+      {
+        "date": "2026-11-22",
+        "tag": "-",
+        "initial": "",
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "-",
+        "initial": "SD",
+        "count": 20
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 4
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Biz Dev Follow Up",
         "initial": "SD",
         "count": 9
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-23",
+        "tag": "-",
+        "initial": "JM",
+        "count": 19
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "-",
+        "initial": "MD",
+        "count": 6
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "-",
+        "initial": "IG",
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
         "tag": "Biz Dev Follow Up",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Order Placed",
         "initial": "JM",
         "count": 1
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-23",
+        "tag": "Biz Dev Follow Up",
+        "initial": "IG",
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Other",
+        "initial": "SD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Biz Dev Follow Up",
+        "initial": "JM",
+        "count": 31
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Graphic Design",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "tag": "Customer Question",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
         "tag": "-",
         "initial": "SPC",
         "count": 1
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-23",
         "tag": "-",
-        "initial": "MD",
-        "count": 5
+        "initial": "",
+        "count": 4
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "MR",
+        "count": 2
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "Graphic Design",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
         "tag": "-",
         "initial": "JM",
-        "count": 11
+        "count": 15
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-24",
+        "tag": "Biz Dev Follow Up",
+        "initial": "MR",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
         "tag": "-",
-        "initial": "IG",
+        "initial": "LB",
+        "count": 3
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "Order Placed",
+        "initial": "BP",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "MD",
+        "count": 8
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "Graphic Design",
+        "initial": "BP",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "RS",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "BP",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "SD",
         "count": 5
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-24",
+        "tag": "-",
+        "initial": "IG",
+        "count": 3
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "Biz Dev Follow Up",
+        "initial": "JM",
+        "count": 14
+      },
+      {
+        "date": "2026-11-24",
         "tag": "Biz Dev Follow Up",
         "initial": "IG",
         "count": 21
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-24",
+        "tag": "Biz Dev Follow Up",
+        "initial": "SD",
+        "count": 2
+      },
+      {
+        "date": "2026-11-24",
+        "tag": "New Business Outreach",
+        "initial": "JM",
+        "count": 1
+      },
+      {
+        "date": "2026-11-25",
         "tag": "-",
+        "initial": "MD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-25",
+        "tag": "-",
+        "initial": "JM",
+        "count": 8
+      },
+      {
+        "date": "2026-11-25",
+        "tag": "-",
+        "initial": "SPC",
+        "count": 5
+      },
+      {
+        "date": "2026-11-25",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 3
+      },
+      {
+        "date": "2026-11-25",
+        "tag": "Order Placed",
         "initial": "MR",
         "count": 1
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-25",
+        "tag": "-",
+        "initial": "SD",
+        "count": 8
+      },
+      {
+        "date": "2026-11-25",
         "tag": "-",
         "initial": "LB",
         "count": 1
       },
       {
-        "date": "2026-11-17",
-        "tag": "New Business Outreach",
-        "initial": "JM",
-        "count": 27
-      },
-      {
-        "date": "2026-11-17",
-        "tag": "Biz Dev Follow Up",
-        "initial": "SD",
+        "date": "2026-11-25",
+        "tag": "-",
+        "initial": "",
         "count": 4
       },
       {
-        "date": "2026-11-17",
-        "tag": "Proof",
-        "initial": "MR",
-        "count": 2
-      },
-      {
-        "date": "2026-11-16",
-        "tag": "Biz Dev Follow Up",
+        "date": "2026-11-25",
+        "tag": "Customer Question",
         "initial": "MR",
         "count": 1
       },
       {
-        "date": "2026-11-16",
-        "tag": "Other",
-        "initial": "SD",
+        "date": "2026-11-25",
+        "tag": "Graphic Design",
+        "initial": "MR",
         "count": 1
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-25",
         "tag": "-",
-        "initial": "LB",
-        "count": 1
+        "initial": "MR",
+        "count": 4
       },
       {
-        "date": "2026-11-16",
-        "tag": "-",
-        "initial": "MD",
-        "count": 2
-      },
-      {
-        "date": "2026-11-16",
-        "tag": "-",
-        "initial": "SD",
-        "count": 9
-      },
-      {
-        "date": "2026-11-16",
-        "tag": "New Business Outreach",
-        "initial": "SD",
-        "count": 5
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-11-25",
         "tag": "Biz Dev Follow Up",
         "initial": "SD",
-        "count": 23
+        "count": 3
       },
       {
-        "date": "2026-11-16",
-        "tag": "Other",
+        "date": "2026-11-25",
+        "tag": "Biz Dev Follow Up",
         "initial": "MR",
         "count": 3
       },
       {
-        "date": "2026-11-16",
-        "tag": "-",
-        "initial": "JM",
-        "count": 17
-      },
-      {
-        "date": "2026-11-16",
+        "date": "2026-11-25",
         "tag": "New Business Outreach",
-        "initial": "JM",
-        "count": 20
+        "initial": "MR",
+        "count": 28
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-25",
         "tag": "Biz Dev Follow Up",
         "initial": "JM",
         "count": 5
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-25",
+        "tag": "New Business Outreach",
+        "initial": "JM",
+        "count": 1
+      },
+      {
+        "date": "2026-11-26",
         "tag": "-",
         "initial": "",
+        "count": 1
+      },
+      {
+        "date": "2026-11-27",
+        "tag": "-",
+        "initial": "",
+        "count": 8
+      },
+      {
+        "date": "2026-11-27",
+        "tag": "-",
+        "initial": "SD",
+        "count": 11
+      },
+      {
+        "date": "2026-11-27",
+        "tag": "Proof",
+        "initial": "MR",
         "count": 3
       },
       {
-        "date": "2026-11-16",
-        "tag": "Graphic Design",
-        "initial": "BP",
-        "count": 2
+        "date": "2026-11-27",
+        "tag": "Other",
+        "initial": "MR",
+        "count": 4
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-27",
         "tag": "Order Placed",
-        "initial": "JM",
-        "count": 2
+        "initial": "MR",
+        "count": 1
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-27",
+        "tag": "Biz Dev Follow Up",
+        "initial": "SD",
+        "count": 1
+      },
+      {
+        "date": "2026-11-28",
         "tag": "-",
-        "initial": "IG",
+        "initial": "",
+        "count": 6
+      },
+      {
+        "date": "2026-11-29",
+        "tag": "-",
+        "initial": "",
         "count": 1
       }
     ]

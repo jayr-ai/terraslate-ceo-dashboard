@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T16:54:42.884457Z",
+  "generatedAt": "2026-12-01T03:25:08.283326Z",
   "anchors": {
     "sales": "2026-11-29",
     "marketing": "2026-11-30",
     "staffSales": "2026-11-29",
     "graphicDesign": "2026-11-27",
     "graphicsHours": "2026-10-02",
-    "terraSlateTracker": "2026-12-08"
+    "terraSlateTracker": "2026-12-09"
   },
   "salesAcrossChannels": {
     "windows": {
@@ -827,7 +827,7 @@
             "label": "ROAS [FB/GA]",
             "value": "0.90",
             "trend": {
-              "changePct": 20.2,
+              "changePct": 19.8,
               "direction": "up"
             }
           },
@@ -836,7 +836,7 @@
             "label": "Ad Spend",
             "value": "$1.71K",
             "trend": {
-              "changePct": 7.1,
+              "changePct": 7.5,
               "direction": "up"
             }
           },
@@ -845,7 +845,7 @@
             "label": "CPA Combined",
             "value": "$244",
             "trend": {
-              "changePct": 7.1,
+              "changePct": 7.5,
               "direction": "up"
             }
           },
@@ -909,9 +909,9 @@
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "2.52",
+            "value": "2.54",
             "trend": {
-              "changePct": -26.1,
+              "changePct": -29.3,
               "direction": "down"
             }
           },
@@ -920,25 +920,25 @@
             "label": "Ad Spend",
             "value": "$19.34K",
             "trend": {
-              "changePct": -1.0,
+              "changePct": -0.9,
               "direction": "down"
             }
           },
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$132",
+            "value": "$129",
             "trend": {
-              "changePct": 36.5,
+              "changePct": 35.1,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$48.71K",
+            "value": "$49.22K",
             "trend": {
-              "changePct": -26.8,
+              "changePct": -30.0,
               "direction": "down"
             }
           }
@@ -951,16 +951,16 @@
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "3.73",
+            "value": "3.79",
             "trend": {
-              "changePct": -13.3,
+              "changePct": -11.9,
               "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$77.90K",
+            "value": "$77.91K",
             "trend": {
               "changePct": 8.5,
               "direction": "up"
@@ -969,18 +969,18 @@
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$93",
+            "value": "$92",
             "trend": {
-              "changePct": 17.9,
+              "changePct": 17.1,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$290.68K",
+            "value": "$295.10K",
             "trend": {
-              "changePct": -5.9,
+              "changePct": -4.5,
               "direction": "down"
             }
           }
@@ -993,16 +993,16 @@
           {
             "id": "roas",
             "label": "ROAS [FB/GA]",
-            "value": "3.76",
+            "value": "3.82",
             "trend": {
-              "changePct": -7.6,
+              "changePct": -6.2,
               "direction": "down"
             }
           },
           {
             "id": "ad-spend",
             "label": "Ad Spend",
-            "value": "$76.25K",
+            "value": "$76.26K",
             "trend": {
               "changePct": 11.1,
               "direction": "up"
@@ -1011,18 +1011,18 @@
           {
             "id": "cpa-combined",
             "label": "CPA Combined",
-            "value": "$92",
+            "value": "$91",
             "trend": {
-              "changePct": 10.7,
+              "changePct": 9.9,
               "direction": "up"
             }
           },
           {
             "id": "purchase-value",
             "label": "Purchase Value",
-            "value": "$286.89K",
+            "value": "$291.31K",
             "trend": {
-              "changePct": 2.6,
+              "changePct": 4.2,
               "direction": "up"
             }
           }
@@ -3656,8 +3656,8 @@
       {
         "date": "2026-11-06",
         "spend": 2417.56,
-        "purchaseValue": 21137.36,
-        "conversions": 48.5
+        "purchaseValue": 21246.51,
+        "conversions": 49.5
       },
       {
         "date": "2026-11-07",
@@ -3716,8 +3716,8 @@
       {
         "date": "2026-11-16",
         "spend": 3455.04,
-        "purchaseValue": 17798.79,
-        "conversions": 51.3
+        "purchaseValue": 21405.55,
+        "conversions": 52.3
       },
       {
         "date": "2026-11-17",
@@ -3728,8 +3728,8 @@
       {
         "date": "2026-11-18",
         "spend": 3423.77,
-        "purchaseValue": 8656.62,
-        "conversions": 27.5
+        "purchaseValue": 8850.18,
+        "conversions": 28.5
       },
       {
         "date": "2026-11-19",
@@ -3763,7 +3763,7 @@
       },
       {
         "date": "2026-11-24",
-        "spend": 3419.12,
+        "spend": 3419.08,
         "purchaseValue": 12644.67,
         "conversions": 33.4
       },
@@ -3776,8 +3776,8 @@
       {
         "date": "2026-11-26",
         "spend": 2615.86,
-        "purchaseValue": 1072.55,
-        "conversions": 9.0
+        "purchaseValue": 1581.7,
+        "conversions": 12.0
       },
       {
         "date": "2026-11-27",
@@ -3793,7 +3793,7 @@
       },
       {
         "date": "2026-11-29",
-        "spend": 1705.0,
+        "spend": 1710.86,
         "purchaseValue": 1538.53,
         "conversions": 7.0
       }
@@ -22551,23 +22551,23 @@
     "allTime": [
       {
         "assignee": "RFM",
-        "allTime": 172,
-        "allTimePct": 32.0
+        "allTime": 191,
+        "allTimePct": 33.0
       },
       {
         "assignee": "RM",
-        "allTime": 143,
-        "allTimePct": 27.0
+        "allTime": 153,
+        "allTimePct": 26.0
       },
       {
         "assignee": "RQ",
-        "allTime": 115,
-        "allTimePct": 22.0
+        "allTime": 123,
+        "allTimePct": 21.0
       },
       {
         "assignee": "LF",
-        "allTime": 103,
-        "allTimePct": 19.0
+        "allTime": 116,
+        "allTimePct": 20.0
       },
       {
         "assignee": "SN",
@@ -22578,9 +22578,9 @@
     "todayYesterday": [
       {
         "assignee": "RQ",
-        "t": 12,
-        "tPct": 55.0,
-        "y": 8,
+        "t": 22,
+        "tPct": 32.0,
+        "y": 7,
         "yPct": 100.0
       },
       {
@@ -22592,22 +22592,22 @@
       },
       {
         "assignee": "RM",
-        "t": 7,
-        "tPct": 32.0,
+        "t": 17,
+        "tPct": 25.0,
         "y": 0,
         "yPct": 0.0
       },
       {
         "assignee": "RFM",
-        "t": 3,
-        "tPct": 14.0,
+        "t": 19,
+        "tPct": 28.0,
         "y": 0,
         "yPct": 0.0
       },
       {
         "assignee": "LF",
-        "t": 0,
-        "tPct": 0.0,
+        "t": 11,
+        "tPct": 16.0,
         "y": 0,
         "yPct": 0.0
       }
@@ -22621,31 +22621,31 @@
       "rows": [
         {
           "person": "DG",
-          "value": 112930.32
+          "value": 117907.57
         },
         {
           "person": "RM",
-          "value": 71093.23
+          "value": 72267.64
         },
         {
           "person": "RFM",
-          "value": 50312.45
+          "value": 55424.78
         },
         {
           "person": "LF",
-          "value": 41859.9
-        },
-        {
-          "person": "JS",
-          "value": 38499.78
-        },
-        {
-          "person": "RQ",
-          "value": 37458.94
+          "value": 47550.71
         },
         {
           "person": "MQ",
-          "value": 36495.73
+          "value": 43416.61
+        },
+        {
+          "person": "JS",
+          "value": 40359.79
+        },
+        {
+          "person": "RQ",
+          "value": 39758.76
         },
         {
           "person": "CA",
@@ -22661,15 +22661,15 @@
         },
         {
           "person": "x",
-          "value": 10670.57
+          "value": 12255.14
         },
         {
           "person": "T",
-          "value": 2459.0
+          "value": 3633.0
         },
         {
           "person": "READY",
-          "value": 381.46
+          "value": 2937.79
         }
       ]
     },
@@ -22680,55 +22680,55 @@
       "rows": [
         {
           "person": "WW",
-          "value": 117079.3
+          "value": 126855.28
         },
         {
           "person": "DM",
-          "value": 59807.93
-        },
-        {
-          "person": "LG",
-          "value": 54001.66
+          "value": 68176.86
         },
         {
           "person": "PS",
-          "value": 53318.87
+          "value": 56478.81
         },
         {
-          "person": "AJH",
-          "value": 44040.21
+          "person": "LG",
+          "value": 55960.6
         },
         {
           "person": "CA",
-          "value": 42180.6
+          "value": 47160.61
+        },
+        {
+          "person": "AJH",
+          "value": 44415.77
         },
         {
           "person": "$75,559",
-          "value": 7887.0
+          "value": 29181.0
+        },
+        {
+          "person": "96",
+          "value": 6653.0
         },
         {
           "person": "JMS",
           "value": 4796.17
         },
         {
-          "person": "In Progress",
-          "value": 4759.57
-        },
-        {
-          "person": "96",
-          "value": 4257.0
-        },
-        {
           "person": "F",
-          "value": 2459.0
+          "value": 3633.0
+        },
+        {
+          "person": "In Progress",
+          "value": 3115.03
         },
         {
           "person": "DG",
-          "value": 207.39
+          "value": 227.39
         },
         {
           "person": "JS",
-          "value": 204.13
+          "value": 224.13
         }
       ]
     },
@@ -22739,19 +22739,19 @@
       "rows": [
         {
           "person": "RK",
-          "value": 117687.68
+          "value": 132341.96
         },
         {
           "person": "RP",
-          "value": 77972.97
+          "value": 78277.92
+        },
+        {
+          "person": "MM",
+          "value": 49309.83
         },
         {
           "person": "JB",
           "value": 47677.79
-        },
-        {
-          "person": "MM",
-          "value": 39892.4
         },
         {
           "person": "In Progress",
@@ -22759,7 +22759,7 @@
         },
         {
           "person": "DO",
-          "value": 14813.07
+          "value": 16042.38
         },
         {
           "person": "X",
@@ -22767,11 +22767,15 @@
         },
         {
           "person": "CK",
-          "value": 9610.82
+          "value": 10158.76
         },
         {
           "person": "SPS",
           "value": 8777.87
+        },
+        {
+          "person": "4/28/25",
+          "value": 6653.0
         },
         {
           "person": "VC",
@@ -22782,16 +22786,12 @@
           "value": 4796.17
         },
         {
-          "person": "4/28/25",
-          "value": 4257.0
-        },
-        {
           "person": "LG",
-          "value": 4022.36
+          "value": 4454.89
         },
         {
           "person": "AO",
-          "value": 2238.43
+          "value": 2709.18
         },
         {
           "person": "(blank)",
@@ -22811,11 +22811,11 @@
         },
         {
           "person": "DG",
-          "value": 207.39
+          "value": 227.39
         },
         {
           "person": "JS",
-          "value": 204.13
+          "value": 224.13
         },
         {
           "person": "LXG",
@@ -22830,19 +22830,19 @@
       "rows": [
         {
           "person": "VC",
-          "value": 148753.5
+          "value": 158658.43
+        },
+        {
+          "person": "DO",
+          "value": 56511.08
+        },
+        {
+          "person": "CK",
+          "value": 52993.34
         },
         {
           "person": "JB",
           "value": 51107.12
-        },
-        {
-          "person": "DO",
-          "value": 48926.23
-        },
-        {
-          "person": "CK",
-          "value": 47568.5
         },
         {
           "person": "In Progress",
@@ -22850,11 +22850,15 @@
         },
         {
           "person": "Not Coated",
-          "value": 19383.56
+          "value": 19513.13
         },
         {
           "person": "RP",
           "value": 15383.54
+        },
+        {
+          "person": "RK",
+          "value": 3997.12
         },
         {
           "person": "AO",
@@ -22873,20 +22877,16 @@
           "value": 715.2
         },
         {
-          "person": "RK",
-          "value": 669.3
-        },
-        {
           "person": "AH",
           "value": 297.83
         },
         {
           "person": "DG",
-          "value": 207.39
+          "value": 227.39
         },
         {
           "person": "JS",
-          "value": 204.13
+          "value": 224.13
         }
       ]
     },
@@ -22897,47 +22897,51 @@
       "rows": [
         {
           "person": "AH",
-          "value": 207242.11
+          "value": 222474.71
         },
         {
           "person": "VC",
-          "value": 66613.59
+          "value": 72704.34
         },
         {
           "person": "In Progress",
-          "value": 38749.29
+          "value": 40352.61
+        },
+        {
+          "person": "19",
+          "value": 29181.0
         },
         {
           "person": "AO",
-          "value": 16434.02
+          "value": 18104.74
         },
         {
           "person": "CK",
-          "value": 10227.3
+          "value": 10790.13
         },
         {
           "person": "VM",
           "value": 9935.4
         },
         {
-          "person": "3",
-          "value": 7887.0
+          "person": "22",
+          "value": 6653.0
+        },
+        {
+          "person": "116",
+          "value": 5691.0
         },
         {
           "person": "DO",
           "value": 4442.27
         },
         {
-          "person": "12",
-          "value": 4257.0
-        },
-        {
           "person": "No Cuts",
           "value": 3824.53
         },
         {
-          "person": "172",
-          "value": 2459.0
+          "person": "191",
+          "value": 3633.0
         },
         {
           "person": "JMS",
@@ -22957,11 +22961,11 @@
         },
         {
           "person": "DG",
-          "value": 207.39
+          "value": 227.39
         },
         {
           "person": "JS",
-          "value": 204.13
+          "value": 224.13
         },
         {
           "person": "(blank)",
@@ -22976,7 +22980,11 @@
       "rows": [
         {
           "person": "DJ",
-          "value": 316937.15
+          "value": 347939.3
+        },
+        {
+          "person": "F",
+          "value": 29181.0
         },
         {
           "person": "VM",
@@ -22987,28 +22995,24 @@
           "value": 17777.2
         },
         {
-          "person": "F",
-          "value": 7887.0
-        },
-        {
           "person": "TH",
-          "value": 4257.0
+          "value": 6653.0
         },
         {
-          "person": "R2Ship",
-          "value": 4218.83
+          "person": "M",
+          "value": 5691.0
+        },
+        {
+          "person": "T",
+          "value": 3633.0
         },
         {
           "person": "LXG",
           "value": 2836.24
         },
         {
-          "person": "T",
-          "value": 2459.0
-        },
-        {
-          "person": "REPRNT",
-          "value": 1673.21
+          "person": "R2Ship",
+          "value": 1644.6
         },
         {
           "person": "In Progress",
