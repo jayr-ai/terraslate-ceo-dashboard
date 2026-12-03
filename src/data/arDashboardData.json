@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T03:25:39.557914Z",
-  "anchor": "2026-12-01",
+  "generatedAt": "2026-12-03T06:33:18.030070Z",
+  "anchor": "2026-12-03",
   "latestDataDate": "2026-11-25",
   "buckets": {
     "last30": {
       "label": "Last 30 Days Rec.",
       "unpaidLabel": "Unpaid",
-      "total": 199211.98,
-      "count": 41,
+      "total": 193834.55,
+      "count": 39,
       "trend": {
-        "changePct": 429.4,
+        "changePct": 330.9,
         "direction": "up"
       },
       "countTrend": {
-        "changePct": 95.2,
+        "changePct": 62.5,
         "direction": "up"
       },
       "rows": [
@@ -211,7 +211,23 @@
           "date": "Nov 3, 2026",
           "order": "#13130150",
           "total": 1135.04
-        },
+        }
+      ]
+    },
+    "d31to60": {
+      "label": "31-60 Days Rec.",
+      "unpaidLabel": "Unpaid",
+      "total": 42399.03,
+      "count": 20,
+      "trend": {
+        "changePct": 930.0,
+        "direction": "up"
+      },
+      "countTrend": {
+        "changePct": -13.0,
+        "direction": "down"
+      },
+      "rows": [
         {
           "date": "Nov 2, 2026",
           "order": "#13129937",
@@ -221,23 +237,7 @@
           "date": "Nov 2, 2026",
           "order": "#13130027",
           "total": 618.63
-        }
-      ]
-    },
-    "d31to60": {
-      "label": "31-60 Days Rec.",
-      "unpaidLabel": "Unpaid",
-      "total": 37628.64,
-      "count": 21,
-      "trend": {
-        "changePct": 972.3,
-        "direction": "up"
-      },
-      "countTrend": {
-        "changePct": 5.0,
-        "direction": "up"
-      },
-      "rows": [
+        },
         {
           "date": "Oct 30, 2026",
           "order": "#13129850",
@@ -327,7 +327,23 @@
           "date": "Oct 5, 2026",
           "order": "#13127484",
           "total": 55.15
-        },
+        }
+      ]
+    },
+    "d61to90": {
+      "label": "61-90 Days Rec.",
+      "unpaidLabel": "Unpaid",
+      "total": 4116.22,
+      "count": 23,
+      "trend": {
+        "changePct": 1660.9,
+        "direction": "up"
+      },
+      "countTrend": {
+        "changePct": 2200.0,
+        "direction": "up"
+      },
+      "rows": [
         {
           "date": "Oct 2, 2026",
           "order": "#13127272",
@@ -342,23 +358,7 @@
           "date": "Oct 2, 2026",
           "order": "#13127289",
           "total": 142.64
-        }
-      ]
-    },
-    "d61to90": {
-      "label": "61-90 Days Rec.",
-      "unpaidLabel": "Unpaid",
-      "total": 3509.18,
-      "count": 20,
-      "trend": {
-        "changePct": 1401.3,
-        "direction": "up"
-      },
-      "countTrend": {
-        "changePct": 1900.0,
-        "direction": "up"
-      },
-      "rows": [
+        },
         {
           "date": "Sep 30, 2026",
           "order": "#13127128",
@@ -504,11 +504,11 @@
     "total": 240583.55,
     "count": 83,
     "trend": {
-      "changePct": 481.5,
+      "changePct": 387.7,
       "direction": "up"
     },
     "countTrend": {
-      "changePct": 97.6,
+      "changePct": 72.9,
       "direction": "up"
     }
   },
@@ -516,17 +516,17 @@
     {
       "key": "last30",
       "label": "Last 30 Days",
-      "pct": 82.8
+      "pct": 80.6
     },
     {
       "key": "d31to60",
       "label": "31-60 Days",
-      "pct": 15.6
+      "pct": 17.6
     },
     {
       "key": "d61to90",
       "label": "61-90 Days",
-      "pct": 1.5
+      "pct": 1.7
     },
     {
       "key": "d90plus",
@@ -535,14 +535,14 @@
     }
   ],
   "dso": {
-    "value": 7.3,
+    "value": 7.9,
     "trend": {
-      "changePct": 421.4,
+      "changePct": 426.7,
       "direction": "up"
     },
     "salesWindowLabel": "(all sales)"
   },
-  "narrative": "AR grew 481.5% vs. the prior 30 days, driven mainly by a 1401.3% jump in 61-90 Days receivables \u2014 prioritize collection on the 20 unpaid orders in that bucket before they roll into the next aging tier.",
+  "narrative": "AR grew 387.7% vs. the prior 30 days, driven mainly by a 1660.9% jump in 61-90 Days receivables \u2014 prioritize collection on the 23 unpaid orders in that bucket before they roll into the next aging tier.",
   "topCustomers": {
     "rows": [
       {
