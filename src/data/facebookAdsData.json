@@ -1,372 +1,372 @@
 {
-  "generatedAt": "2026-12-03T15:06:15.806461Z",
-  "anchor": "2026-12-02",
+  "generatedAt": "2026-12-07T12:20:58.805017Z",
+  "anchor": "2026-12-06",
   "summary": {
     "windows": {
       "today": {
         "spend": {
-          "value": 1387.31,
+          "value": 993.99,
           "trend": {
-            "changePct": -29.8,
+            "changePct": -23.5,
             "direction": "down"
           }
         },
         "purchaseValue": {
-          "value": 5879.2,
+          "value": 289.52,
           "trend": {
-            "changePct": 0.8,
-            "direction": "up"
+            "changePct": -90.5,
+            "direction": "down"
           }
         },
         "roas": {
-          "value": 4.24,
+          "value": 0.29,
           "trend": {
-            "changePct": 43.7,
-            "direction": "up"
+            "changePct": -87.6,
+            "direction": "down"
           }
         },
         "costPerPurchase": {
-          "value": 86.71,
+          "value": 331.33,
           "trend": {
-            "changePct": 5.3,
+            "changePct": 282.4,
             "direction": "up"
           }
         },
         "cpm": {
-          "value": 28.45,
+          "value": 34.24,
           "trend": {
-            "changePct": -14.5,
-            "direction": "down"
+            "changePct": 12.4,
+            "direction": "up"
           }
         },
         "impressions": {
-          "value": 48755,
+          "value": 29027,
           "trend": {
-            "changePct": -17.9,
+            "changePct": -32.0,
             "direction": "down"
           }
         },
         "reach": {
-          "value": 31473,
+          "value": 21558,
           "trend": {
-            "changePct": -9.1,
+            "changePct": -19.9,
             "direction": "down"
           }
         },
         "linkClicks": {
-          "value": 265,
+          "value": 241,
           "trend": {
-            "changePct": -27.4,
+            "changePct": -28.5,
             "direction": "down"
           }
         },
         "costPerLinkClick": {
-          "value": 5.24,
+          "value": 4.12,
           "trend": {
-            "changePct": -3.3,
+            "changePct": 6.7,
+            "direction": "up"
+          }
+        },
+        "purchases": {
+          "value": 3,
+          "trend": {
+            "changePct": -80.0,
+            "direction": "down"
+          }
+        },
+        "narrative": "Spent $993.99 for $289.52 in purchase value this period (0.29x ROAS), spend down 23.5% vs. the prior period. ROAS fell 87.6% vs. the prior period \u2014 the same spend is returning less."
+      },
+      "yesterday": {
+        "spend": {
+          "value": 1299.76,
+          "trend": {
+            "changePct": -23.4,
+            "direction": "down"
+          }
+        },
+        "purchaseValue": {
+          "value": 3037.71,
+          "trend": {
+            "changePct": -21.3,
+            "direction": "down"
+          }
+        },
+        "roas": {
+          "value": 2.34,
+          "trend": {
+            "changePct": 2.6,
+            "direction": "up"
+          }
+        },
+        "costPerPurchase": {
+          "value": 86.65,
+          "trend": {
+            "changePct": -33.6,
+            "direction": "down"
+          }
+        },
+        "cpm": {
+          "value": 30.45,
+          "trend": {
+            "changePct": 16.4,
+            "direction": "up"
+          }
+        },
+        "impressions": {
+          "value": 42681,
+          "trend": {
+            "changePct": -34.2,
+            "direction": "down"
+          }
+        },
+        "reach": {
+          "value": 26902,
+          "trend": {
+            "changePct": -33.8,
+            "direction": "down"
+          }
+        },
+        "linkClicks": {
+          "value": 337,
+          "trend": {
+            "changePct": -20.9,
+            "direction": "down"
+          }
+        },
+        "costPerLinkClick": {
+          "value": 3.86,
+          "trend": {
+            "changePct": -3.0,
             "direction": "down"
           }
         },
         "purchases": {
-          "value": 16,
+          "value": 15,
           "trend": {
-            "changePct": -33.3,
-            "direction": "down"
+            "changePct": 15.4,
+            "direction": "up"
           }
         },
-        "narrative": "Spent $1,387.31 for $5,879.20 in purchase value this period (4.24x ROAS), spend down 29.8% vs. the prior period. ROAS improved 43.7% vs. the prior period \u2014 efficiency is trending the right way."
+        "narrative": "Spent $1,299.76 for $3,037.71 in purchase value this period (2.34x ROAS), spend down 23.4% vs. the prior period. ROAS improved 2.6% vs. the prior period \u2014 efficiency is trending the right way."
       },
-      "yesterday": {
+      "last7": {
         "spend": {
-          "value": 1977.04,
-          "trend": {
-            "changePct": -0.9,
-            "direction": "down"
-          }
-        },
-        "purchaseValue": {
-          "value": 5834.16,
-          "trend": {
-            "changePct": -42.8,
-            "direction": "down"
-          }
-        },
-        "roas": {
-          "value": 2.95,
-          "trend": {
-            "changePct": -42.3,
-            "direction": "down"
-          }
-        },
-        "costPerPurchase": {
-          "value": 82.38,
-          "trend": {
-            "changePct": -38.1,
-            "direction": "down"
-          }
-        },
-        "cpm": {
-          "value": 33.29,
-          "trend": {
-            "changePct": -14.3,
-            "direction": "down"
-          }
-        },
-        "impressions": {
-          "value": 59380,
-          "trend": {
-            "changePct": 15.6,
-            "direction": "up"
-          }
-        },
-        "reach": {
-          "value": 34626,
-          "trend": {
-            "changePct": 14.3,
-            "direction": "up"
-          }
-        },
-        "linkClicks": {
-          "value": 365,
-          "trend": {
-            "changePct": 11.3,
-            "direction": "up"
-          }
-        },
-        "costPerLinkClick": {
-          "value": 5.42,
+          "value": 11859.96,
           "trend": {
             "changePct": -10.9,
             "direction": "down"
           }
         },
-        "purchases": {
-          "value": 24,
-          "trend": {
-            "changePct": 60.0,
-            "direction": "up"
-          }
-        },
-        "narrative": "Spent $1,977.04 for $5,834.16 in purchase value this period (2.95x ROAS), spend down 0.9% vs. the prior period. ROAS fell 42.3% vs. the prior period \u2014 the same spend is returning less."
-      },
-      "last7": {
-        "spend": {
-          "value": 13309.12,
-          "trend": {
-            "changePct": 3.4,
-            "direction": "up"
-          }
-        },
         "purchaseValue": {
-          "value": 27825.55,
+          "value": 36658.39,
           "trend": {
-            "changePct": -23.0,
-            "direction": "down"
-          }
-        },
-        "roas": {
-          "value": 2.09,
-          "trend": {
-            "changePct": -25.6,
-            "direction": "down"
-          }
-        },
-        "costPerPurchase": {
-          "value": 149.54,
-          "trend": {
-            "changePct": 18.5,
-            "direction": "up"
-          }
-        },
-        "cpm": {
-          "value": 31.13,
-          "trend": {
-            "changePct": 19.8,
-            "direction": "up"
-          }
-        },
-        "impressions": {
-          "value": 427511,
-          "trend": {
-            "changePct": -13.7,
-            "direction": "down"
-          }
-        },
-        "reach": {
-          "value": 255374,
-          "trend": {
-            "changePct": -16.5,
-            "direction": "down"
-          }
-        },
-        "linkClicks": {
-          "value": 2992,
-          "trend": {
-            "changePct": -7.3,
-            "direction": "down"
-          }
-        },
-        "costPerLinkClick": {
-          "value": 4.45,
-          "trend": {
-            "changePct": 11.5,
-            "direction": "up"
-          }
-        },
-        "purchases": {
-          "value": 89,
-          "trend": {
-            "changePct": -12.7,
-            "direction": "down"
-          }
-        },
-        "narrative": "Spent $13,309.12 for $27,825.55 in purchase value this period (2.09x ROAS), spend up 3.4% vs. the prior period. ROAS fell 25.6% vs. the prior period \u2014 the same spend is returning less."
-      },
-      "last30": {
-        "spend": {
-          "value": 51533.29,
-          "trend": {
-            "changePct": 27.0,
-            "direction": "up"
-          }
-        },
-        "purchaseValue": {
-          "value": 159359.87,
-          "trend": {
-            "changePct": 30.2,
+            "changePct": 31.7,
             "direction": "up"
           }
         },
         "roas": {
           "value": 3.09,
           "trend": {
-            "changePct": 2.3,
+            "changePct": 47.8,
             "direction": "up"
           }
         },
         "costPerPurchase": {
-          "value": 114.52,
+          "value": 102.24,
           "trend": {
-            "changePct": 8.4,
-            "direction": "up"
+            "changePct": -31.6,
+            "direction": "down"
           }
         },
         "cpm": {
-          "value": 25.54,
+          "value": 30.4,
           "trend": {
-            "changePct": 32.1,
-            "direction": "up"
+            "changePct": -2.3,
+            "direction": "down"
           }
         },
         "impressions": {
-          "value": 2017898,
+          "value": 390080,
           "trend": {
-            "changePct": -3.8,
+            "changePct": -8.8,
             "direction": "down"
           }
         },
         "reach": {
-          "value": 1240172,
+          "value": 239548,
           "trend": {
-            "changePct": -1.1,
+            "changePct": -6.2,
             "direction": "down"
           }
         },
         "linkClicks": {
-          "value": 13138,
+          "value": 2595,
           "trend": {
-            "changePct": -17.9,
+            "changePct": -13.3,
             "direction": "down"
           }
         },
         "costPerLinkClick": {
-          "value": 3.92,
+          "value": 4.57,
           "trend": {
-            "changePct": 54.9,
+            "changePct": 2.7,
             "direction": "up"
           }
         },
         "purchases": {
-          "value": 450,
+          "value": 116,
           "trend": {
-            "changePct": 17.2,
+            "changePct": 30.3,
             "direction": "up"
           }
         },
-        "narrative": "Spent $51,533.29 for $159,359.87 in purchase value this period (3.09x ROAS), spend up 27.0% vs. the prior period. ROAS improved 2.3% vs. the prior period \u2014 efficiency is trending the right way."
+        "narrative": "Spent $11,859.96 for $36,658.39 in purchase value this period (3.09x ROAS), spend down 10.9% vs. the prior period. ROAS improved 47.8% vs. the prior period \u2014 efficiency is trending the right way."
+      },
+      "last30": {
+        "spend": {
+          "value": 52016.74,
+          "trend": {
+            "changePct": 27.7,
+            "direction": "up"
+          }
+        },
+        "purchaseValue": {
+          "value": 142968.64,
+          "trend": {
+            "changePct": 2.6,
+            "direction": "up"
+          }
+        },
+        "roas": {
+          "value": 2.75,
+          "trend": {
+            "changePct": -19.6,
+            "direction": "down"
+          }
+        },
+        "costPerPurchase": {
+          "value": 122.11,
+          "trend": {
+            "changePct": 24.7,
+            "direction": "up"
+          }
+        },
+        "cpm": {
+          "value": 27.1,
+          "trend": {
+            "changePct": 39.4,
+            "direction": "up"
+          }
+        },
+        "impressions": {
+          "value": 1919186,
+          "trend": {
+            "changePct": -8.4,
+            "direction": "down"
+          }
+        },
+        "reach": {
+          "value": 1185817,
+          "trend": {
+            "changePct": -5.9,
+            "direction": "down"
+          }
+        },
+        "linkClicks": {
+          "value": 12883,
+          "trend": {
+            "changePct": -17.2,
+            "direction": "down"
+          }
+        },
+        "costPerLinkClick": {
+          "value": 4.04,
+          "trend": {
+            "changePct": 54.2,
+            "direction": "up"
+          }
+        },
+        "purchases": {
+          "value": 426,
+          "trend": {
+            "changePct": 2.4,
+            "direction": "up"
+          }
+        },
+        "narrative": "Spent $52,016.74 for $142,968.64 in purchase value this period (2.75x ROAS), spend up 27.7% vs. the prior period. ROAS fell 19.6% vs. the prior period \u2014 the same spend is returning less."
       },
       "thisMonth": {
         "spend": {
-          "value": 3364.35,
+          "value": 9864.42,
           "trend": {
-            "changePct": -7.6,
+            "changePct": -9.2,
             "direction": "down"
           }
         },
         "purchaseValue": {
-          "value": 11713.36,
+          "value": 26454.51,
           "trend": {
-            "changePct": -0.2,
-            "direction": "down"
+            "changePct": 34.7,
+            "direction": "up"
           }
         },
         "roas": {
-          "value": 3.48,
+          "value": 2.68,
           "trend": {
-            "changePct": 7.7,
+            "changePct": 48.1,
             "direction": "up"
           }
         },
         "costPerPurchase": {
-          "value": 84.11,
+          "value": 97.67,
           "trend": {
-            "changePct": -49.2,
+            "changePct": -51.5,
             "direction": "down"
           }
         },
         "cpm": {
-          "value": 31.11,
+          "value": 29.12,
           "trend": {
-            "changePct": -15.9,
+            "changePct": -12.9,
             "direction": "down"
           }
         },
         "impressions": {
-          "value": 108135,
+          "value": 338716,
           "trend": {
-            "changePct": 9.9,
+            "changePct": 4.2,
             "direction": "up"
           }
         },
         "reach": {
-          "value": 66099,
+          "value": 209245,
           "trend": {
-            "changePct": 8.4,
+            "changePct": 6.6,
             "direction": "up"
           }
         },
         "linkClicks": {
-          "value": 630,
+          "value": 2267,
           "trend": {
-            "changePct": -14.4,
+            "changePct": -5.1,
             "direction": "down"
           }
         },
         "costPerLinkClick": {
-          "value": 5.34,
+          "value": 4.35,
           "trend": {
-            "changePct": 7.9,
-            "direction": "up"
+            "changePct": -4.4,
+            "direction": "down"
           }
         },
         "purchases": {
-          "value": 40,
+          "value": 101,
           "trend": {
-            "changePct": 81.8,
+            "changePct": 87.0,
             "direction": "up"
           }
         },
-        "narrative": "Spent $3,364.35 for $11,713.36 in purchase value this period (3.48x ROAS), spend down 7.6% vs. the prior period. ROAS improved 7.7% vs. the prior period \u2014 efficiency is trending the right way."
+        "narrative": "Spent $9,864.42 for $26,454.51 in purchase value this period (2.68x ROAS), spend down 9.2% vs. the prior period. ROAS improved 48.1% vs. the prior period \u2014 efficiency is trending the right way."
       },
       "lastMonth": {
         "spend": {
@@ -448,203 +448,143 @@
       "today": {
         "rows": [
           {
-            "date": "Dec 2, 2026",
-            "impressions": 48755,
-            "cpm": 28.45,
-            "reach": 31473,
-            "linkClicks": 265,
-            "costPerLinkClick": 5.24,
-            "ctr": 0.54,
-            "freq": 1.19,
-            "purchases": 16,
-            "purchaseValue": 5879.2,
-            "amountSpent": 1387.31,
-            "roas": 4.24
+            "date": "Dec 6, 2026",
+            "impressions": 29027,
+            "cpm": 34.24,
+            "reach": 21558,
+            "linkClicks": 241,
+            "costPerLinkClick": 4.12,
+            "ctr": 0.83,
+            "freq": 1.16,
+            "purchases": 3,
+            "purchaseValue": 289.52,
+            "amountSpent": 993.99,
+            "roas": 0.29
           }
         ],
         "grandTotal": {
           "date": "Grand total",
-          "impressions": 48755,
-          "cpm": 28.45,
-          "reach": 31473,
-          "linkClicks": 265,
-          "costPerLinkClick": 5.24,
-          "ctr": 0.54,
-          "freq": 1.19,
-          "purchases": 16,
-          "purchaseValue": 5879.2,
-          "amountSpent": 1387.31,
-          "roas": 4.24
+          "impressions": 29027,
+          "cpm": 34.24,
+          "reach": 21558,
+          "linkClicks": 241,
+          "costPerLinkClick": 4.12,
+          "ctr": 0.83,
+          "freq": 1.16,
+          "purchases": 3,
+          "purchaseValue": 289.52,
+          "amountSpent": 993.99,
+          "roas": 0.29
         }
       },
       "yesterday": {
         "rows": [
           {
-            "date": "Dec 1, 2026",
-            "impressions": 59380,
-            "cpm": 33.29,
-            "reach": 34626,
-            "linkClicks": 365,
-            "costPerLinkClick": 5.42,
-            "ctr": 0.61,
-            "freq": 1.24,
-            "purchases": 24,
-            "purchaseValue": 5834.16,
-            "amountSpent": 1977.04,
-            "roas": 2.95
+            "date": "Dec 5, 2026",
+            "impressions": 42681,
+            "cpm": 30.45,
+            "reach": 26902,
+            "linkClicks": 337,
+            "costPerLinkClick": 3.86,
+            "ctr": 0.79,
+            "freq": 1.18,
+            "purchases": 15,
+            "purchaseValue": 3037.71,
+            "amountSpent": 1299.76,
+            "roas": 2.34
           }
         ],
         "grandTotal": {
           "date": "Grand total",
-          "impressions": 59380,
-          "cpm": 33.29,
-          "reach": 34626,
-          "linkClicks": 365,
-          "costPerLinkClick": 5.42,
-          "ctr": 0.61,
-          "freq": 1.24,
-          "purchases": 24,
-          "purchaseValue": 5834.16,
-          "amountSpent": 1977.04,
-          "roas": 2.95
+          "impressions": 42681,
+          "cpm": 30.45,
+          "reach": 26902,
+          "linkClicks": 337,
+          "costPerLinkClick": 3.86,
+          "ctr": 0.79,
+          "freq": 1.18,
+          "purchases": 15,
+          "purchaseValue": 3037.71,
+          "amountSpent": 1299.76,
+          "roas": 2.34
         }
       },
       "last7": {
         "rows": [
           {
-            "date": "Nov 29, 2026",
-            "impressions": 47026,
-            "cpm": 34.97,
-            "reach": 30700,
-            "linkClicks": 408,
-            "costPerLinkClick": 4.03,
-            "ctr": 0.87,
-            "freq": 1.21,
-            "purchases": 7,
-            "purchaseValue": 1538.53,
-            "amountSpent": 1644.32,
-            "roas": 0.94
+            "date": "Dec 6, 2026",
+            "impressions": 29027,
+            "cpm": 34.24,
+            "reach": 21558,
+            "linkClicks": 241,
+            "costPerLinkClick": 4.12,
+            "ctr": 0.83,
+            "freq": 1.16,
+            "purchases": 3,
+            "purchaseValue": 289.52,
+            "amountSpent": 993.99,
+            "roas": 0.29
           },
           {
-            "date": "Nov 28, 2026",
-            "impressions": 36397,
-            "cpm": 34.97,
-            "reach": 24711,
-            "linkClicks": 252,
-            "costPerLinkClick": 5.05,
-            "ctr": 0.69,
-            "freq": 1.17,
-            "purchases": 5,
-            "purchaseValue": 716.91,
-            "amountSpent": 1272.88,
-            "roas": 0.56
+            "date": "Dec 5, 2026",
+            "impressions": 42681,
+            "cpm": 30.45,
+            "reach": 26902,
+            "linkClicks": 337,
+            "costPerLinkClick": 3.86,
+            "ctr": 0.79,
+            "freq": 1.18,
+            "purchases": 15,
+            "purchaseValue": 3037.71,
+            "amountSpent": 1299.76,
+            "roas": 2.34
           },
           {
-            "date": "Nov 27, 2026",
-            "impressions": 46582,
-            "cpm": 35.88,
-            "reach": 28481,
-            "linkClicks": 358,
-            "costPerLinkClick": 4.67,
-            "ctr": 0.77,
+            "date": "Dec 4, 2026",
+            "impressions": 64825,
+            "cpm": 26.17,
+            "reach": 40619,
+            "linkClicks": 426,
+            "costPerLinkClick": 3.98,
+            "ctr": 0.66,
             "freq": 1.23,
-            "purchases": 10,
-            "purchaseValue": 4156.06,
-            "amountSpent": 1671.26,
-            "roas": 2.49
-          },
-          {
-            "date": "Nov 26, 2026",
-            "impressions": 63679,
-            "cpm": 30.53,
-            "reach": 37016,
-            "linkClicks": 521,
-            "costPerLinkClick": 3.73,
-            "ctr": 0.82,
-            "freq": 1.26,
-            "purchases": 4,
-            "purchaseValue": 499.26,
-            "amountSpent": 1944.37,
-            "roas": 0.26
-          },
-          {
-            "date": "Nov 25, 2026",
-            "impressions": 79933,
-            "cpm": 29.27,
-            "reach": 45075,
-            "linkClicks": 522,
-            "costPerLinkClick": 4.48,
-            "ctr": 0.65,
-            "freq": 1.3,
             "purchases": 13,
-            "purchaseValue": 2528.64,
-            "amountSpent": 2339.53,
-            "roas": 1.08
+            "purchaseValue": 3859.16,
+            "amountSpent": 1696.21,
+            "roas": 2.28
           },
           {
-            "date": "Nov 24, 2026",
-            "impressions": 77281,
-            "cpm": 28.54,
-            "reach": 44085,
-            "linkClicks": 499,
-            "costPerLinkClick": 4.42,
-            "ctr": 0.65,
-            "freq": 1.3,
-            "purchases": 20,
-            "purchaseValue": 8308.28,
-            "amountSpent": 2205.87,
-            "roas": 3.77
+            "date": "Dec 3, 2026",
+            "impressions": 71026,
+            "cpm": 26.24,
+            "reach": 42836,
+            "linkClicks": 438,
+            "costPerLinkClick": 4.25,
+            "ctr": 0.62,
+            "freq": 1.23,
+            "purchases": 25,
+            "purchaseValue": 6986.5,
+            "amountSpent": 1863.62,
+            "roas": 3.75
           },
-          {
-            "date": "Nov 23, 2026",
-            "impressions": 76613,
-            "cpm": 29.12,
-            "reach": 45306,
-            "linkClicks": 432,
-            "costPerLinkClick": 5.16,
-            "ctr": 0.56,
-            "freq": 1.26,
-            "purchases": 30,
-            "purchaseValue": 10077.87,
-            "amountSpent": 2230.89,
-            "roas": 4.52
-          }
-        ],
-        "grandTotal": {
-          "date": "Grand total",
-          "impressions": 427511,
-          "cpm": 31.13,
-          "reach": 255374,
-          "linkClicks": 2992,
-          "costPerLinkClick": 4.45,
-          "ctr": 0.7,
-          "freq": 1.25,
-          "purchases": 89,
-          "purchaseValue": 27825.55,
-          "amountSpent": 13309.12,
-          "roas": 2.09
-        }
-      },
-      "last30": {
-        "rows": [
           {
             "date": "Dec 2, 2026",
-            "impressions": 48755,
-            "cpm": 28.45,
-            "reach": 31473,
-            "linkClicks": 265,
-            "costPerLinkClick": 5.24,
-            "ctr": 0.54,
-            "freq": 1.19,
-            "purchases": 16,
-            "purchaseValue": 5879.2,
-            "amountSpent": 1387.31,
-            "roas": 4.24
+            "impressions": 71771,
+            "cpm": 28.33,
+            "reach": 42704,
+            "linkClicks": 460,
+            "costPerLinkClick": 4.42,
+            "ctr": 0.64,
+            "freq": 1.24,
+            "purchases": 21,
+            "purchaseValue": 6447.46,
+            "amountSpent": 2033.49,
+            "roas": 3.17
           },
           {
             "date": "Dec 1, 2026",
-            "impressions": 59380,
-            "cpm": 33.29,
+            "impressions": 59386,
+            "cpm": 33.3,
             "reach": 34626,
             "linkClicks": 365,
             "costPerLinkClick": 5.42,
@@ -652,7 +592,123 @@
             "freq": 1.24,
             "purchases": 24,
             "purchaseValue": 5834.16,
-            "amountSpent": 1977.04,
+            "amountSpent": 1977.35,
+            "roas": 2.95
+          },
+          {
+            "date": "Nov 30, 2026",
+            "impressions": 51364,
+            "cpm": 38.85,
+            "reach": 30303,
+            "linkClicks": 328,
+            "costPerLinkClick": 6.08,
+            "ctr": 0.64,
+            "freq": 1.22,
+            "purchases": 15,
+            "purchaseValue": 10203.88,
+            "amountSpent": 1995.54,
+            "roas": 5.11
+          }
+        ],
+        "grandTotal": {
+          "date": "Grand total",
+          "impressions": 390080,
+          "cpm": 30.4,
+          "reach": 239548,
+          "linkClicks": 2595,
+          "costPerLinkClick": 4.57,
+          "ctr": 0.67,
+          "freq": 1.21,
+          "purchases": 116,
+          "purchaseValue": 36658.39,
+          "amountSpent": 11859.96,
+          "roas": 3.09
+        }
+      },
+      "last30": {
+        "rows": [
+          {
+            "date": "Dec 6, 2026",
+            "impressions": 29027,
+            "cpm": 34.24,
+            "reach": 21558,
+            "linkClicks": 241,
+            "costPerLinkClick": 4.12,
+            "ctr": 0.83,
+            "freq": 1.16,
+            "purchases": 3,
+            "purchaseValue": 289.52,
+            "amountSpent": 993.99,
+            "roas": 0.29
+          },
+          {
+            "date": "Dec 5, 2026",
+            "impressions": 42681,
+            "cpm": 30.45,
+            "reach": 26902,
+            "linkClicks": 337,
+            "costPerLinkClick": 3.86,
+            "ctr": 0.79,
+            "freq": 1.18,
+            "purchases": 15,
+            "purchaseValue": 3037.71,
+            "amountSpent": 1299.76,
+            "roas": 2.34
+          },
+          {
+            "date": "Dec 4, 2026",
+            "impressions": 64825,
+            "cpm": 26.17,
+            "reach": 40619,
+            "linkClicks": 426,
+            "costPerLinkClick": 3.98,
+            "ctr": 0.66,
+            "freq": 1.23,
+            "purchases": 13,
+            "purchaseValue": 3859.16,
+            "amountSpent": 1696.21,
+            "roas": 2.28
+          },
+          {
+            "date": "Dec 3, 2026",
+            "impressions": 71026,
+            "cpm": 26.24,
+            "reach": 42836,
+            "linkClicks": 438,
+            "costPerLinkClick": 4.25,
+            "ctr": 0.62,
+            "freq": 1.23,
+            "purchases": 25,
+            "purchaseValue": 6986.5,
+            "amountSpent": 1863.62,
+            "roas": 3.75
+          },
+          {
+            "date": "Dec 2, 2026",
+            "impressions": 71771,
+            "cpm": 28.33,
+            "reach": 42704,
+            "linkClicks": 460,
+            "costPerLinkClick": 4.42,
+            "ctr": 0.64,
+            "freq": 1.24,
+            "purchases": 21,
+            "purchaseValue": 6447.46,
+            "amountSpent": 2033.49,
+            "roas": 3.17
+          },
+          {
+            "date": "Dec 1, 2026",
+            "impressions": 59386,
+            "cpm": 33.3,
+            "reach": 34626,
+            "linkClicks": 365,
+            "costPerLinkClick": 5.42,
+            "ctr": 0.61,
+            "freq": 1.24,
+            "purchases": 24,
+            "purchaseValue": 5834.16,
+            "amountSpent": 1977.35,
             "roas": 2.95
           },
           {
@@ -990,99 +1046,99 @@
             "purchaseValue": 5279.44,
             "amountSpent": 1249.93,
             "roas": 4.22
-          },
-          {
-            "date": "Nov 6, 2026",
-            "impressions": 70430,
-            "cpm": 17.76,
-            "reach": 42245,
-            "linkClicks": 429,
-            "costPerLinkClick": 2.92,
-            "ctr": 0.61,
-            "freq": 1.27,
-            "purchases": 17,
-            "purchaseValue": 9665.73,
-            "amountSpent": 1251.07,
-            "roas": 7.73
-          },
-          {
-            "date": "Nov 5, 2026",
-            "impressions": 85092,
-            "cpm": 18.15,
-            "reach": 51843,
-            "linkClicks": 482,
-            "costPerLinkClick": 3.2,
-            "ctr": 0.57,
-            "freq": 1.23,
-            "purchases": 23,
-            "purchaseValue": 11076.43,
-            "amountSpent": 1544.46,
-            "roas": 7.17
-          },
-          {
-            "date": "Nov 4, 2026",
-            "impressions": 97892,
-            "cpm": 17.2,
-            "reach": 59681,
-            "linkClicks": 533,
-            "costPerLinkClick": 3.16,
-            "ctr": 0.54,
-            "freq": 1.25,
-            "purchases": 21,
-            "purchaseValue": 4977.3,
-            "amountSpent": 1683.46,
-            "roas": 2.96
-          },
-          {
-            "date": "Nov 3, 2026",
-            "impressions": 75879,
-            "cpm": 20.26,
-            "reach": 43732,
-            "linkClicks": 448,
-            "costPerLinkClick": 3.43,
-            "ctr": 0.59,
-            "freq": 1.31,
-            "purchases": 24,
-            "purchaseValue": 5412.92,
-            "amountSpent": 1537.63,
-            "roas": 3.52
           }
         ],
         "grandTotal": {
           "date": "Grand total",
-          "impressions": 2017898,
-          "cpm": 25.54,
-          "reach": 1240172,
-          "linkClicks": 13138,
-          "costPerLinkClick": 3.92,
-          "ctr": 0.65,
-          "freq": 1.25,
-          "purchases": 450,
-          "purchaseValue": 159359.87,
-          "amountSpent": 51533.29,
-          "roas": 3.09
+          "impressions": 1919186,
+          "cpm": 27.1,
+          "reach": 1185817,
+          "linkClicks": 12883,
+          "costPerLinkClick": 4.04,
+          "ctr": 0.67,
+          "freq": 1.24,
+          "purchases": 426,
+          "purchaseValue": 142968.64,
+          "amountSpent": 52016.74,
+          "roas": 2.75
         }
       },
       "thisMonth": {
         "rows": [
           {
+            "date": "Dec 6, 2026",
+            "impressions": 29027,
+            "cpm": 34.24,
+            "reach": 21558,
+            "linkClicks": 241,
+            "costPerLinkClick": 4.12,
+            "ctr": 0.83,
+            "freq": 1.16,
+            "purchases": 3,
+            "purchaseValue": 289.52,
+            "amountSpent": 993.99,
+            "roas": 0.29
+          },
+          {
+            "date": "Dec 5, 2026",
+            "impressions": 42681,
+            "cpm": 30.45,
+            "reach": 26902,
+            "linkClicks": 337,
+            "costPerLinkClick": 3.86,
+            "ctr": 0.79,
+            "freq": 1.18,
+            "purchases": 15,
+            "purchaseValue": 3037.71,
+            "amountSpent": 1299.76,
+            "roas": 2.34
+          },
+          {
+            "date": "Dec 4, 2026",
+            "impressions": 64825,
+            "cpm": 26.17,
+            "reach": 40619,
+            "linkClicks": 426,
+            "costPerLinkClick": 3.98,
+            "ctr": 0.66,
+            "freq": 1.23,
+            "purchases": 13,
+            "purchaseValue": 3859.16,
+            "amountSpent": 1696.21,
+            "roas": 2.28
+          },
+          {
+            "date": "Dec 3, 2026",
+            "impressions": 71026,
+            "cpm": 26.24,
+            "reach": 42836,
+            "linkClicks": 438,
+            "costPerLinkClick": 4.25,
+            "ctr": 0.62,
+            "freq": 1.23,
+            "purchases": 25,
+            "purchaseValue": 6986.5,
+            "amountSpent": 1863.62,
+            "roas": 3.75
+          },
+          {
             "date": "Dec 2, 2026",
-            "impressions": 48755,
-            "cpm": 28.45,
-            "reach": 31473,
-            "linkClicks": 265,
-            "costPerLinkClick": 5.24,
-            "ctr": 0.54,
-            "freq": 1.19,
-            "purchases": 16,
-            "purchaseValue": 5879.2,
-            "amountSpent": 1387.31,
-            "roas": 4.24
+            "impressions": 71771,
+            "cpm": 28.33,
+            "reach": 42704,
+            "linkClicks": 460,
+            "costPerLinkClick": 4.42,
+            "ctr": 0.64,
+            "freq": 1.24,
+            "purchases": 21,
+            "purchaseValue": 6447.46,
+            "amountSpent": 2033.49,
+            "roas": 3.17
           },
           {
             "date": "Dec 1, 2026",
-            "impressions": 59380,
-            "cpm": 33.29,
+            "impressions": 59386,
+            "cpm": 33.3,
             "reach": 34626,
             "linkClicks": 365,
             "costPerLinkClick": 5.42,
@@ -1090,23 +1146,23 @@
             "freq": 1.24,
             "purchases": 24,
             "purchaseValue": 5834.16,
-            "amountSpent": 1977.04,
+            "amountSpent": 1977.35,
             "roas": 2.95
           }
         ],
         "grandTotal": {
           "date": "Grand total",
-          "impressions": 108135,
-          "cpm": 31.11,
-          "reach": 66099,
-          "linkClicks": 630,
-          "costPerLinkClick": 5.34,
-          "ctr": 0.58,
+          "impressions": 338716,
+          "cpm": 29.12,
+          "reach": 209245,
+          "linkClicks": 2267,
+          "costPerLinkClick": 4.35,
+          "ctr": 0.67,
           "freq": 1.21,
-          "purchases": 40,
-          "purchaseValue": 11713.36,
-          "amountSpent": 3364.35,
-          "roas": 3.48
+          "purchases": 101,
+          "purchaseValue": 26454.51,
+          "amountSpent": 9864.42,
+          "roas": 2.68
         }
       },
       "lastMonth": {
@@ -1554,73 +1610,73 @@
       "today": {
         "rows": [
           {
-            "name": "Retargeting 4.7.2022",
-            "spend": 485.33,
-            "roas": 2.85,
-            "purchases": 4,
-            "flagged": false
-          },
-          {
-            "name": "Sales - Menu Angle 1 9-14-26 *",
-            "spend": 345.49,
-            "roas": 3.18,
-            "purchases": 5,
-            "flagged": false
-          },
-          {
             "name": "Retargeting 4-5-23",
-            "spend": 267.18,
-            "roas": 3.56,
-            "purchases": 2,
-            "flagged": false
+            "spend": 270.88,
+            "roas": 0.09,
+            "purchases": 1,
+            "flagged": true
           },
           {
-            "name": "Sales - Menu Angle 5 11-2-26 *",
-            "spend": 83.26,
-            "roas": 17.71,
-            "purchases": 2,
-            "flagged": false
-          },
-          {
-            "name": "Sales - Waterproof Paper",
-            "spend": 28.25,
+            "name": "Retargeting 4.7.2022",
+            "spend": 249.16,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
-            "name": "Sales - Business Cards SC Standard 11-23-26",
-            "spend": 18.64,
+            "name": "Sales - Menu Angle 1 9-14-26 *",
+            "spend": 208.27,
+            "roas": 1.27,
+            "purchases": 1,
+            "flagged": false
+          },
+          {
+            "name": "Sales - Menu Angle 5 11-2-26 *",
+            "spend": 66.14,
+            "roas": 0.0,
+            "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Waterproof Paper",
+            "spend": 26.38,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Menu Boards 1-5-26",
-            "spend": 16.93,
-            "roas": 17.36,
-            "purchases": 1,
-            "flagged": false
-          },
-          {
-            "name": "Sales - Menu A4 11-16-26*",
-            "spend": 15.35,
-            "roas": 0.0,
-            "purchases": 0,
-            "flagged": true
-          },
-          {
-            "name": "Sales - Business Cards 1-24-24",
-            "spend": 12.67,
+            "spend": 16.88,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Paper II 11-7-23",
-            "spend": 11.67,
+            "spend": 16.52,
             "roas": 0.0,
             "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Business Cards 1-24-24",
+            "spend": 15.73,
+            "roas": 0.0,
+            "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Business Cards SC Standard 11-23-26",
+            "spend": 14.79,
+            "roas": 0.0,
+            "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Menu Design Services 8-10-23",
+            "spend": 13.66,
+            "roas": 0.0,
+            "purchases": 1,
             "flagged": true
           }
         ]
@@ -1629,70 +1685,70 @@
         "rows": [
           {
             "name": "Retargeting 4.7.2022",
-            "spend": 595.41,
-            "roas": 3.84,
-            "purchases": 10,
+            "spend": 383.82,
+            "roas": 0.91,
+            "purchases": 5,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Menu Angle 1 9-14-26 *",
+            "spend": 353.72,
+            "roas": 3.81,
+            "purchases": 2,
             "flagged": false
           },
           {
             "name": "Retargeting 4-5-23",
-            "spend": 475.28,
-            "roas": 3.93,
-            "purchases": 8,
-            "flagged": false
-          },
-          {
-            "name": "Sales - Menu Angle 1 9-14-26 *",
-            "spend": 448.11,
-            "roas": 1.87,
+            "spend": 315.42,
+            "roas": 3.74,
             "purchases": 4,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 5 11-2-26 *",
-            "spend": 114.64,
-            "roas": 2.61,
-            "purchases": 1,
-            "flagged": false
+            "spend": 122.54,
+            "roas": 0.53,
+            "purchases": 2,
+            "flagged": true
           },
           {
             "name": "Sales - Waterproof Paper",
-            "spend": 50.53,
+            "spend": 27.66,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Business Cards SC Standard 11-23-26",
-            "spend": 39.86,
-            "roas": 0.0,
-            "purchases": 0,
-            "flagged": true
-          },
-          {
-            "name": "Sales - Menu A4 11-16-26*",
-            "spend": 35.97,
-            "roas": 0.0,
-            "purchases": 0,
-            "flagged": true
-          },
-          {
-            "name": "Sales - Waterproof Menu Boards 1-5-26",
-            "spend": 26.49,
+            "spend": 17.76,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Paper II 11-7-23",
-            "spend": 20.41,
+            "spend": 10.2,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
-            "name": "Sales - Business Cards 1-24-24",
-            "spend": 16.79,
+            "name": "Sales - Waterproof Menu Boards 1-5-26",
+            "spend": 6.46,
+            "roas": 14.75,
+            "purchases": 1,
+            "flagged": false
+          },
+          {
+            "name": "Sales - Paper Multi A 11-11-26*",
+            "spend": 6.28,
+            "roas": 0.0,
+            "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Awareness - TikTok Paper Videos 5-23-24",
+            "spend": 4.41,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
@@ -1703,72 +1759,72 @@
         "rows": [
           {
             "name": "Retargeting 4.7.2022",
-            "spend": 3477.93,
-            "roas": 2.67,
-            "purchases": 25,
-            "flagged": false
-          },
-          {
-            "name": "Retargeting 4-5-23",
-            "spend": 2887.82,
-            "roas": 2.76,
-            "purchases": 19,
+            "spend": 3599.04,
+            "roas": 2.57,
+            "purchases": 37,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 1 9-14-26 *",
-            "spend": 2608.88,
-            "roas": 2.4,
-            "purchases": 24,
+            "spend": 2933.42,
+            "roas": 2.74,
+            "purchases": 26,
+            "flagged": false
+          },
+          {
+            "name": "Retargeting 4-5-23",
+            "spend": 2715.65,
+            "roas": 2.95,
+            "purchases": 32,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 5 11-2-26 *",
-            "spend": 723.85,
-            "roas": 1.42,
-            "purchases": 4,
+            "spend": 810.13,
+            "roas": 11.69,
+            "purchases": 10,
             "flagged": false
           },
           {
             "name": "Sales - Waterproof Paper",
-            "spend": 705.82,
-            "roas": 1.83,
-            "purchases": 4,
-            "flagged": false
-          },
-          {
-            "name": "Sales - Menu A4 11-16-26*",
-            "spend": 300.29,
-            "roas": 0.42,
-            "purchases": 1,
-            "flagged": true
-          },
-          {
-            "name": "Sales - Menu SC 11-18-26",
-            "spend": 298.73,
-            "roas": 0.29,
-            "purchases": 1,
+            "spend": 272.62,
+            "roas": 0.27,
+            "purchases": 2,
             "flagged": true
           },
           {
             "name": "Sales - Business Cards SC Standard 11-23-26",
-            "spend": 232.67,
-            "roas": 0.58,
-            "purchases": 1,
+            "spend": 188.09,
+            "roas": 0.0,
+            "purchases": 0,
             "flagged": true
           },
           {
-            "name": "Sales - Paper F&M MV 11-17-26",
-            "spend": 223.13,
+            "name": "Sales - Menu A4 11-16-26*",
+            "spend": 148.92,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Menu Boards 1-5-26",
-            "spend": 221.86,
+            "spend": 125.99,
+            "roas": 3.09,
+            "purchases": 2,
+            "flagged": false
+          },
+          {
+            "name": "Sales - Waterproof Paper II 11-7-23",
+            "spend": 113.61,
             "roas": 0.0,
-            "purchases": 1,
+            "purchases": 0,
+            "flagged": true
+          },
+          {
+            "name": "Sales - Business Cards 1-24-24",
+            "spend": 94.82,
+            "roas": 0.0,
+            "purchases": 0,
             "flagged": true
           }
         ]
@@ -1776,73 +1832,73 @@
       "last30": {
         "rows": [
           {
-            "name": "Retargeting 4-5-23",
-            "spend": 12404.61,
-            "roas": 2.95,
-            "purchases": 110,
+            "name": "Retargeting 4.7.2022",
+            "spend": 13046.69,
+            "roas": 3.32,
+            "purchases": 113,
             "flagged": false
           },
           {
-            "name": "Retargeting 4.7.2022",
-            "spend": 12257.89,
-            "roas": 3.53,
-            "purchases": 117,
+            "name": "Retargeting 4-5-23",
+            "spend": 12206.34,
+            "roas": 2.55,
+            "purchases": 102,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 1 9-14-26 *",
-            "spend": 7800.59,
-            "roas": 2.99,
-            "purchases": 71,
+            "spend": 8981.33,
+            "roas": 2.88,
+            "purchases": 78,
             "flagged": false
           },
           {
             "name": "Sales - Waterproof Paper",
-            "spend": 4098.77,
-            "roas": 2.19,
-            "purchases": 36,
+            "spend": 3586.88,
+            "roas": 2.09,
+            "purchases": 31,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 5 11-2-26 *",
-            "spend": 2160.69,
-            "roas": 8.58,
-            "purchases": 36,
+            "spend": 2538.23,
+            "roas": 7.15,
+            "purchases": 37,
             "flagged": false
           },
           {
             "name": "Sales - Waterproof Menu Boards 1-5-26",
-            "spend": 1136.49,
-            "roas": 4.5,
-            "purchases": 18,
+            "spend": 1038.38,
+            "roas": 1.73,
+            "purchases": 16,
             "flagged": false
           },
           {
-            "name": "Sales - No Detailed Targeting 4-10-23",
-            "spend": 738.52,
-            "roas": 0.49,
+            "name": "Sales - Menu A4 11-16-26*",
+            "spend": 785.11,
+            "roas": 0.38,
             "purchases": 2,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Paper II 11-7-23",
-            "spend": 730.77,
-            "roas": 2.54,
-            "purchases": 7,
+            "spend": 681.08,
+            "roas": 2.56,
+            "purchases": 6,
             "flagged": false
           },
           {
-            "name": "Sales - Menu A4 11-16-26*",
-            "spend": 727.14,
-            "roas": 0.41,
-            "purchases": 2,
+            "name": "Sales - Paper F&M MV 11-17-26",
+            "spend": 620.12,
+            "roas": 0.0,
+            "purchases": 0,
             "flagged": true
           },
           {
-            "name": "Sales - Menu Design Services 8-10-23",
-            "spend": 640.82,
-            "roas": 0.5,
-            "purchases": 3,
+            "name": "Sales - Paper Multi A 11-11-26*",
+            "spend": 595.09,
+            "roas": 0.57,
+            "purchases": 4,
             "flagged": true
           }
         ]
@@ -1851,70 +1907,70 @@
         "rows": [
           {
             "name": "Retargeting 4.7.2022",
-            "spend": 1080.74,
-            "roas": 3.39,
-            "purchases": 14,
+            "spend": 3063.24,
+            "roas": 2.59,
+            "purchases": 30,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 1 9-14-26 *",
-            "spend": 793.6,
-            "roas": 2.44,
-            "purchases": 9,
+            "spend": 2471.62,
+            "roas": 2.63,
+            "purchases": 23,
             "flagged": false
           },
           {
             "name": "Retargeting 4-5-23",
-            "spend": 742.46,
-            "roas": 3.8,
-            "purchases": 10,
+            "spend": 2197.6,
+            "roas": 3.62,
+            "purchases": 31,
             "flagged": false
           },
           {
             "name": "Sales - Menu Angle 5 11-2-26 *",
-            "spend": 197.9,
-            "roas": 8.96,
-            "purchases": 3,
+            "spend": 695.16,
+            "roas": 3.41,
+            "purchases": 8,
             "flagged": false
           },
           {
             "name": "Sales - Waterproof Paper",
-            "spend": 78.78,
-            "roas": 0.0,
-            "purchases": 0,
+            "spend": 224.21,
+            "roas": 0.28,
+            "purchases": 1,
             "flagged": true
           },
           {
             "name": "Sales - Business Cards SC Standard 11-23-26",
-            "spend": 58.5,
+            "spend": 148.07,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Menu A4 11-16-26*",
-            "spend": 51.32,
+            "spend": 109.29,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Waterproof Menu Boards 1-5-26",
-            "spend": 43.42,
-            "roas": 6.77,
-            "purchases": 1,
+            "spend": 96.6,
+            "roas": 4.03,
+            "purchases": 2,
             "flagged": false
           },
           {
             "name": "Sales - Waterproof Paper II 11-7-23",
-            "spend": 32.08,
+            "spend": 91.65,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
           },
           {
             "name": "Sales - Business Cards 1-24-24",
-            "spend": 29.46,
+            "spend": 75.57,
             "roas": 0.0,
             "purchases": 0,
             "flagged": true
@@ -2003,83 +2059,29 @@
         "rows": [
           {
             "objective": "(ODAX) Sales",
-            "amountSpent": 885.84,
-            "impressions": 28601,
-            "reach": 17443,
-            "linkClicks": 147,
-            "purchases": 12,
-            "purchaseValue": 4495.17,
-            "roas": 5.07
+            "amountSpent": 727.63,
+            "impressions": 20429,
+            "reach": 14530,
+            "linkClicks": 127,
+            "purchases": 3,
+            "purchaseValue": 289.52,
+            "roas": 0.4
           },
           {
             "objective": "Conversions",
-            "amountSpent": 485.33,
-            "impressions": 18661,
-            "reach": 12574,
-            "linkClicks": 87,
-            "purchases": 4,
-            "purchaseValue": 1384.03,
-            "roas": 2.85
-          },
-          {
-            "objective": "Traffic",
-            "amountSpent": 8.35,
-            "impressions": 460,
-            "reach": 447,
-            "linkClicks": 31,
+            "amountSpent": 249.16,
+            "impressions": 6790,
+            "reach": 5257,
+            "linkClicks": 71,
             "purchases": 0,
             "purchaseValue": 0.0,
             "roas": 0.0
           },
           {
-            "objective": "(ODAX) Awareness",
-            "amountSpent": 7.79,
-            "impressions": 1033,
-            "reach": 1009,
-            "linkClicks": 0,
-            "purchases": 0,
-            "purchaseValue": 0.0,
-            "roas": 0.0
-          }
-        ],
-        "grandTotal": {
-          "objective": "Grand total",
-          "amountSpent": 1387.31,
-          "impressions": 48755,
-          "reach": 31473,
-          "linkClicks": 265,
-          "purchases": 16,
-          "purchaseValue": 5879.2,
-          "roas": 4.24
-        }
-      },
-      "yesterday": {
-        "rows": [
-          {
-            "objective": "(ODAX) Sales",
-            "amountSpent": 1355.88,
-            "impressions": 37067,
-            "reach": 20729,
-            "linkClicks": 192,
-            "purchases": 14,
-            "purchaseValue": 3550.37,
-            "roas": 2.62
-          },
-          {
-            "objective": "Conversions",
-            "amountSpent": 595.41,
-            "impressions": 19723,
-            "reach": 11340,
-            "linkClicks": 130,
-            "purchases": 10,
-            "purchaseValue": 2283.79,
-            "roas": 3.84
-          },
-          {
             "objective": "Traffic",
-            "amountSpent": 13.17,
-            "impressions": 844,
-            "reach": 824,
+            "amountSpent": 9.29,
+            "impressions": 577,
+            "reach": 565,
             "linkClicks": 43,
             "purchases": 0,
             "purchaseValue": 0.0,
@@ -2087,9 +2089,9 @@
           },
           {
             "objective": "(ODAX) Awareness",
-            "amountSpent": 12.58,
-            "impressions": 1746,
-            "reach": 1733,
+            "amountSpent": 7.91,
+            "impressions": 1231,
+            "reach": 1206,
             "linkClicks": 0,
             "purchases": 0,
             "purchaseValue": 0.0,
@@ -2098,53 +2100,53 @@
         ],
         "grandTotal": {
           "objective": "Grand total",
-          "amountSpent": 1977.04,
-          "impressions": 59380,
-          "reach": 34626,
-          "linkClicks": 365,
-          "purchases": 24,
-          "purchaseValue": 5834.16,
-          "roas": 2.95
+          "amountSpent": 993.99,
+          "impressions": 29027,
+          "reach": 21558,
+          "linkClicks": 241,
+          "purchases": 3,
+          "purchaseValue": 289.52,
+          "roas": 0.29
         }
       },
-      "last7": {
+      "yesterday": {
         "rows": [
           {
             "objective": "(ODAX) Sales",
-            "amountSpent": 9663.05,
-            "impressions": 280022,
-            "reach": 167421,
-            "linkClicks": 1616,
-            "purchases": 63,
-            "purchaseValue": 18539.77,
-            "roas": 1.92
+            "amountSpent": 899.22,
+            "impressions": 28469,
+            "reach": 16735,
+            "linkClicks": 216,
+            "purchases": 9,
+            "purchaseValue": 2687.83,
+            "roas": 2.99
           },
           {
             "objective": "Conversions",
-            "amountSpent": 3477.93,
-            "impressions": 129590,
-            "reach": 70296,
-            "linkClicks": 1125,
-            "purchases": 25,
-            "purchaseValue": 9285.78,
-            "roas": 2.67
+            "amountSpent": 383.82,
+            "impressions": 11694,
+            "reach": 7687,
+            "linkClicks": 94,
+            "purchases": 5,
+            "purchaseValue": 349.88,
+            "roas": 0.91
           },
           {
             "objective": "(ODAX) Awareness",
-            "amountSpent": 84.45,
-            "impressions": 12718,
-            "reach": 12614,
-            "linkClicks": 1,
+            "amountSpent": 9.62,
+            "impressions": 1866,
+            "reach": 1839,
+            "linkClicks": 0,
             "purchases": 0,
             "purchaseValue": 0.0,
             "roas": 0.0
           },
           {
             "objective": "Traffic",
-            "amountSpent": 83.69,
-            "impressions": 5181,
-            "reach": 5043,
-            "linkClicks": 250,
+            "amountSpent": 7.1,
+            "impressions": 652,
+            "reach": 641,
+            "linkClicks": 27,
             "purchases": 1,
             "purchaseValue": 0.0,
             "roas": 0.0
@@ -2152,106 +2154,52 @@
         ],
         "grandTotal": {
           "objective": "Grand total",
-          "amountSpent": 13309.12,
-          "impressions": 427511,
-          "reach": 255374,
-          "linkClicks": 2992,
-          "purchases": 89,
-          "purchaseValue": 27825.55,
-          "roas": 2.09
+          "amountSpent": 1299.76,
+          "impressions": 42681,
+          "reach": 26902,
+          "linkClicks": 337,
+          "purchases": 15,
+          "purchaseValue": 3037.71,
+          "roas": 2.34
         }
       },
-      "last30": {
+      "last7": {
         "rows": [
           {
             "objective": "(ODAX) Sales",
-            "amountSpent": 38564.85,
-            "impressions": 1410159,
-            "reach": 863401,
-            "linkClicks": 7641,
-            "purchases": 331,
-            "purchaseValue": 116028.44,
-            "roas": 3.01
+            "amountSpent": 8103.53,
+            "impressions": 244169,
+            "reach": 142810,
+            "linkClicks": 1416,
+            "purchases": 77,
+            "purchaseValue": 27419.75,
+            "roas": 3.38
           },
           {
             "objective": "Conversions",
-            "amountSpent": 12257.89,
-            "impressions": 519904,
-            "reach": 290377,
-            "linkClicks": 4156,
-            "purchases": 117,
-            "purchaseValue": 43331.43,
-            "roas": 3.53
+            "amountSpent": 3599.04,
+            "impressions": 128133,
+            "reach": 79182,
+            "linkClicks": 878,
+            "purchases": 37,
+            "purchaseValue": 9238.64,
+            "roas": 2.57
           },
           {
             "objective": "Traffic",
-            "amountSpent": 356.24,
-            "impressions": 24880,
-            "reach": 24051,
-            "linkClicks": 1338,
+            "amountSpent": 79.15,
+            "impressions": 5439,
+            "reach": 5299,
+            "linkClicks": 301,
             "purchases": 2,
             "purchaseValue": 0.0,
             "roas": 0.0
           },
           {
             "objective": "(ODAX) Awareness",
-            "amountSpent": 354.31,
-            "impressions": 62955,
-            "reach": 62343,
-            "linkClicks": 3,
-            "purchases": 0,
-            "purchaseValue": 0.0,
-            "roas": 0.0
-          }
-        ],
-        "grandTotal": {
-          "objective": "Grand total",
-          "amountSpent": 51533.29,
-          "impressions": 2017898,
-          "reach": 1240172,
-          "linkClicks": 13138,
-          "purchases": 450,
-          "purchaseValue": 159359.87,
-          "roas": 3.09
-        }
-      },
-      "thisMonth": {
-        "rows": [
-          {
-            "objective": "(ODAX) Sales",
-            "amountSpent": 2241.72,
-            "impressions": 65668,
-            "reach": 38172,
-            "linkClicks": 339,
-            "purchases": 26,
-            "purchaseValue": 8045.54,
-            "roas": 3.59
-          },
-          {
-            "objective": "Conversions",
-            "amountSpent": 1080.74,
-            "impressions": 38384,
-            "reach": 23914,
-            "linkClicks": 217,
-            "purchases": 14,
-            "purchaseValue": 3667.82,
-            "roas": 3.39
-          },
-          {
-            "objective": "Traffic",
-            "amountSpent": 21.52,
-            "impressions": 1304,
-            "reach": 1271,
-            "linkClicks": 74,
-            "purchases": 0,
-            "purchaseValue": 0.0,
-            "roas": 0.0
-          },
-          {
-            "objective": "(ODAX) Awareness",
-            "amountSpent": 20.37,
-            "impressions": 2779,
-            "reach": 2742,
+            "amountSpent": 78.24,
+            "impressions": 12339,
+            "reach": 12257,
             "linkClicks": 0,
             "purchases": 0,
             "purchaseValue": 0.0,
@@ -2260,13 +2208,121 @@
         ],
         "grandTotal": {
           "objective": "Grand total",
-          "amountSpent": 3364.35,
-          "impressions": 108135,
-          "reach": 66099,
-          "linkClicks": 630,
-          "purchases": 40,
-          "purchaseValue": 11713.36,
-          "roas": 3.48
+          "amountSpent": 11859.96,
+          "impressions": 390080,
+          "reach": 239548,
+          "linkClicks": 2595,
+          "purchases": 116,
+          "purchaseValue": 36658.39,
+          "roas": 3.09
+        }
+      },
+      "last30": {
+        "rows": [
+          {
+            "objective": "(ODAX) Sales",
+            "amountSpent": 38266.61,
+            "impressions": 1328241,
+            "reach": 807155,
+            "linkClicks": 7504,
+            "purchases": 309,
+            "purchaseValue": 99712.22,
+            "roas": 2.61
+          },
+          {
+            "objective": "Conversions",
+            "amountSpent": 13046.69,
+            "impressions": 506095,
+            "reach": 295089,
+            "linkClicks": 4018,
+            "purchases": 113,
+            "purchaseValue": 43256.42,
+            "roas": 3.32
+          },
+          {
+            "objective": "(ODAX) Awareness",
+            "amountSpent": 352.54,
+            "impressions": 61017,
+            "reach": 60447,
+            "linkClicks": 2,
+            "purchases": 0,
+            "purchaseValue": 0.0,
+            "roas": 0.0
+          },
+          {
+            "objective": "Traffic",
+            "amountSpent": 350.9,
+            "impressions": 23833,
+            "reach": 23126,
+            "linkClicks": 1359,
+            "purchases": 4,
+            "purchaseValue": 0.0,
+            "roas": 0.0
+          }
+        ],
+        "grandTotal": {
+          "objective": "Grand total",
+          "amountSpent": 52016.74,
+          "impressions": 1919186,
+          "reach": 1185817,
+          "linkClicks": 12883,
+          "purchases": 426,
+          "purchaseValue": 142968.64,
+          "roas": 2.75
+        }
+      },
+      "thisMonth": {
+        "rows": [
+          {
+            "objective": "(ODAX) Sales",
+            "amountSpent": 6670.11,
+            "impressions": 210189,
+            "reach": 122791,
+            "linkClicks": 1247,
+            "purchases": 69,
+            "purchaseValue": 18509.33,
+            "roas": 2.77
+          },
+          {
+            "objective": "Conversions",
+            "amountSpent": 3063.24,
+            "impressions": 113211,
+            "reach": 71335,
+            "linkClicks": 766,
+            "purchases": 30,
+            "purchaseValue": 7945.18,
+            "roas": 2.59
+          },
+          {
+            "objective": "(ODAX) Awareness",
+            "amountSpent": 65.92,
+            "impressions": 10704,
+            "reach": 10623,
+            "linkClicks": 0,
+            "purchases": 0,
+            "purchaseValue": 0.0,
+            "roas": 0.0
+          },
+          {
+            "objective": "Traffic",
+            "amountSpent": 65.15,
+            "impressions": 4612,
+            "reach": 4496,
+            "linkClicks": 254,
+            "purchases": 2,
+            "purchaseValue": 0.0,
+            "roas": 0.0
+          }
+        ],
+        "grandTotal": {
+          "objective": "Grand total",
+          "amountSpent": 9864.42,
+          "impressions": 338716,
+          "reach": 209245,
+          "linkClicks": 2267,
+          "purchases": 101,
+          "purchaseValue": 26454.51,
+          "roas": 2.68
         }
       },
       "lastMonth": {
@@ -2483,1835 +2539,35 @@
       },
       {
         "month": "Dec 2026",
-        "impressions": 108135,
-        "cpm": 31.11,
-        "reach": 66099,
-        "linkClicks": 630,
-        "costPerLinkClick": 5.34,
-        "ctr": 0.58,
+        "impressions": 338716,
+        "cpm": 29.12,
+        "reach": 209245,
+        "linkClicks": 2267,
+        "costPerLinkClick": 4.35,
+        "ctr": 0.67,
         "freq": 1.21,
-        "purchases": 40,
-        "purchaseValue": 11713.36,
-        "amountSpent": 3364.35,
-        "roas": 3.48
+        "purchases": 101,
+        "purchaseValue": 26454.51,
+        "amountSpent": 9864.42,
+        "roas": 2.68
       }
     ],
     "grandTotal": {
       "month": "Grand total",
-      "impressions": 19069160,
-      "cpm": 15.03,
-      "reach": 11765572,
-      "linkClicks": 138501,
-      "costPerLinkClick": 2.07,
+      "impressions": 19299741,
+      "cpm": 15.18,
+      "reach": 11908718,
+      "linkClicks": 140138,
+      "costPerLinkClick": 2.09,
       "ctr": 0.73,
       "freq": 1.38,
-      "purchases": 3905,
-      "purchaseValue": 1325566.02,
-      "amountSpent": 286543.38,
-      "roas": 4.63
+      "purchases": 3966,
+      "purchaseValue": 1340307.17,
+      "amountSpent": 293043.45,
+      "roas": 4.57
     }
   },
   "dailyRaw": [
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
-      "spend": 26.48,
-      "reach": 776.0,
-      "impressions": 1375.0,
-      "freq": 1.77,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Conversions",
-      "campaign": "Retargeting 4.7.2022",
-      "spend": 12.87,
-      "reach": 426.0,
-      "impressions": 1042.0,
-      "freq": 2.45,
-      "clicks": 8.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26",
-      "spend": 16.89,
-      "reach": 776.0,
-      "impressions": 1174.0,
-      "freq": 1.51,
-      "clicks": 7.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menus 4-3-23",
-      "spend": 10.47,
-      "reach": 635.0,
-      "impressions": 785.0,
-      "freq": 1.24,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
-      "spend": 3.75,
-      "reach": 223.0,
-      "impressions": 287.0,
-      "freq": 1.29,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Retargeting 4-5-23",
-      "spend": 26.3,
-      "reach": 1238.0,
-      "impressions": 2334.0,
-      "freq": 1.89,
-      "clicks": 23.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
-      "spend": 1.75,
-      "reach": 84.0,
-      "impressions": 102.0,
-      "freq": 1.21,
-      "clicks": 6.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - No Detailed Targeting 4-10-23",
-      "spend": 8.81,
-      "reach": 713.0,
-      "impressions": 1022.0,
-      "freq": 1.43,
-      "clicks": 22.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu CBO 5-19-26",
-      "spend": 15.61,
-      "reach": 683.0,
-      "impressions": 1061.0,
-      "freq": 1.55,
-      "clicks": 5.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper",
-      "spend": 129.18,
-      "reach": 4664.0,
-      "impressions": 11035.0,
-      "freq": 2.37,
-      "clicks": 42.0,
-      "purchases": 1.0,
-      "value": 133.56
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
-      "spend": 17.47,
-      "reach": 571.0,
-      "impressions": 923.0,
-      "freq": 1.62,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Table Tents 7-5-23",
-      "spend": 5.76,
-      "reach": 430.0,
-      "impressions": 524.0,
-      "freq": 1.22,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26",
-      "spend": 17.08,
-      "reach": 525.0,
-      "impressions": 919.0,
-      "freq": 1.75,
-      "clicks": 1.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu Design Services 8-10-23",
-      "spend": 14.62,
-      "reach": 738.0,
-      "impressions": 972.0,
-      "freq": 1.32,
-      "clicks": 12.0,
-      "purchases": 1.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA4 Crafts 5-27-26",
-      "spend": 15.42,
-      "reach": 502.0,
-      "impressions": 725.0,
-      "freq": 1.44,
-      "clicks": 6.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Schools 8-22-23",
-      "spend": 5.83,
-      "reach": 291.0,
-      "impressions": 402.0,
-      "freq": 1.38,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
-      "spend": 4.1,
-      "reach": 375.0,
-      "impressions": 552.0,
-      "freq": 1.47,
-      "clicks": 7.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - Testimonial Video 10-17-23",
-      "spend": 4.74,
-      "reach": 337.0,
-      "impressions": 410.0,
-      "freq": 1.22,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Video Viewers 10-24-23",
-      "spend": 2.9,
-      "reach": 149.0,
-      "impressions": 173.0,
-      "freq": 1.16,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Hotel 11-1-23",
-      "spend": 1.97,
-      "reach": 132.0,
-      "impressions": 151.0,
-      "freq": 1.14,
-      "clicks": 7.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper II 11-7-23",
-      "spend": 29.47,
-      "reach": 1686.0,
-      "impressions": 2404.0,
-      "freq": 1.43,
-      "clicks": 53.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Business Cards 1-24-24",
-      "spend": 44.45,
-      "reach": 2405.0,
-      "impressions": 4105.0,
-      "freq": 1.71,
-      "clicks": 81.0,
-      "purchases": 1.0,
-      "value": 1387.54
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
-      "spend": 4.44,
-      "reach": 1350.0,
-      "impressions": 1350.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
-      "spend": 1.32,
-      "reach": 66.0,
-      "impressions": 66.0,
-      "freq": 1.0,
-      "clicks": 11.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
-      "spend": 5.61,
-      "reach": 1468.0,
-      "impressions": 1493.0,
-      "freq": 1.02,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
-      "spend": 0.12,
-      "reach": 70.0,
-      "impressions": 70.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
-      "spend": 2.82,
-      "reach": 286.0,
-      "impressions": 345.0,
-      "freq": 1.21,
-      "clicks": 12.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Paper Video Viewers 5-29-24",
-      "spend": 0.44,
-      "reach": 40.0,
-      "impressions": 46.0,
-      "freq": 1.15,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
-      "spend": 3.89,
-      "reach": 355.0,
-      "impressions": 402.0,
-      "freq": 1.13,
-      "clicks": 5.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Paper 3-10-25",
-      "spend": 0.64,
-      "reach": 58.0,
-      "impressions": 60.0,
-      "freq": 1.03,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - WP Architectural 7-29-25",
-      "spend": 6.06,
-      "reach": 315.0,
-      "impressions": 407.0,
-      "freq": 1.29,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - TasteAI Menu Campaign 8-5-25",
-      "spend": 3.42,
-      "reach": 390.0,
-      "impressions": 390.0,
-      "freq": 1.0,
-      "clicks": 13.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Salons 9-11-25",
-      "spend": 0.85,
-      "reach": 79.0,
-      "impressions": 86.0,
-      "freq": 1.09,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu II 10-8-25 (Switched to CBO 5-17-26)",
-      "spend": 9.12,
-      "reach": 344.0,
-      "impressions": 488.0,
-      "freq": 1.42,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
-      "spend": 6.31,
-      "reach": 504.0,
-      "impressions": 536.0,
-      "freq": 1.06,
-      "clicks": 24.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
-      "spend": 14.54,
-      "reach": 760.0,
-      "impressions": 1029.0,
-      "freq": 1.35,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-06",
-      "objective": "Traffic",
-      "campaign": "Traffic - WM 1-19-26",
-      "spend": 5.27,
-      "reach": 835.0,
-      "impressions": 856.0,
-      "freq": 1.03,
-      "clicks": 93.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
-      "spend": 25.55,
-      "reach": 826.0,
-      "impressions": 1349.0,
-      "freq": 1.63,
-      "clicks": 7.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Conversions",
-      "campaign": "Retargeting 4.7.2022",
-      "spend": 21.38,
-      "reach": 511.0,
-      "impressions": 1294.0,
-      "freq": 2.53,
-      "clicks": 22.0,
-      "purchases": 2.0,
-      "value": 382.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26",
-      "spend": 20.55,
-      "reach": 855.0,
-      "impressions": 1306.0,
-      "freq": 1.53,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menus 4-3-23",
-      "spend": 30.04,
-      "reach": 1294.0,
-      "impressions": 1637.0,
-      "freq": 1.27,
-      "clicks": 7.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
-      "spend": 7.05,
-      "reach": 262.0,
-      "impressions": 305.0,
-      "freq": 1.16,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Retargeting 4-5-23",
-      "spend": 35.55,
-      "reach": 1474.0,
-      "impressions": 3099.0,
-      "freq": 2.1,
-      "clicks": 18.0,
-      "purchases": 1.0,
-      "value": 105.69
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
-      "spend": 6.11,
-      "reach": 283.0,
-      "impressions": 348.0,
-      "freq": 1.23,
-      "clicks": 30.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - No Detailed Targeting 4-10-23",
-      "spend": 11.0,
-      "reach": 719.0,
-      "impressions": 1077.0,
-      "freq": 1.5,
-      "clicks": 30.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu CBO 5-19-26",
-      "spend": 18.26,
-      "reach": 733.0,
-      "impressions": 1038.0,
-      "freq": 1.42,
-      "clicks": 5.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper",
-      "spend": 166.91,
-      "reach": 5800.0,
-      "impressions": 13182.0,
-      "freq": 2.27,
-      "clicks": 42.0,
-      "purchases": 1.0,
-      "value": 199.28
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
-      "spend": 19.25,
-      "reach": 651.0,
-      "impressions": 925.0,
-      "freq": 1.42,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Table Tents 7-5-23",
-      "spend": 9.92,
-      "reach": 628.0,
-      "impressions": 671.0,
-      "freq": 1.07,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26",
-      "spend": 18.74,
-      "reach": 619.0,
-      "impressions": 997.0,
-      "freq": 1.61,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu Design Services 8-10-23",
-      "spend": 30.57,
-      "reach": 1182.0,
-      "impressions": 1548.0,
-      "freq": 1.31,
-      "clicks": 9.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA4 Crafts 5-27-26",
-      "spend": 17.03,
-      "reach": 592.0,
-      "impressions": 925.0,
-      "freq": 1.56,
-      "clicks": 4.0,
-      "purchases": 1.0,
-      "value": 298.94
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Schools 8-22-23",
-      "spend": 7.04,
-      "reach": 353.0,
-      "impressions": 515.0,
-      "freq": 1.46,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
-      "spend": 6.01,
-      "reach": 1309.0,
-      "impressions": 1316.0,
-      "freq": 1.01,
-      "clicks": 24.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - Testimonial Video 10-17-23",
-      "spend": 5.17,
-      "reach": 1168.0,
-      "impressions": 1185.0,
-      "freq": 1.01,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Video Viewers 10-24-23",
-      "spend": 5.17,
-      "reach": 248.0,
-      "impressions": 313.0,
-      "freq": 1.26,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Hotel 11-1-23",
-      "spend": 3.49,
-      "reach": 216.0,
-      "impressions": 259.0,
-      "freq": 1.2,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper II 11-7-23",
-      "spend": 62.0,
-      "reach": 2997.0,
-      "impressions": 4546.0,
-      "freq": 1.52,
-      "clicks": 94.0,
-      "purchases": 1.0,
-      "value": 97.98
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Business Cards 1-24-24",
-      "spend": 64.59,
-      "reach": 3561.0,
-      "impressions": 5330.0,
-      "freq": 1.5,
-      "clicks": 82.0,
-      "purchases": 1.0,
-      "value": 119.78
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
-      "spend": 5.57,
-      "reach": 1576.0,
-      "impressions": 1576.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
-      "spend": 3.42,
-      "reach": 167.0,
-      "impressions": 169.0,
-      "freq": 1.01,
-      "clicks": 16.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
-      "spend": 5.24,
-      "reach": 1562.0,
-      "impressions": 1591.0,
-      "freq": 1.02,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
-      "spend": 3.72,
-      "reach": 658.0,
-      "impressions": 661.0,
-      "freq": 1.0,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
-      "spend": 5.53,
-      "reach": 417.0,
-      "impressions": 526.0,
-      "freq": 1.26,
-      "clicks": 23.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Paper Video Viewers 5-29-24",
-      "spend": 3.05,
-      "reach": 225.0,
-      "impressions": 239.0,
-      "freq": 1.06,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
-      "spend": 14.35,
-      "reach": 967.0,
-      "impressions": 1153.0,
-      "freq": 1.19,
-      "clicks": 9.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Paper 3-10-25",
-      "spend": 2.17,
-      "reach": 138.0,
-      "impressions": 142.0,
-      "freq": 1.03,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - WP Architectural 7-29-25",
-      "spend": 11.77,
-      "reach": 529.0,
-      "impressions": 770.0,
-      "freq": 1.46,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - TasteAI Menu Campaign 8-5-25",
-      "spend": 7.75,
-      "reach": 665.0,
-      "impressions": 685.0,
-      "freq": 1.03,
-      "clicks": 28.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Salons 9-11-25",
-      "spend": 2.16,
-      "reach": 160.0,
-      "impressions": 170.0,
-      "freq": 1.06,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu II 10-8-25 (Switched to CBO 5-17-26)",
-      "spend": 10.33,
-      "reach": 397.0,
-      "impressions": 564.0,
-      "freq": 1.42,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
-      "spend": 8.22,
-      "reach": 640.0,
-      "impressions": 684.0,
-      "freq": 1.07,
-      "clicks": 42.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
-      "spend": 32.9,
-      "reach": 1448.0,
-      "impressions": 1784.0,
-      "freq": 1.23,
-      "clicks": 10.0,
-      "purchases": 1.0,
-      "value": 71.28
-    },
-    {
-      "date": "2026-06-07",
-      "objective": "Traffic",
-      "campaign": "Traffic - WM 1-19-26",
-      "spend": 7.04,
-      "reach": 1209.0,
-      "impressions": 1243.0,
-      "freq": 1.03,
-      "clicks": 124.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
-      "spend": 44.61,
-      "reach": 1414.0,
-      "impressions": 2366.0,
-      "freq": 1.67,
-      "clicks": 4.0,
-      "purchases": 2.0,
-      "value": 594.31
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Conversions",
-      "campaign": "Retargeting 4.7.2022",
-      "spend": 31.85,
-      "reach": 658.0,
-      "impressions": 1900.0,
-      "freq": 2.89,
-      "clicks": 23.0,
-      "purchases": 1.0,
-      "value": 85.55
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26",
-      "spend": 21.58,
-      "reach": 898.0,
-      "impressions": 1521.0,
-      "freq": 1.69,
-      "clicks": 11.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menus 4-3-23",
-      "spend": 40.64,
-      "reach": 1638.0,
-      "impressions": 2260.0,
-      "freq": 1.38,
-      "clicks": 12.0,
-      "purchases": 1.0,
-      "value": 495.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
-      "spend": 8.13,
-      "reach": 343.0,
-      "impressions": 486.0,
-      "freq": 1.42,
-      "clicks": 1.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Retargeting 4-5-23",
-      "spend": 40.64,
-      "reach": 1855.0,
-      "impressions": 4153.0,
-      "freq": 2.24,
-      "clicks": 19.0,
-      "purchases": 1.0,
-      "value": 817.32
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
-      "spend": 7.78,
-      "reach": 366.0,
-      "impressions": 483.0,
-      "freq": 1.32,
-      "clicks": 21.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - No Detailed Targeting 4-10-23",
-      "spend": 14.63,
-      "reach": 1192.0,
-      "impressions": 1928.0,
-      "freq": 1.62,
-      "clicks": 22.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu CBO 5-19-26",
-      "spend": 24.47,
-      "reach": 1096.0,
-      "impressions": 1588.0,
-      "freq": 1.45,
-      "clicks": 8.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper",
-      "spend": 201.3,
-      "reach": 8856.0,
-      "impressions": 20483.0,
-      "freq": 2.31,
-      "clicks": 40.0,
-      "purchases": 11.0,
-      "value": 3700.03
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
-      "spend": 23.79,
-      "reach": 794.0,
-      "impressions": 1196.0,
-      "freq": 1.51,
-      "clicks": 4.0,
-      "purchases": 1.0,
-      "value": 511.4
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Table Tents 7-5-23",
-      "spend": 9.72,
-      "reach": 569.0,
-      "impressions": 621.0,
-      "freq": 1.09,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26",
-      "spend": 29.57,
-      "reach": 1003.0,
-      "impressions": 1644.0,
-      "freq": 1.64,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu Design Services 8-10-23",
-      "spend": 30.67,
-      "reach": 1442.0,
-      "impressions": 1743.0,
-      "freq": 1.21,
-      "clicks": 9.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA4 Crafts 5-27-26",
-      "spend": 30.02,
-      "reach": 1071.0,
-      "impressions": 1693.0,
-      "freq": 1.58,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Schools 8-22-23",
-      "spend": 9.95,
-      "reach": 533.0,
-      "impressions": 748.0,
-      "freq": 1.4,
-      "clicks": 8.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
-      "spend": 15.26,
-      "reach": 630.0,
-      "impressions": 1029.0,
-      "freq": 1.63,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
-      "spend": 5.31,
-      "reach": 1573.0,
-      "impressions": 1610.0,
-      "freq": 1.02,
-      "clicks": 24.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - Testimonial Video 10-17-23",
-      "spend": 5.98,
-      "reach": 819.0,
-      "impressions": 947.0,
-      "freq": 1.16,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Video Viewers 10-24-23",
-      "spend": 7.17,
-      "reach": 397.0,
-      "impressions": 548.0,
-      "freq": 1.38,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Hotel 11-1-23",
-      "spend": 5.29,
-      "reach": 391.0,
-      "impressions": 479.0,
-      "freq": 1.23,
-      "clicks": 5.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper II 11-7-23",
-      "spend": 75.53,
-      "reach": 3934.0,
-      "impressions": 6486.0,
-      "freq": 1.65,
-      "clicks": 64.0,
-      "purchases": 1.0,
-      "value": 112.97
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Business Cards 1-24-24",
-      "spend": 78.39,
-      "reach": 4434.0,
-      "impressions": 7039.0,
-      "freq": 1.59,
-      "clicks": 45.0,
-      "purchases": 1.0,
-      "value": 92.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
-      "spend": 5.15,
-      "reach": 1391.0,
-      "impressions": 1391.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
-      "spend": 3.31,
-      "reach": 166.0,
-      "impressions": 167.0,
-      "freq": 1.01,
-      "clicks": 17.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
-      "spend": 4.5,
-      "reach": 1337.0,
-      "impressions": 1384.0,
-      "freq": 1.04,
-      "clicks": 1.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
-      "spend": 2.43,
-      "reach": 886.0,
-      "impressions": 918.0,
-      "freq": 1.04,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
-      "spend": 7.15,
-      "reach": 560.0,
-      "impressions": 794.0,
-      "freq": 1.42,
-      "clicks": 9.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Paper Video Viewers 5-29-24",
-      "spend": 2.81,
-      "reach": 246.0,
-      "impressions": 257.0,
-      "freq": 1.04,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
-      "spend": 14.85,
-      "reach": 995.0,
-      "impressions": 1205.0,
-      "freq": 1.21,
-      "clicks": 10.0,
-      "purchases": 1.0,
-      "value": 1031.93
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Paper 3-10-25",
-      "spend": 2.81,
-      "reach": 198.0,
-      "impressions": 220.0,
-      "freq": 1.11,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - WP Architectural 7-29-25",
-      "spend": 11.0,
-      "reach": 615.0,
-      "impressions": 843.0,
-      "freq": 1.37,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - TasteAI Menu Campaign 8-5-25",
-      "spend": 7.23,
-      "reach": 627.0,
-      "impressions": 627.0,
-      "freq": 1.0,
-      "clicks": 16.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Salons 9-11-25",
-      "spend": 2.74,
-      "reach": 205.0,
-      "impressions": 233.0,
-      "freq": 1.14,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu II 10-8-25 (Switched to CBO 5-17-26)",
-      "spend": 10.89,
-      "reach": 565.0,
-      "impressions": 767.0,
-      "freq": 1.36,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
-      "spend": 7.03,
-      "reach": 581.0,
-      "impressions": 615.0,
-      "freq": 1.06,
-      "clicks": 32.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
-      "spend": 40.93,
-      "reach": 1935.0,
-      "impressions": 2536.0,
-      "freq": 1.31,
-      "clicks": 6.0,
-      "purchases": 1.0,
-      "value": 86.13
-    },
-    {
-      "date": "2026-06-08",
-      "objective": "Traffic",
-      "campaign": "Traffic - WM 1-19-26",
-      "spend": 6.02,
-      "reach": 1006.0,
-      "impressions": 1024.0,
-      "freq": 1.02,
-      "clicks": 115.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
-      "spend": 45.46,
-      "reach": 1212.0,
-      "impressions": 2094.0,
-      "freq": 1.73,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Conversions",
-      "campaign": "Retargeting 4.7.2022",
-      "spend": 34.75,
-      "reach": 720.0,
-      "impressions": 1925.0,
-      "freq": 2.67,
-      "clicks": 22.0,
-      "purchases": 1.0,
-      "value": 158.73
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26",
-      "spend": 22.97,
-      "reach": 1422.0,
-      "impressions": 1995.0,
-      "freq": 1.4,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menus 4-3-23",
-      "spend": 40.0,
-      "reach": 2069.0,
-      "impressions": 2665.0,
-      "freq": 1.29,
-      "clicks": 15.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
-      "spend": 9.02,
-      "reach": 490.0,
-      "impressions": 583.0,
-      "freq": 1.19,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Retargeting 4-5-23",
-      "spend": 48.16,
-      "reach": 2124.0,
-      "impressions": 4694.0,
-      "freq": 2.21,
-      "clicks": 23.0,
-      "purchases": 2.0,
-      "value": 531.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
-      "spend": 9.5,
-      "reach": 457.0,
-      "impressions": 637.0,
-      "freq": 1.39,
-      "clicks": 25.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - No Detailed Targeting 4-10-23",
-      "spend": 16.69,
-      "reach": 1682.0,
-      "impressions": 2386.0,
-      "freq": 1.42,
-      "clicks": 19.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu CBO 5-19-26",
-      "spend": 28.72,
-      "reach": 1990.0,
-      "impressions": 2408.0,
-      "freq": 1.21,
-      "clicks": 8.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper",
-      "spend": 234.3,
-      "reach": 15357.0,
-      "impressions": 26062.0,
-      "freq": 1.7,
-      "clicks": 61.0,
-      "purchases": 5.0,
-      "value": 1297.86
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
-      "spend": 25.48,
-      "reach": 743.0,
-      "impressions": 1295.0,
-      "freq": 1.74,
-      "clicks": 2.0,
-      "purchases": 1.0,
-      "value": 323.68
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Table Tents 7-5-23",
-      "spend": 10.59,
-      "reach": 693.0,
-      "impressions": 771.0,
-      "freq": 1.11,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26",
-      "spend": 31.34,
-      "reach": 1016.0,
-      "impressions": 1660.0,
-      "freq": 1.63,
-      "clicks": 2.0,
-      "purchases": 2.0,
-      "value": 961.53
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu Design Services 8-10-23",
-      "spend": 32.17,
-      "reach": 1612.0,
-      "impressions": 2076.0,
-      "freq": 1.29,
-      "clicks": 18.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA4 Crafts 5-27-26",
-      "spend": 31.17,
-      "reach": 814.0,
-      "impressions": 1379.0,
-      "freq": 1.69,
-      "clicks": 1.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Schools 8-22-23",
-      "spend": 12.3,
-      "reach": 881.0,
-      "impressions": 1046.0,
-      "freq": 1.19,
-      "clicks": 2.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
-      "spend": 23.48,
-      "reach": 974.0,
-      "impressions": 1752.0,
-      "freq": 1.8,
-      "clicks": 4.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
-      "spend": 4.69,
-      "reach": 1352.0,
-      "impressions": 1421.0,
-      "freq": 1.05,
-      "clicks": 21.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - Testimonial Video 10-17-23",
-      "spend": 5.83,
-      "reach": 642.0,
-      "impressions": 869.0,
-      "freq": 1.35,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Video Viewers 10-24-23",
-      "spend": 8.12,
-      "reach": 613.0,
-      "impressions": 726.0,
-      "freq": 1.18,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Hotel 11-1-23",
-      "spend": 5.97,
-      "reach": 557.0,
-      "impressions": 667.0,
-      "freq": 1.2,
-      "clicks": 6.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper II 11-7-23",
-      "spend": 81.32,
-      "reach": 5837.0,
-      "impressions": 8518.0,
-      "freq": 1.46,
-      "clicks": 74.0,
-      "purchases": 1.0,
-      "value": 42.19
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Business Cards 1-24-24",
-      "spend": 81.43,
-      "reach": 6795.0,
-      "impressions": 8789.0,
-      "freq": 1.29,
-      "clicks": 43.0,
-      "purchases": 2.0,
-      "value": 215.23
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
-      "spend": 4.99,
-      "reach": 1375.0,
-      "impressions": 1375.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
-      "spend": 3.06,
-      "reach": 144.0,
-      "impressions": 147.0,
-      "freq": 1.02,
-      "clicks": 14.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Awareness",
-      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
-      "spend": 4.78,
-      "reach": 1459.0,
-      "impressions": 1459.0,
-      "freq": 1.0,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
-      "spend": 2.64,
-      "reach": 782.0,
-      "impressions": 793.0,
-      "freq": 1.01,
-      "clicks": 12.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
-      "spend": 8.12,
-      "reach": 893.0,
-      "impressions": 1053.0,
-      "freq": 1.18,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - TikTok Paper Video Viewers 5-29-24",
-      "spend": 2.16,
-      "reach": 239.0,
-      "impressions": 247.0,
-      "freq": 1.03,
-      "clicks": 5.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
-      "spend": 13.04,
-      "reach": 1010.0,
-      "impressions": 1241.0,
-      "freq": 1.23,
-      "clicks": 6.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Lookalike - Waterproof Paper 3-10-25",
-      "spend": 2.73,
-      "reach": 199.0,
-      "impressions": 225.0,
-      "freq": 1.13,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - WP Architectural 7-29-25",
-      "spend": 11.31,
-      "reach": 792.0,
-      "impressions": 952.0,
-      "freq": 1.2,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - TasteAI Menu Campaign 8-5-25",
-      "spend": 5.82,
-      "reach": 499.0,
-      "impressions": 503.0,
-      "freq": 1.01,
-      "clicks": 10.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Salons 9-11-25",
-      "spend": 2.86,
-      "reach": 242.0,
-      "impressions": 249.0,
-      "freq": 1.03,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu II 10-8-25 (Switched to CBO 5-17-26)",
-      "spend": 11.35,
-      "reach": 617.0,
-      "impressions": 815.0,
-      "freq": 1.32,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
-      "spend": 6.79,
-      "reach": 485.0,
-      "impressions": 544.0,
-      "freq": 1.12,
-      "clicks": 22.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
-      "spend": 43.92,
-      "reach": 2414.0,
-      "impressions": 3127.0,
-      "freq": 1.3,
-      "clicks": 13.0,
-      "purchases": 2.0,
-      "value": 439.17
-    },
-    {
-      "date": "2026-06-09",
-      "objective": "Traffic",
-      "campaign": "Traffic - WM 1-19-26",
-      "spend": 6.01,
-      "reach": 1012.0,
-      "impressions": 1012.0,
-      "freq": 1.0,
-      "clicks": 110.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
     {
       "date": "2026-06-10",
       "objective": "(ODAX) Sales",
@@ -77468,9 +75724,9 @@
       "date": "2026-12-01",
       "objective": "Conversions",
       "campaign": "Retargeting 4.7.2022",
-      "spend": 595.41,
+      "spend": 595.6,
       "reach": 11340.0,
-      "impressions": 19723.0,
+      "impressions": 19727.0,
       "freq": 1.74,
       "clicks": 130.0,
       "purchases": 10.0,
@@ -77492,9 +75748,9 @@
       "date": "2026-12-01",
       "objective": "(ODAX) Sales",
       "campaign": "Retargeting 4-5-23",
-      "spend": 475.28,
+      "spend": 475.29,
       "reach": 5377.0,
-      "impressions": 11961.0,
+      "impressions": 11962.0,
       "freq": 2.22,
       "clicks": 46.0,
       "purchases": 8.0,
@@ -77828,9 +76084,9 @@
       "date": "2026-12-01",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Menu Angle 1 9-14-26 *",
-      "spend": 448.11,
+      "spend": 448.22,
       "reach": 4109.0,
-      "impressions": 10300.0,
+      "impressions": 10301.0,
       "freq": 2.51,
       "clicks": 42.0,
       "purchases": 4.0,
@@ -77912,22 +76168,22 @@
       "date": "2026-12-02",
       "objective": "Conversions",
       "campaign": "Retargeting 4.7.2022",
-      "spend": 485.33,
-      "reach": 12574.0,
-      "impressions": 18661.0,
-      "freq": 1.48,
-      "clicks": 87.0,
-      "purchases": 4.0,
-      "value": 1384.03
+      "spend": 678.9,
+      "reach": 16588.0,
+      "impressions": 27047.0,
+      "freq": 1.63,
+      "clicks": 159.0,
+      "purchases": 5.0,
+      "value": 1391.52
     },
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Menus 4-3-23",
-      "spend": 7.42,
-      "reach": 238.0,
-      "impressions": 255.0,
-      "freq": 1.07,
+      "spend": 8.3,
+      "reach": 278.0,
+      "impressions": 303.0,
+      "freq": 1.09,
       "clicks": 0.0,
       "purchases": 0.0,
       "value": 0.0
@@ -77936,21 +76192,45 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Retargeting 4-5-23",
-      "spend": 267.18,
-      "reach": 4088.0,
-      "impressions": 7650.0,
-      "freq": 1.87,
-      "clicks": 31.0,
-      "purchases": 2.0,
-      "value": 952.01
+      "spend": 420.89,
+      "reach": 5614.0,
+      "impressions": 11344.0,
+      "freq": 2.02,
+      "clicks": 55.0,
+      "purchases": 4.0,
+      "value": 1307.97
     },
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - No Detailed Targeting 4-10-23",
-      "spend": 4.73,
-      "reach": 208.0,
-      "impressions": 225.0,
+      "spend": 7.08,
+      "reach": 342.0,
+      "impressions": 391.0,
+      "freq": 1.14,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper",
+      "spend": 39.45,
+      "reach": 1059.0,
+      "impressions": 1225.0,
+      "freq": 1.16,
+      "clicks": 6.0,
+      "purchases": 1.0,
+      "value": 61.92
+    },
+    {
+      "date": "2026-12-02",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Table Tents 7-5-23",
+      "spend": 7.09,
+      "reach": 298.0,
+      "impressions": 322.0,
       "freq": 1.08,
       "clicks": 1.0,
       "purchases": 0.0,
@@ -77959,11 +76239,11 @@
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper",
-      "spend": 28.25,
-      "reach": 674.0,
-      "impressions": 794.0,
-      "freq": 1.18,
+      "campaign": "Sales - Menu Design Services 8-10-23",
+      "spend": 13.67,
+      "reach": 392.0,
+      "impressions": 450.0,
+      "freq": 1.15,
       "clicks": 4.0,
       "purchases": 0.0,
       "value": 0.0
@@ -77971,36 +76251,12 @@
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Table Tents 7-5-23",
-      "spend": 6.36,
-      "reach": 251.0,
-      "impressions": 275.0,
-      "freq": 1.1,
-      "clicks": 1.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-12-02",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu Design Services 8-10-23",
-      "spend": 9.93,
-      "reach": 265.0,
-      "impressions": 301.0,
-      "freq": 1.14,
-      "clicks": 3.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-12-02",
-      "objective": "(ODAX) Sales",
       "campaign": "Sales - Schools 8-22-23",
-      "spend": 3.38,
-      "reach": 108.0,
-      "impressions": 132.0,
-      "freq": 1.22,
-      "clicks": 1.0,
+      "spend": 5.29,
+      "reach": 169.0,
+      "impressions": 221.0,
+      "freq": 1.31,
+      "clicks": 2.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78008,11 +76264,11 @@
       "date": "2026-12-02",
       "objective": "Traffic",
       "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
-      "spend": 2.0,
-      "reach": 106.0,
-      "impressions": 109.0,
+      "spend": 3.3,
+      "reach": 197.0,
+      "impressions": 203.0,
       "freq": 1.03,
-      "clicks": 2.0,
+      "clicks": 4.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78020,9 +76276,9 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Awareness",
       "campaign": "Awareness - Testimonial Video 10-17-23",
-      "spend": 1.24,
-      "reach": 199.0,
-      "impressions": 200.0,
+      "spend": 2.11,
+      "reach": 353.0,
+      "impressions": 357.0,
       "freq": 1.01,
       "clicks": 0.0,
       "purchases": 0.0,
@@ -78032,9 +76288,9 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Video Viewers 10-24-23",
-      "spend": 1.86,
-      "reach": 96.0,
-      "impressions": 104.0,
+      "spend": 2.11,
+      "reach": 124.0,
+      "impressions": 134.0,
       "freq": 1.08,
       "clicks": 2.0,
       "purchases": 0.0,
@@ -78044,11 +76300,11 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Hotel 11-1-23",
-      "spend": 5.79,
-      "reach": 368.0,
-      "impressions": 460.0,
-      "freq": 1.25,
-      "clicks": 3.0,
+      "spend": 6.88,
+      "reach": 460.0,
+      "impressions": 617.0,
+      "freq": 1.34,
+      "clicks": 4.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78056,10 +76312,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Paper II 11-7-23",
-      "spend": 11.67,
-      "reach": 448.0,
-      "impressions": 519.0,
-      "freq": 1.16,
+      "spend": 15.59,
+      "reach": 621.0,
+      "impressions": 729.0,
+      "freq": 1.17,
       "clicks": 2.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78068,11 +76324,11 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Business Cards 1-24-24",
-      "spend": 12.67,
-      "reach": 468.0,
-      "impressions": 509.0,
-      "freq": 1.09,
-      "clicks": 5.0,
+      "spend": 16.66,
+      "reach": 581.0,
+      "impressions": 645.0,
+      "freq": 1.11,
+      "clicks": 7.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78080,10 +76336,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Awareness",
       "campaign": "Awareness - TikTok Menu Videos 5-17-24",
-      "spend": 3.59,
-      "reach": 377.0,
-      "impressions": 388.0,
-      "freq": 1.03,
+      "spend": 5.35,
+      "reach": 756.0,
+      "impressions": 756.0,
+      "freq": 1.0,
       "clicks": 0.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78092,11 +76348,11 @@
       "date": "2026-12-02",
       "objective": "Traffic",
       "campaign": "Traffic - TikTok Menu Videos 5-17-24",
-      "spend": 2.68,
-      "reach": 56.0,
-      "impressions": 56.0,
+      "spend": 3.47,
+      "reach": 77.0,
+      "impressions": 77.0,
       "freq": 1.0,
-      "clicks": 5.0,
+      "clicks": 10.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78104,10 +76360,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Awareness",
       "campaign": "Awareness - TikTok Paper Videos 5-23-24",
-      "spend": 2.96,
-      "reach": 433.0,
-      "impressions": 445.0,
-      "freq": 1.03,
+      "spend": 5.15,
+      "reach": 837.0,
+      "impressions": 841.0,
+      "freq": 1.0,
       "clicks": 0.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78116,11 +76372,11 @@
       "date": "2026-12-02",
       "objective": "Traffic",
       "campaign": "Traffic - TikTok Paper Videos 5-23-24",
-      "spend": 1.99,
-      "reach": 155.0,
-      "impressions": 162.0,
-      "freq": 1.05,
-      "clicks": 5.0,
+      "spend": 3.21,
+      "reach": 281.0,
+      "impressions": 297.0,
+      "freq": 1.06,
+      "clicks": 9.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78128,9 +76384,9 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
-      "spend": 0.67,
-      "reach": 25.0,
-      "impressions": 27.0,
+      "spend": 1.41,
+      "reach": 52.0,
+      "impressions": 56.0,
       "freq": 1.08,
       "clicks": 0.0,
       "purchases": 1.0,
@@ -78140,10 +76396,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
-      "spend": 3.41,
-      "reach": 119.0,
-      "impressions": 126.0,
-      "freq": 1.06,
+      "spend": 4.26,
+      "reach": 156.0,
+      "impressions": 167.0,
+      "freq": 1.07,
       "clicks": 1.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78164,11 +76420,11 @@
       "date": "2026-12-02",
       "objective": "Traffic",
       "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
-      "spend": 1.68,
-      "reach": 130.0,
-      "impressions": 133.0,
-      "freq": 1.02,
-      "clicks": 19.0,
+      "spend": 3.1,
+      "reach": 262.0,
+      "impressions": 263.0,
+      "freq": 1.0,
+      "clicks": 36.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78176,11 +76432,11 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Menu Boards 1-5-26",
-      "spend": 16.93,
-      "reach": 350.0,
-      "impressions": 437.0,
-      "freq": 1.25,
-      "clicks": 2.0,
+      "spend": 21.51,
+      "reach": 412.0,
+      "impressions": 531.0,
+      "freq": 1.29,
+      "clicks": 4.0,
       "purchases": 1.0,
       "value": 293.83
     },
@@ -78188,10 +76444,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
-      "spend": 5.24,
-      "reach": 117.0,
-      "impressions": 125.0,
-      "freq": 1.07,
+      "spend": 7.56,
+      "reach": 160.0,
+      "impressions": 176.0,
+      "freq": 1.1,
       "clicks": 1.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78200,10 +76456,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26 sw. ABO 11-2-26",
-      "spend": 5.67,
-      "reach": 144.0,
-      "impressions": 152.0,
-      "freq": 1.06,
+      "spend": 6.6,
+      "reach": 173.0,
+      "impressions": 186.0,
+      "freq": 1.08,
       "clicks": 1.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78212,10 +76468,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
-      "spend": 2.92,
-      "reach": 75.0,
-      "impressions": 81.0,
-      "freq": 1.08,
+      "spend": 3.24,
+      "reach": 86.0,
+      "impressions": 92.0,
+      "freq": 1.07,
       "clicks": 2.0,
       "purchases": 1.0,
       "value": 293.87
@@ -78224,10 +76480,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
-      "spend": 2.57,
-      "reach": 86.0,
-      "impressions": 90.0,
-      "freq": 1.05,
+      "spend": 3.17,
+      "reach": 118.0,
+      "impressions": 128.0,
+      "freq": 1.08,
       "clicks": 0.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78236,10 +76492,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
-      "spend": 3.77,
-      "reach": 166.0,
-      "impressions": 170.0,
-      "freq": 1.02,
+      "spend": 5.24,
+      "reach": 230.0,
+      "impressions": 236.0,
+      "freq": 1.03,
       "clicks": 2.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78248,9 +76504,21 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26 (switched ABO 10-19-26)",
-      "spend": 6.74,
-      "reach": 146.0,
-      "impressions": 153.0,
+      "spend": 7.33,
+      "reach": 165.0,
+      "impressions": 173.0,
+      "freq": 1.05,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
+      "spend": 1.89,
+      "reach": 61.0,
+      "impressions": 64.0,
       "freq": 1.05,
       "clicks": 0.0,
       "purchases": 0.0,
@@ -78259,35 +76527,23 @@
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
-      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
-      "spend": 0.4,
-      "reach": 20.0,
-      "impressions": 22.0,
-      "freq": 1.1,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-12-02",
-      "objective": "(ODAX) Sales",
       "campaign": "Sales - Menu Angle 1 9-14-26 *",
-      "spend": 345.49,
-      "reach": 4719.0,
-      "impressions": 10129.0,
-      "freq": 2.15,
-      "clicks": 48.0,
-      "purchases": 5.0,
-      "value": 1098.68
+      "spend": 504.71,
+      "reach": 5597.0,
+      "impressions": 14199.0,
+      "freq": 2.54,
+      "clicks": 69.0,
+      "purchases": 6.0,
+      "value": 1241.57
     },
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Paper - Angle 3 AA MC - 9-28-26",
-      "spend": 4.8,
-      "reach": 193.0,
-      "impressions": 224.0,
-      "freq": 1.16,
+      "spend": 6.08,
+      "reach": 253.0,
+      "impressions": 309.0,
+      "freq": 1.22,
       "clicks": 1.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78296,11 +76552,11 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Paper A5 AA MV 10-27-26",
-      "spend": 4.6,
-      "reach": 381.0,
-      "impressions": 505.0,
-      "freq": 1.33,
-      "clicks": 1.0,
+      "spend": 6.71,
+      "reach": 492.0,
+      "impressions": 726.0,
+      "freq": 1.48,
+      "clicks": 2.0,
       "purchases": 0.0,
       "value": 0.0
     },
@@ -78308,11 +76564,11 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Menu Angle 5 11-2-26 *",
-      "spend": 83.26,
-      "reach": 2861.0,
-      "impressions": 3943.0,
-      "freq": 1.38,
-      "clicks": 30.0,
+      "spend": 138.47,
+      "reach": 4273.0,
+      "impressions": 6678.0,
+      "freq": 1.56,
+      "clicks": 63.0,
       "purchases": 2.0,
       "value": 1474.46
     },
@@ -78320,22 +76576,10 @@
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
       "campaign": "Sales - Paper Multi A 11-11-26*",
-      "spend": 5.36,
-      "reach": 147.0,
-      "impressions": 190.0,
-      "freq": 1.29,
-      "clicks": 0.0,
-      "purchases": 0.0,
-      "value": 0.0
-    },
-    {
-      "date": "2026-12-02",
-      "objective": "(ODAX) Sales",
-      "campaign": "Sales - Menu A4 11-16-26*",
-      "spend": 15.35,
-      "reach": 320.0,
-      "impressions": 505.0,
-      "freq": 1.58,
+      "spend": 9.93,
+      "reach": 220.0,
+      "impressions": 307.0,
+      "freq": 1.4,
       "clicks": 1.0,
       "purchases": 0.0,
       "value": 0.0
@@ -78343,12 +76587,1716 @@
     {
       "date": "2026-12-02",
       "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu A4 11-16-26*",
+      "spend": 28.0,
+      "reach": 457.0,
+      "impressions": 800.0,
+      "freq": 1.75,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "objective": "(ODAX) Sales",
       "campaign": "Sales - Business Cards SC Standard 11-23-26",
-      "spend": 18.64,
-      "reach": 335.0,
-      "impressions": 470.0,
-      "freq": 1.4,
+      "spend": 29.0,
+      "reach": 483.0,
+      "impressions": 693.0,
+      "freq": 1.43,
+      "clicks": 6.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "Conversions",
+      "campaign": "Retargeting 4.7.2022",
+      "spend": 613.61,
+      "reach": 16527.0,
+      "impressions": 26034.0,
+      "freq": 1.58,
+      "clicks": 156.0,
+      "purchases": 7.0,
+      "value": 2316.34
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menus 4-3-23",
+      "spend": 6.59,
+      "reach": 258.0,
+      "impressions": 271.0,
+      "freq": 1.05,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Retargeting 4-5-23",
+      "spend": 385.71,
+      "reach": 5616.0,
+      "impressions": 11288.0,
+      "freq": 2.01,
+      "clicks": 59.0,
+      "purchases": 7.0,
+      "value": 1416.94
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - No Detailed Targeting 4-10-23",
+      "spend": 6.96,
+      "reach": 389.0,
+      "impressions": 461.0,
+      "freq": 1.19,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper",
+      "spend": 40.55,
+      "reach": 1185.0,
+      "impressions": 1428.0,
+      "freq": 1.21,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Table Tents 7-5-23",
+      "spend": 5.44,
+      "reach": 230.0,
+      "impressions": 249.0,
+      "freq": 1.08,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Design Services 8-10-23",
+      "spend": 9.12,
+      "reach": 252.0,
+      "impressions": 272.0,
+      "freq": 1.08,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Schools 8-22-23",
+      "spend": 5.39,
+      "reach": 163.0,
+      "impressions": 217.0,
+      "freq": 1.33,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "Traffic",
+      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
+      "spend": 2.89,
+      "reach": 233.0,
+      "impressions": 239.0,
+      "freq": 1.03,
+      "clicks": 5.0,
+      "purchases": 1.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - Testimonial Video 10-17-23",
+      "spend": 1.82,
+      "reach": 283.0,
+      "impressions": 284.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Video Viewers 10-24-23",
+      "spend": 2.34,
+      "reach": 140.0,
+      "impressions": 150.0,
+      "freq": 1.07,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Hotel 11-1-23",
+      "spend": 6.62,
+      "reach": 456.0,
+      "impressions": 632.0,
+      "freq": 1.39,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper II 11-7-23",
+      "spend": 13.26,
+      "reach": 604.0,
+      "impressions": 735.0,
+      "freq": 1.22,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards 1-24-24",
+      "spend": 12.62,
+      "reach": 455.0,
+      "impressions": 493.0,
+      "freq": 1.08,
       "clicks": 4.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
+      "spend": 5.23,
+      "reach": 799.0,
+      "impressions": 799.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
+      "spend": 3.46,
+      "reach": 87.0,
+      "impressions": 87.0,
+      "freq": 1.0,
+      "clicks": 11.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
+      "spend": 5.19,
+      "reach": 898.0,
+      "impressions": 898.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
+      "spend": 2.91,
+      "reach": 295.0,
+      "impressions": 310.0,
+      "freq": 1.05,
+      "clicks": 5.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
+      "spend": 1.61,
+      "reach": 61.0,
+      "impressions": 67.0,
+      "freq": 1.1,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
+      "spend": 3.03,
+      "reach": 92.0,
+      "impressions": 102.0,
+      "freq": 1.11,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "Traffic",
+      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
+      "spend": 2.01,
+      "reach": 149.0,
+      "impressions": 149.0,
+      "freq": 1.0,
+      "clicks": 20.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
+      "spend": 13.25,
+      "reach": 355.0,
+      "impressions": 450.0,
+      "freq": 1.27,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
+      "spend": 8.98,
+      "reach": 179.0,
+      "impressions": 207.0,
+      "freq": 1.16,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26 sw. ABO 11-2-26",
+      "spend": 4.71,
+      "reach": 147.0,
+      "impressions": 159.0,
+      "freq": 1.08,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
+      "spend": 1.9,
+      "reach": 56.0,
+      "impressions": 60.0,
+      "freq": 1.07,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
+      "spend": 3.74,
+      "reach": 112.0,
+      "impressions": 118.0,
+      "freq": 1.05,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
+      "spend": 5.28,
+      "reach": 239.0,
+      "impressions": 250.0,
+      "freq": 1.05,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26 (switched ABO 10-19-26)",
+      "spend": 5.36,
+      "reach": 119.0,
+      "impressions": 125.0,
+      "freq": 1.05,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
+      "spend": 3.55,
+      "reach": 126.0,
+      "impressions": 144.0,
+      "freq": 1.14,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 1 9-14-26 *",
+      "spend": 483.16,
+      "reach": 5756.0,
+      "impressions": 14477.0,
+      "freq": 2.52,
+      "clicks": 76.0,
+      "purchases": 8.0,
+      "value": 2724.48
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper - Angle 3 AA MC - 9-28-26",
+      "spend": 4.27,
+      "reach": 208.0,
+      "impressions": 263.0,
+      "freq": 1.26,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper A5 AA MV 10-27-26",
+      "spend": 6.33,
+      "reach": 531.0,
+      "impressions": 752.0,
+      "freq": 1.42,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 5 11-2-26 *",
+      "spend": 126.13,
+      "reach": 4709.0,
+      "impressions": 7243.0,
+      "freq": 1.54,
+      "clicks": 69.0,
+      "purchases": 2.0,
+      "value": 528.74
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper Multi A 11-11-26*",
+      "spend": 9.76,
+      "reach": 238.0,
+      "impressions": 311.0,
+      "freq": 1.31,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu A4 11-16-26*",
+      "spend": 25.18,
+      "reach": 406.0,
+      "impressions": 667.0,
+      "freq": 1.64,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards SC Standard 11-23-26",
+      "spend": 25.66,
+      "reach": 483.0,
+      "impressions": 635.0,
+      "freq": 1.31,
+      "clicks": 5.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "Conversions",
+      "campaign": "Retargeting 4.7.2022",
+      "spend": 542.15,
+      "reach": 13936.0,
+      "impressions": 21919.0,
+      "freq": 1.57,
+      "clicks": 156.0,
+      "purchases": 3.0,
+      "value": 1603.65
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menus 4-3-23",
+      "spend": 6.94,
+      "reach": 248.0,
+      "impressions": 254.0,
+      "freq": 1.02,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Retargeting 4-5-23",
+      "spend": 329.41,
+      "reach": 4909.0,
+      "impressions": 9360.0,
+      "freq": 1.91,
+      "clicks": 64.0,
+      "purchases": 7.0,
+      "value": 2161.35
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - No Detailed Targeting 4-10-23",
+      "spend": 6.68,
+      "reach": 466.0,
+      "impressions": 631.0,
+      "freq": 1.35,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper",
+      "spend": 39.64,
+      "reach": 1189.0,
+      "impressions": 1423.0,
+      "freq": 1.2,
+      "clicks": 7.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Table Tents 7-5-23",
+      "spend": 4.6,
+      "reach": 166.0,
+      "impressions": 172.0,
+      "freq": 1.04,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Design Services 8-10-23",
+      "spend": 6.02,
+      "reach": 230.0,
+      "impressions": 253.0,
+      "freq": 1.1,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Schools 8-22-23",
+      "spend": 4.71,
+      "reach": 191.0,
+      "impressions": 225.0,
+      "freq": 1.18,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "Traffic",
+      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
+      "spend": 2.74,
+      "reach": 252.0,
+      "impressions": 265.0,
+      "freq": 1.05,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - Testimonial Video 10-17-23",
+      "spend": 1.69,
+      "reach": 290.0,
+      "impressions": 290.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Video Viewers 10-24-23",
+      "spend": 1.93,
+      "reach": 113.0,
+      "impressions": 127.0,
+      "freq": 1.12,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Hotel 11-1-23",
+      "spend": 6.15,
+      "reach": 475.0,
+      "impressions": 695.0,
+      "freq": 1.46,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper II 11-7-23",
+      "spend": 15.67,
+      "reach": 834.0,
+      "impressions": 1034.0,
+      "freq": 1.24,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards 1-24-24",
+      "spend": 11.1,
+      "reach": 404.0,
+      "impressions": 439.0,
+      "freq": 1.09,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
+      "spend": 4.64,
+      "reach": 721.0,
+      "impressions": 728.0,
+      "freq": 1.01,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
+      "spend": 3.13,
+      "reach": 87.0,
+      "impressions": 88.0,
+      "freq": 1.01,
+      "clicks": 10.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
+      "spend": 4.63,
+      "reach": 908.0,
+      "impressions": 908.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
+      "spend": 2.91,
+      "reach": 316.0,
+      "impressions": 330.0,
+      "freq": 1.04,
+      "clicks": 9.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
+      "spend": 1.83,
+      "reach": 128.0,
+      "impressions": 142.0,
+      "freq": 1.11,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
+      "spend": 2.02,
+      "reach": 126.0,
+      "impressions": 133.0,
+      "freq": 1.06,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "Traffic",
+      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
+      "spend": 2.46,
+      "reach": 230.0,
+      "impressions": 231.0,
+      "freq": 1.0,
+      "clicks": 19.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
+      "spend": 12.01,
+      "reach": 408.0,
+      "impressions": 472.0,
+      "freq": 1.16,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
+      "spend": 6.95,
+      "reach": 174.0,
+      "impressions": 199.0,
+      "freq": 1.14,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26 sw. ABO 11-2-26",
+      "spend": 3.06,
+      "reach": 106.0,
+      "impressions": 112.0,
+      "freq": 1.06,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
+      "spend": 1.48,
+      "reach": 56.0,
+      "impressions": 60.0,
+      "freq": 1.07,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
+      "spend": 1.33,
+      "reach": 88.0,
+      "impressions": 96.0,
+      "freq": 1.09,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
+      "spend": 3.89,
+      "reach": 246.0,
+      "impressions": 253.0,
+      "freq": 1.03,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26 (switched ABO 10-19-26)",
+      "spend": 2.31,
+      "reach": 102.0,
+      "impressions": 103.0,
+      "freq": 1.01,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
+      "spend": 3.38,
+      "reach": 133.0,
+      "impressions": 156.0,
+      "freq": 1.17,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 1 9-14-26 *",
+      "spend": 473.54,
+      "reach": 6230.0,
+      "impressions": 14135.0,
+      "freq": 2.27,
+      "clicks": 70.0,
+      "purchases": 2.0,
+      "value": 94.16
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper - Angle 3 AA MC - 9-28-26",
+      "spend": 3.19,
+      "reach": 223.0,
+      "impressions": 271.0,
+      "freq": 1.22,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper A5 AA MV 10-27-26",
+      "spend": 6.36,
+      "reach": 495.0,
+      "impressions": 742.0,
+      "freq": 1.5,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 5 11-2-26 *",
+      "spend": 127.24,
+      "reach": 5183.0,
+      "impressions": 7109.0,
+      "freq": 1.37,
+      "clicks": 55.0,
+      "purchases": 1.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper Multi A 11-11-26*",
+      "spend": 9.28,
+      "reach": 216.0,
+      "impressions": 293.0,
+      "freq": 1.36,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu A4 11-16-26*",
+      "spend": 20.14,
+      "reach": 379.0,
+      "impressions": 616.0,
+      "freq": 1.63,
+      "clicks": 7.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards SC Standard 11-23-26",
+      "spend": 21.0,
+      "reach": 361.0,
+      "impressions": 561.0,
+      "freq": 1.55,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "Conversions",
+      "campaign": "Retargeting 4.7.2022",
+      "spend": 383.82,
+      "reach": 7687.0,
+      "impressions": 11694.0,
+      "freq": 1.52,
+      "clicks": 94.0,
+      "purchases": 5.0,
+      "value": 349.88
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menus 4-3-23",
+      "spend": 2.51,
+      "reach": 164.0,
+      "impressions": 166.0,
+      "freq": 1.01,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Retargeting 4-5-23",
+      "spend": 315.42,
+      "reach": 4020.0,
+      "impressions": 6822.0,
+      "freq": 1.7,
+      "clicks": 37.0,
+      "purchases": 4.0,
+      "value": 1180.23
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - No Detailed Targeting 4-10-23",
+      "spend": 0.42,
+      "reach": 42.0,
+      "impressions": 42.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper",
+      "spend": 27.66,
+      "reach": 778.0,
+      "impressions": 884.0,
+      "freq": 1.14,
+      "clicks": 7.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Table Tents 7-5-23",
+      "spend": 1.05,
+      "reach": 119.0,
+      "impressions": 124.0,
+      "freq": 1.04,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Design Services 8-10-23",
+      "spend": 2.4,
+      "reach": 171.0,
+      "impressions": 185.0,
+      "freq": 1.08,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Schools 8-22-23",
+      "spend": 4.18,
+      "reach": 123.0,
+      "impressions": 142.0,
+      "freq": 1.15,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "Traffic",
+      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
+      "spend": 1.73,
+      "reach": 173.0,
+      "impressions": 178.0,
+      "freq": 1.03,
+      "clicks": 3.0,
+      "purchases": 1.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - Testimonial Video 10-17-23",
+      "spend": 1.95,
+      "reach": 280.0,
+      "impressions": 290.0,
+      "freq": 1.04,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Video Viewers 10-24-23",
+      "spend": 1.07,
+      "reach": 65.0,
+      "impressions": 66.0,
+      "freq": 1.02,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Hotel 11-1-23",
+      "spend": 4.26,
+      "reach": 377.0,
+      "impressions": 542.0,
+      "freq": 1.44,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper II 11-7-23",
+      "spend": 10.2,
+      "reach": 607.0,
+      "impressions": 708.0,
+      "freq": 1.17,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards 1-24-24",
+      "spend": 2.67,
+      "reach": 206.0,
+      "impressions": 219.0,
+      "freq": 1.06,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
+      "spend": 3.26,
+      "reach": 709.0,
+      "impressions": 709.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
+      "spend": 0.9,
+      "reach": 46.0,
+      "impressions": 46.0,
+      "freq": 1.0,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
+      "spend": 4.41,
+      "reach": 850.0,
+      "impressions": 867.0,
+      "freq": 1.02,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
+      "spend": 2.13,
+      "reach": 208.0,
+      "impressions": 211.0,
+      "freq": 1.01,
+      "clicks": 8.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
+      "spend": 1.94,
+      "reach": 97.0,
+      "impressions": 103.0,
+      "freq": 1.06,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
+      "spend": 1.0,
+      "reach": 78.0,
+      "impressions": 83.0,
+      "freq": 1.06,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "Traffic",
+      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
+      "spend": 2.34,
+      "reach": 214.0,
+      "impressions": 217.0,
+      "freq": 1.01,
+      "clicks": 15.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
+      "spend": 6.46,
+      "reach": 252.0,
+      "impressions": 284.0,
+      "freq": 1.13,
+      "clicks": 1.0,
+      "purchases": 1.0,
+      "value": 95.26
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
+      "spend": 3.98,
+      "reach": 80.0,
+      "impressions": 90.0,
+      "freq": 1.13,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26 sw. ABO 11-2-26",
+      "spend": 1.18,
+      "reach": 72.0,
+      "impressions": 77.0,
+      "freq": 1.07,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
+      "spend": 0.55,
+      "reach": 44.0,
+      "impressions": 46.0,
+      "freq": 1.05,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
+      "spend": 0.83,
+      "reach": 74.0,
+      "impressions": 74.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
+      "spend": 2.73,
+      "reach": 160.0,
+      "impressions": 167.0,
+      "freq": 1.04,
+      "clicks": 4.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26 (switched ABO 10-19-26)",
+      "spend": 0.5,
+      "reach": 46.0,
+      "impressions": 46.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
+      "spend": 2.37,
+      "reach": 102.0,
+      "impressions": 111.0,
+      "freq": 1.09,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 1 9-14-26 *",
+      "spend": 353.72,
+      "reach": 4004.0,
+      "impressions": 9789.0,
+      "freq": 2.44,
+      "clicks": 62.0,
+      "purchases": 2.0,
+      "value": 1347.05
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper - Angle 3 AA MC - 9-28-26",
+      "spend": 2.72,
+      "reach": 189.0,
+      "impressions": 219.0,
+      "freq": 1.16,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper A5 AA MV 10-27-26",
+      "spend": 2.82,
+      "reach": 293.0,
+      "impressions": 405.0,
+      "freq": 1.38,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 5 11-2-26 *",
+      "spend": 122.54,
+      "reach": 4057.0,
+      "impressions": 6338.0,
+      "freq": 1.56,
+      "clicks": 82.0,
+      "purchases": 2.0,
+      "value": 65.29
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper Multi A 11-11-26*",
+      "spend": 6.28,
+      "reach": 200.0,
+      "impressions": 247.0,
+      "freq": 1.24,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards SC Standard 11-23-26",
+      "spend": 17.76,
+      "reach": 315.0,
+      "impressions": 490.0,
+      "freq": 1.56,
+      "clicks": 4.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "Conversions",
+      "campaign": "Retargeting 4.7.2022",
+      "spend": 249.16,
+      "reach": 5257.0,
+      "impressions": 6790.0,
+      "freq": 1.29,
+      "clicks": 71.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menus 4-3-23",
+      "spend": 9.06,
+      "reach": 287.0,
+      "impressions": 302.0,
+      "freq": 1.05,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Retargeting 4-5-23",
+      "spend": 270.88,
+      "reach": 3512.0,
+      "impressions": 5118.0,
+      "freq": 1.46,
+      "clicks": 32.0,
+      "purchases": 1.0,
+      "value": 25.07
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper",
+      "spend": 26.38,
+      "reach": 661.0,
+      "impressions": 719.0,
+      "freq": 1.09,
+      "clicks": 4.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Table Tents 7-5-23",
+      "spend": 7.32,
+      "reach": 265.0,
+      "impressions": 294.0,
+      "freq": 1.11,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Design Services 8-10-23",
+      "spend": 13.66,
+      "reach": 434.0,
+      "impressions": 498.0,
+      "freq": 1.15,
+      "clicks": 2.0,
+      "purchases": 1.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Schools 8-22-23",
+      "spend": 4.99,
+      "reach": 131.0,
+      "impressions": 142.0,
+      "freq": 1.08,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "Traffic",
+      "campaign": "Traffic - Free Menu Sample Pack 8-28-23",
+      "spend": 1.93,
+      "reach": 129.0,
+      "impressions": 132.0,
+      "freq": 1.02,
+      "clicks": 5.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - Testimonial Video 10-17-23",
+      "spend": 1.2,
+      "reach": 243.0,
+      "impressions": 246.0,
+      "freq": 1.01,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Video Viewers 10-24-23",
+      "spend": 1.98,
+      "reach": 110.0,
+      "impressions": 123.0,
+      "freq": 1.12,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Hotel 11-1-23",
+      "spend": 3.48,
+      "reach": 291.0,
+      "impressions": 366.0,
+      "freq": 1.26,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper II 11-7-23",
+      "spend": 16.52,
+      "reach": 600.0,
+      "impressions": 649.0,
+      "freq": 1.08,
+      "clicks": 6.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards 1-24-24",
+      "spend": 15.73,
+      "reach": 503.0,
+      "impressions": 565.0,
+      "freq": 1.12,
+      "clicks": 4.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Menu Videos 5-17-24",
+      "spend": 3.66,
+      "reach": 466.0,
+      "impressions": 471.0,
+      "freq": 1.01,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Menu Videos 5-17-24",
+      "spend": 3.1,
+      "reach": 71.0,
+      "impressions": 75.0,
+      "freq": 1.06,
+      "clicks": 9.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Awareness",
+      "campaign": "Awareness - TikTok Paper Videos 5-23-24",
+      "spend": 3.05,
+      "reach": 497.0,
+      "impressions": 514.0,
+      "freq": 1.03,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "Traffic",
+      "campaign": "Traffic - TikTok Paper Videos 5-23-24",
+      "spend": 1.94,
+      "reach": 180.0,
+      "impressions": 184.0,
+      "freq": 1.02,
+      "clicks": 7.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - TikTok Menu Video Viewers 5-28-24",
+      "spend": 1.66,
+      "reach": 54.0,
+      "impressions": 54.0,
+      "freq": 1.0,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Lookalike - Waterproof Menus 2-19-25",
+      "spend": 4.4,
+      "reach": 176.0,
+      "impressions": 189.0,
+      "freq": 1.07,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "Traffic",
+      "campaign": "Traffic - Kyle Menu Board Videos B1 12-17-25",
+      "spend": 2.32,
+      "reach": 185.0,
+      "impressions": 186.0,
+      "freq": 1.01,
+      "clicks": 22.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Boards 1-5-26",
+      "spend": 16.88,
+      "reach": 439.0,
+      "impressions": 504.0,
+      "freq": 1.15,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper Catch-All 4-7-26",
+      "spend": 7.63,
+      "reach": 116.0,
+      "impressions": 127.0,
+      "freq": 1.09,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Menu Catch-All 1 4-14-26 sw. ABO 11-2-26",
+      "spend": 6.98,
+      "reach": 197.0,
+      "impressions": 216.0,
+      "freq": 1.1,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Sample Pack Restart CBO 4-27-26",
+      "spend": 3.37,
+      "reach": 98.0,
+      "impressions": 110.0,
+      "freq": 1.12,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper - Unis - Adv+ 5-5-26",
+      "spend": 3.06,
+      "reach": 125.0,
+      "impressions": 141.0,
+      "freq": 1.13,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA2 Print 5-20-26",
+      "spend": 3.27,
+      "reach": 139.0,
+      "impressions": 141.0,
+      "freq": 1.01,
+      "clicks": 3.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA3 Arts 5-20-26 (switched ABO 10-19-26)",
+      "spend": 8.24,
+      "reach": 202.0,
+      "impressions": 209.0,
+      "freq": 1.03,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Waterproof Paper CA5 Car 6-8-26",
+      "spend": 2.56,
+      "reach": 82.0,
+      "impressions": 89.0,
+      "freq": 1.09,
+      "clicks": 0.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 1 9-14-26 *",
+      "spend": 208.27,
+      "reach": 2879.0,
+      "impressions": 5574.0,
+      "freq": 1.94,
+      "clicks": 27.0,
+      "purchases": 1.0,
+      "value": 264.45
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper - Angle 3 AA MC - 9-28-26",
+      "spend": 3.31,
+      "reach": 141.0,
+      "impressions": 160.0,
+      "freq": 1.13,
+      "clicks": 2.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper A5 AA MV 10-27-26",
+      "spend": 0.35,
+      "reach": 31.0,
+      "impressions": 49.0,
+      "freq": 1.58,
+      "clicks": 1.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Menu Angle 5 11-2-26 *",
+      "spend": 66.14,
+      "reach": 2618.0,
+      "impressions": 3488.0,
+      "freq": 1.33,
+      "clicks": 21.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Paper Multi A 11-11-26*",
+      "spend": 6.72,
+      "reach": 139.0,
+      "impressions": 159.0,
+      "freq": 1.14,
+      "clicks": 5.0,
+      "purchases": 0.0,
+      "value": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "objective": "(ODAX) Sales",
+      "campaign": "Sales - Business Cards SC Standard 11-23-26",
+      "spend": 14.79,
+      "reach": 300.0,
+      "impressions": 443.0,
+      "freq": 1.48,
+      "clicks": 5.0,
       "purchases": 0.0,
       "value": 0.0
     }
