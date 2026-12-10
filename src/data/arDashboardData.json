@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T13:34:02.162735Z",
-  "anchor": "2026-12-07",
+  "generatedAt": "2026-12-10T14:01:37.056912Z",
+  "anchor": "2026-12-10",
   "latestDataDate": "2026-12-04",
   "buckets": {
     "last30": {
       "label": "Last 30 Days Rec.",
       "unpaidLabel": "Unpaid",
-      "total": 217381.21,
-      "count": 44,
+      "total": 106704.99,
+      "count": 39,
       "trend": {
-        "changePct": 240.1,
-        "direction": "up"
+        "changePct": -39.1,
+        "direction": "down"
       },
       "countTrend": {
-        "changePct": 83.3,
+        "changePct": 30.0,
         "direction": "up"
       },
       "rows": [
@@ -211,7 +211,23 @@
           "date": "Nov 10, 2026",
           "order": "#13130811",
           "total": 516.0
-        },
+        }
+      ]
+    },
+    "d31to60": {
+      "label": "31-60 Days Rec.",
+      "unpaidLabel": "Unpaid",
+      "total": 174586.76,
+      "count": 29,
+      "trend": {
+        "changePct": 4292.6,
+        "direction": "up"
+      },
+      "countTrend": {
+        "changePct": 31.8,
+        "direction": "up"
+      },
+      "rows": [
         {
           "date": "Nov 9, 2026",
           "order": "#13130602",
@@ -236,23 +252,7 @@
           "date": "Nov 9, 2026",
           "order": "#13130662",
           "total": 108294.38
-        }
-      ]
-    },
-    "d31to60": {
-      "label": "31-60 Days Rec.",
-      "unpaidLabel": "Unpaid",
-      "total": 63910.54,
-      "count": 24,
-      "trend": {
-        "changePct": 1508.0,
-        "direction": "up"
-      },
-      "countTrend": {
-        "changePct": 9.1,
-        "direction": "up"
-      },
-      "rows": [
+        },
         {
           "date": "Nov 5, 2026",
           "order": "#13130383",
@@ -532,11 +532,11 @@
     "total": 285266.32,
     "count": 90,
     "trend": {
-      "changePct": 320.2,
+      "changePct": 59.3,
       "direction": "up"
     },
     "countTrend": {
-      "changePct": 95.7,
+      "changePct": 73.1,
       "direction": "up"
     }
   },
@@ -544,12 +544,12 @@
     {
       "key": "last30",
       "label": "Last 30 Days",
-      "pct": 76.2
+      "pct": 37.4
     },
     {
       "key": "d31to60",
       "label": "31-60 Days",
-      "pct": 22.4
+      "pct": 61.2
     },
     {
       "key": "d61to90",
@@ -563,14 +563,14 @@
     }
   ],
   "dso": {
-    "value": 8.3,
+    "value": 9.9,
     "trend": {
-      "changePct": 295.2,
+      "changePct": 102.0,
       "direction": "up"
     },
     "salesWindowLabel": "(all sales)"
   },
-  "narrative": "AR grew 320.2% vs. the prior 30 days, driven mainly by a 1508.0% jump in 31-60 Days receivables \u2014 prioritize collection on the 24 unpaid orders in that bucket before they roll into the next aging tier.",
+  "narrative": "AR grew 59.3% vs. the prior 30 days, driven mainly by a 4292.6% jump in 31-60 Days receivables \u2014 prioritize collection on the 29 unpaid orders in that bucket before they roll into the next aging tier.",
   "topCustomers": {
     "rows": [
       {
