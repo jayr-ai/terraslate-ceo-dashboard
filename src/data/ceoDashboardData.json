@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:01:05.305630Z",
+  "generatedAt": "2026-12-10T14:58:57.255039Z",
   "anchors": {
     "sales": "2026-12-06",
     "marketing": "2026-12-09",
@@ -21571,8 +21571,8 @@
       },
       {
         "assignee": "RM",
-        "t": 1,
-        "tPct": 100.0,
+        "t": 2,
+        "tPct": 67.0,
         "y": 12,
         "yPct": 29.0
       },
@@ -21585,8 +21585,8 @@
       },
       {
         "assignee": "LF",
-        "t": 0,
-        "tPct": 0.0,
+        "t": 1,
+        "tPct": 33.0,
         "y": 6,
         "yPct": 14.0
       },
@@ -21607,11 +21607,11 @@
       "rows": [
         {
           "person": "RM",
-          "value": 65423.82
+          "value": 65927.09
         },
         {
           "person": "JS",
-          "value": 63176.59
+          "value": 64019.89
         },
         {
           "person": "RQ",
@@ -21650,12 +21650,12 @@
           "value": 4677.32
         },
         {
-          "person": "READY",
-          "value": 1154.36
+          "person": "T",
+          "value": 846.0
         },
         {
-          "person": "T",
-          "value": 343.0
+          "person": "READY",
+          "value": 311.06
         }
       ]
     },
@@ -21670,7 +21670,7 @@
         },
         {
           "person": "LG",
-          "value": 67254.04
+          "value": 67364.46
         },
         {
           "person": "DM",
@@ -21678,11 +21678,11 @@
         },
         {
           "person": "PS",
-          "value": 50442.14
+          "value": 52406.0
         },
         {
           "person": "AJH",
-          "value": 46918.06
+          "value": 47613.42
         },
         {
           "person": "CA",
@@ -21691,10 +21691,6 @@
         {
           "person": "JMS",
           "value": 19287.67
-        },
-        {
-          "person": "In Progress",
-          "value": 2516.36
         },
         {
           "person": "JMH",
@@ -21706,15 +21702,19 @@
         },
         {
           "person": "F",
-          "value": 343.0
+          "value": 846.0
         },
         {
           "person": "$75,559",
-          "value": 343.0
+          "value": 846.0
+        },
+        {
+          "person": "In Progress",
+          "value": 754.02
         },
         {
           "person": "JS",
-          "value": 290.82
+          "value": 300.82
         }
       ]
     },
@@ -21729,7 +21729,7 @@
         },
         {
           "person": "RP",
-          "value": 76546.89
+          "value": 77190.76
         },
         {
           "person": "RK",
@@ -21753,7 +21753,7 @@
         },
         {
           "person": "SPS",
-          "value": 10944.43
+          "value": 11163.57
         },
         {
           "person": "VC",
@@ -21793,7 +21793,7 @@
         },
         {
           "person": "JS",
-          "value": 290.82
+          "value": 300.82
         },
         {
           "person": "DG",
@@ -21868,7 +21868,7 @@
         },
         {
           "person": "JS",
-          "value": 290.82
+          "value": 300.82
         },
         {
           "person": "DG",
@@ -21922,6 +21922,14 @@
           "value": 1813.29
         },
         {
+          "person": "140",
+          "value": 846.0
+        },
+        {
+          "person": "0",
+          "value": 846.0
+        },
+        {
           "person": "(blank)",
           "value": 650.4
         },
@@ -21934,16 +21942,8 @@
           "value": 515.31
         },
         {
-          "person": "140",
-          "value": 343.0
-        },
-        {
-          "person": "0",
-          "value": 343.0
-        },
-        {
           "person": "JS",
-          "value": 290.82
+          "value": 300.82
         },
         {
           "person": "DG",
@@ -21989,16 +21989,16 @@
           "value": 919.49
         },
         {
-          "person": "VC",
-          "value": 499.34
-        },
-        {
           "person": "T",
-          "value": 343.0
+          "value": 846.0
         },
         {
           "person": "F",
-          "value": 343.0
+          "value": 846.0
+        },
+        {
+          "person": "VC",
+          "value": 499.34
         },
         {
           "person": "x",
